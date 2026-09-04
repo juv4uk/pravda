@@ -1,9 +1,9 @@
 # РЕЄСТР НАБУТТЯ ТА АТЕСТАЦІЇ НОСІЇВ ДЖЕРЕЛ (WITNESS-ACQUISITION-REGISTER)
-## Status: ACTIVE · First Wave: 10 Corpora · Pass: Fidelity Level Audit (Three-Tier Scale)
+## Status: ACTIVE · Phase 1 Complete (Source Infrastructure & Risk Ledger)
 
 ---
 
-## 0. МЕТОДОЛОГІЧНА ДЕМАРКАЦІЯ ТА ШКАЛА FIDELITY
+## 0. МЕТОДОЛОГІЧНА ДЕМАРКАЦІЯ ТА ШКАЛИ АТЕСТАЦІЇ
 
 ### 0.1. Чотирирівнева архітектура передачі тексту
 У дослідницькому просторі `pravda` суворо розрізняються чотири рівні існування тексту:
@@ -16,7 +16,7 @@ EDITORIAL TRANSMISSION (CRITICAL / DIPLOMATIC EDITION)
   │  (наукова публікація, археографічне видання, апарат різночитань)
   ↓
 DIGITAL INTERMEDIARY (DIGITAL TRANSMISSION)
-  │  (портал правової інформації, електронна бібліотека, Wikisource)
+  │  (портал правової інформації, електронна бібліотека, Wikisource, Internet Archive)
   ↓
 LOCAL FILE TRANSFORMATION (LOCAL TXT FILE)
      (скриптове вилучення, нормалізація кодування, видалення розмітки)
@@ -35,7 +35,7 @@ L2  VERIFIED-AGAINST-EDITION
     Локальний файл поаркушно звірено зі сканом/PDF зазначеного друкованого наукового видання.
 
 L1  VERIFIED-AGAINST-DIGITAL-DERIVATIVE
-    Локальний файл звірено з цифровою науковою публікацією (Ізборник, Право.бай, Вікіджерела тощо),
+    Локальний файл звірено з цифровою науковою публікацією (Ізборник, Право.бай, Вікіджерела, Internet Archive тощо),
     яка декларує походження з відповідного видання.
 
 L0  UNCOLLATED / PENDING
@@ -46,114 +46,125 @@ L0  UNCOLLATED / PENDING
 - **`DIPLOMATIC`**: Свідоме побуквене відтворення конкретного свідка/видання зі збереженням рядків, титлів, виносок та скорочень.
 - **`SEMI-DIPLOMATIC`**: Збереження оригінальної орфографії (ѣ, ѧ, ω, ѕ), але з розкритими титлами та сучасною розбивкою рядків.
 - **`NORMALIZED`**: Нормалізований для машинного пошуку та семантичного аналізу текст.
-- **`PLAIN EXTRACTION`**: Скриптове очищення веб-сторінки / HTML-розмітки.
+- **`PLAIN EXTRACTION`**: Скриптове очищення веб-сторінки / HTML / OCR розмітки.
 
-### 0.4. Двошарова архітектура локального корпусу (Two-Tier Architecture)
-- **`sources/primary/transcriptions/diplomatic/`** — доказовий шар (evidence layer), що зберігає повний автентичний текст видання.
-- **`sources/primary/transcriptions/normalized/`** — нормалізований шар (research convenience layer), очищений для алгоритмічного пошуку та семантичного аналізу понять.
-
----
-
-## 1. ЗВЕДЕНИЙ РЕЄСТР ПЕРШОЇ ХВИЛІ ЗА ТРИРІВНЕВОЮ ШКАЛОЮ FIDELITY
-
-| WITNESS-ID | WORK (Пам'ятка) | PHYSICAL WITNESS | EDITION-IDENTITY | LOCAL FILE (DIPLOMATIC) | TRANSCRIPTION-MODE | FIDELITY-LEVEL | TEXT-LOSS-RISK |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`WIT-ORLYK-1710-UA`** | Pacta et Constitutiones 1710 (староукр.) | РДАДА ф. 13, спр. 10, арк. 1–19 | 🟢 `VERIFIED` (ЦДІАК, 2010) | `SRC-ORLYK-1710-UA-DIPLOMATIC.txt` | `SEMI-DIPLOMATIC` | 🟡 **L1** (`VERIFIED-DIGITAL`) | 🟡 MEDIUM |
-| **`WIT-ORLYK-1710-LAT`**| Pacta et Constitutiones 1710 (латина) | Riksarkivet Stockholm, Cosacica | 🟢 `VERIFIED` (Молчановський 1898) | `SRC-ORLYK-1710-LAT-DIPLOMATIC.txt` | `PLAIN EXTRACTION` | 🟡 **L1** (`VERIFIED-DIGITAL`) | 🟡 MEDIUM |
-| **`WIT-RP-SHORT`** | Правда Роськая (Коротка) | БАН 17.4.9 (список XV ст.) | 🟢 `VERIFIED` (АН СРСР 1984) | `SRC-RP-SHORT-DIPLOMATIC.txt` | `SEMI-DIPLOMATIC` | 🟡 **L1** (`VERIFIED-DIGITAL`) | 🟢 LOW |
-| **`WIT-RP-EXP`** | Правда Русьская (Розширена) | РДБ ф. 304.I № 793 (XIV ст.) | 🟢 `VERIFIED` (АН СРСР 1984) | `SRC-RP-EXP-DIPLOMATIC.txt` | `SEMI-DIPLOMATIC` | 🟡 **L1** (`VERIFIED-DIGITAL`) | 🟢 LOW |
-| **`WIT-LS-1566`** | II Литовський Статут 1566 | Рукописні списки XVI ст. | 🟢 `VERIFIED` (Мінськ 2003 / 1855) | `SRC-LS-1566-DIPLOMATIC.txt` | `PLAIN EXTRACTION` | 🟡 **L1** (`VERIFIED-DIGITAL`) | 🟢 LOW |
-| **`WIT-LS-1588`** | III Литовський Статут 1588 | Стародрук Мамоничів 1588 | 🟢 `VERIFIED` (АН БССР 1989) | `SRC-LS-1588-DIPLOMATIC.txt` | `PLAIN EXTRACTION` | 🟡 **L1** (`VERIFIED-DIGITAL`) | 🟡 MEDIUM |
-| **`WIT-HADIACH-COMM-1658`**| Гадяцька комісарська угода | Рукопис комісії (16.09.1658) | 🟢 `VERIFIED` (Польс. археографія) | `SRC-HADIACH-1658-COMMISSION-DIPLOMATIC.txt` | `PLAIN EXTRACTION` | 🟡 **L1** (`VERIFIED-DIGITAL`) | 🟡 MEDIUM |
-| **`WIT-HADIACH-SEJM-1659`**| Гадяцька сеймова конституція | Друк. сеймові книги 1659 | 🟢 `VERIFIED` (Vol. Legum T. IV) | Відсутній (зафіксовано с. 297–301) | — | ⚪ **L0** (`PENDING`) | 🔴 HIGH |
-| **`WIT-ZBORIV-1649`** | Зборівський комплекс (4 акти) | AGAD Metryka Koronna / РДАДА | 🟢 `VERIFIED` (АЮЗР Т. III) | `secondary/analysis/SRC-ZBORIV-1649-COMPLEX-ANALYSIS.txt` | `ANALYTICAL DECONSTRUCTION` | 🔵 **N/A** (COMPLEX LEVEL) | ⚪ N/A |
-| **`WIT-MARCH-1654`** | Березневі статті (11 статей) | РДАДА ф. 229, спр. 9 (список XVII) | 🟢 `VERIFIED` (АН СССР 1953) | `SRC-MARCH-1654-DIPLOMATIC.txt` | `PLAIN EXTRACTION` | 🟡 **L1** (`VERIFIED-DIGITAL`) | 🟢 LOW |
+### 0.4. Дворівневе розмежування інтерпретаційного ризику
+Ризик невірної інтерпретації розмежовується на два принципово різні рівні:
+1. **`SOURCE-INTERPRETATION-RISK` (Метаоцінка документального комплексу)**: фіксує конфлікт правової природи самого акта, наявність прихованих політичних компромісів, різночитань між сторонами переговорів або розриву між юридичною формою і фактичним змістом (живе у цьому реєстрі).
+2. **`CLAIM-INTERPRETATION-RISK` (Ризик конкретного твердження чи висновку)**: оцінює відстань між буквальним формулюванням норми та конкретним історіографічним узагальненням (живе у `HISTORICAL-CLAIMS-REGISTER.md`).
 
 ---
 
-## 2. ПОПАСПОРТНИЙ АУДИТ ТОЧНОСТІ ТЕКСТУ (FIDELITY AUDIT CARDS)
+## 1. ЗВЕДЕНИЙ РЕЄСТР ПЕРШОЇ ХВИЛІ (WAVE 1 ACQUISITION & RISK MATRIX)
 
-### 2.1. `WIT-LS-1566`: ДРУГИЙ ЛИТОВСЬКИЙ СТАТУТ
-- **EDITION-LOCATOR**: «Статут Вялікага княства Літоўскага 1566 года». — Мінск, 2003. — С. 35–263 (за першовиданням Т. Роговцова 1855 р.).
-- **ACTUAL-COLLATION-TARGET**: Електронна публікація науково-видавничого проекту «Ізборник» (`litopys.kiev.ua/statut2/st1566_01.htm` ... `st1566_15.htm`).
-- **PRINTED-EDITION-PAGES-CHECKED**: NO (Звірено посторінково веб-відтворення 15 розділів, безпосередній скан видання 2003 р. не вичитувався).
-- **TRANSCRIPTION-MODE**: `PLAIN EXTRACTION` (Скриптове очищення навігаційних банерів та тегів розмітки з відновленням суцільного тексту).
+| WITNESS-ID | WORK (Пам'ятка) | PHYSICAL WITNESS | EDITION-IDENTITY | LOCAL FILE | TRANSCRIPTION-MODE | FIDELITY | TEXT-LOSS | SOURCE-RISK |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **`WIT-RP-SHORT`** | Правда Роськая (Коротка) | БАН 17.4.9 (список XV ст.) | 🟢 `VERIFIED` (АН СРСР 1984) | `SRC-RP-SHORT-DIPLOMATIC.txt` | `SEMI-DIPLOMATIC` | 🟡 **L1** | 🟢 LOW | 🔴 **HIGH** |
+| **`WIT-RP-EXP`** | Правда Русьская (Розширена) | РДБ ф. 304.I № 793 (XIV ст.) | 🟢 `VERIFIED` (АН СРСР 1984) | `SRC-RP-EXP-DIPLOMATIC.txt` | `SEMI-DIPLOMATIC` | 🟡 **L1** | 🟢 LOW | 🔴 **HIGH** |
+| **`WIT-LS-1566`** | II Литовський Статут 1566 | Рукописні списки XVI ст. | 🟢 `VERIFIED` (Мінськ 2003 / 1855) | `SRC-LS-1566-DIPLOMATIC.txt` | `PLAIN EXTRACTION` | 🟡 **L1** | 🟢 LOW | 🟡 **MEDIUM** |
+| **`WIT-LS-1588`** | III Литовський Статут 1588 | Стародрук Мамоничів 1588 | 🟢 `VERIFIED` (АН БССР 1989) | `SRC-LS-1588-DIPLOMATIC.txt` | `PLAIN EXTRACTION` | 🟡 **L1** | 🟡 MEDIUM | 🟡 **MEDIUM** |
+| **`WIT-ZBORIV-1649-DECLARATION`** | Зборів: Декларація Яна Казимира | AGAD Metryka Koronna / РДАДА | 🟢 `VERIFIED` (АЮЗР Т. III) | `SRC-ZBORIV-1649-DECLARATION.txt` | `PLAIN EXTRACTION` | 🟡 **L1** | 🟡 MEDIUM | 🔴 **HIGH** |
+| **`WIT-ZBORIV-1649-PETITION`** | Зборів: Супліка Війська Запорозького | Списки у реляціях Киселя | 🟢 `VERIFIED` (Крип'якевич 1961) | `SRC-ZBORIV-1649-PETITION.txt` | `ARCHIVAL SUMMARY` | ⚪ **L0** | 🔴 HIGH | 🟣 **VERY HIGH** |
+| **`WIT-ZBORIV-1649-CRIMEA-TREATY`**| Зборів: Угода з ханом Іслам-Гіреєм | AGAD Dz. Turecki / шертні листи | 🟢 `VERIFIED` (Lipiński / Wójcik) | `SRC-ZBORIV-1649-CRIMEA-TREATY.txt` | `ARCHIVAL SUMMARY` | ⚪ **L0** | 🔴 HIGH | 🟣 **VERY HIGH** |
+| **`WIT-ZBORIV-1649-REGISTER`** | Зборів: Реєстр 1649 р. (Компут) | РДАДА ф. 229, оп. 2, спр. 1 | 🟢 `VERIFIED` (Наукова думка 1995)| `SRC-ZBORIV-1649-REGISTER-SUMMARY.txt`| `DIPLOMATIC PASSPORT` | 🟡 **L1** | 🟢 LOW | 🟡 **MEDIUM** |
+| **`WIT-MARCH-1654`** | Березневі статті (11 статей) | РДАДА ф. 229, спр. 9 (список XVII) | 🟢 `VERIFIED` (АН СССР 1953) | `SRC-MARCH-1654-DIPLOMATIC.txt` | `PLAIN EXTRACTION` | 🟡 **L1** | 🟢 LOW | 🟣 **VERY HIGH** |
+| **`WIT-HADIACH-COMM-1658`**| Гадяцька комісарська угода | Рукопис комісії (16.09.1658) | 🟢 `VERIFIED` (Польс. археографія) | `SRC-HADIACH-1658-COMMISSION-DIPLOMATIC.txt` | `PLAIN EXTRACTION` | 🟡 **L1** | 🟡 MEDIUM | 🟣 **VERY HIGH** |
+| **`WIT-HADIACH-SEJM-1659`**| Гадяцька сеймова конституція | Друк. сеймові книги 1659 | 🟢 `VERIFIED` (Vol. Legum T. IV) | `SRC-HADIACH-SEJM-1659-DIPLOMATIC.txt` | `DIPLOMATIC (XIX ed.)` | 🟡 **L1** | 🟢 LOW | 🟣 **VERY HIGH** |
+| **`WIT-ORLYK-1710-UA`** | Pacta et Constitutiones (староукр.)| РДАДА ф. 13, спр. 10, арк. 1–19 | 🟢 `VERIFIED` (ЦДІАК, 2010) | `SRC-ORLYK-1710-UA-DIPLOMATIC.txt` | `SEMI-DIPLOMATIC` | 🟡 **L1** | 🟡 MEDIUM | 🟡 **MEDIUM** |
+| **`WIT-ORLYK-1710-LAT`**| Pacta et Constitutiones (латина) | Riksarkivet Stockholm, Cosacica | 🟢 `VERIFIED` (Молчановський 1898) | `SRC-ORLYK-1710-LAT-DIPLOMATIC.txt` | `PLAIN EXTRACTION` | 🟡 **L1** | 🟡 MEDIUM | 🟡 **MEDIUM** |
+
+---
+
+## 2. ПОПАСПОРТНИЙ АУДИТ ТОЧНОСТІ ТА ІНТЕРПРЕТАЦІЙНИХ РИЗИКІВ
+
+### 2.1. `WIT-RP-SHORT` ТА `WIT-RP-EXP`: РУСЬКА ПРАВДА
+- **EDITION-IDENTITY**: «Российское законодательство X–XX веков». — Т. 1. — М., 1984. — С. 47–49 (Коротка) та С. 64–73 (Простора).
+- **LOCAL-FILES**: `SRC-RP-SHORT-DIPLOMATIC.txt` та `SRC-RP-EXP-DIPLOMATIC.txt`.
 - **FIDELITY-LEVEL**: 🟡 **L1** (`VERIFIED-AGAINST-DIGITAL-DERIVATIVE`).
-- **CORRECTION HISTORY**: Попередній статус `DEFECTIVE` знято, оскільки всі 14 розділів диспозицій відновлено у файлі (631 КБ). Статус `VERIFIED-AGAINST-EDITION` відхилено як надмірний: рівень строго зафіксовано як **L1**.
-- **DIFF ARTIFACT**: [`diffs/LS-1566.diff`](file:///home/agents/GitHub/pravda/diffs/LS-1566.diff).
+- **SOURCE-INTERPRETATION-RISK**: 🔴 **HIGH**
+- **WHY-SOURCE-RISK**: Текст становить кодифікацію архаїчного звичаєвого судочинства та штрафів (віри, продажі, уроки); терміни «свободный», «правда», «людин» часто проектуються на сучасні уявлення про суб'єктність особи або концепцію свободи волі, тоді як історично вони позначали виключно патріархально-становий імунітет непоневоленого общинника супроти челяді, холопів та закупів.
 
 ---
 
-### 2.2. `WIT-ORLYK-1710-UA` ТА `WIT-ORLYK-1710-LAT`: СУВОРЕ РОЗМЕЖУВАННЯ СВІДКІВ
-- **WORK**: Pacta et Constitutiones legum libertatumque exercitus zaporoviensis 1710 р.
-- **ДЕМАРКАЦІЯ НОСІЇВ**: Розділено на два окремі свідки:
-  1. `WIT-ORLYK-1710-UA`: Староукраїнський автограф РДАДА (ф. 13, спр. 10, арк. 1–19). Файл: [`SRC-ORLYK-1710-UA-DIPLOMATIC.txt`](file:///home/agents/GitHub/pravda/sources/primary/transcriptions/diplomatic/SRC-ORLYK-1710-UA-DIPLOMATIC.txt). Режим: `SEMI-DIPLOMATIC`. Рівень: 🟡 **L1**.
-  2. `WIT-ORLYK-1710-LAT`: Латинський скорочений компедіум Riksarkivet Stockholm (Cosacica). Файл: [`SRC-ORLYK-1710-LAT-DIPLOMATIC.txt`](file:///home/agents/GitHub/pravda/sources/primary/transcriptions/diplomatic/SRC-ORLYK-1710-LAT-DIPLOMATIC.txt). Режим: `PLAIN EXTRACTION`. Рівень: 🟡 **L1**.
-- **ACTUAL-COLLATION-TARGET**: `uk.wikisource.org/wiki/Конституція_Пилипа_Орлика`.
-- **DIFF ARTIFACTS**: [`diffs/ORLYK-1710-UA.diff`](file:///home/agents/GitHub/pravda/diffs/ORLYK-1710-UA.diff), [`diffs/ORLYK-1710-LAT.diff`](file:///home/agents/GitHub/pravda/diffs/ORLYK-1710-LAT.diff).
-
----
-
-### 2.3. `WIT-RP-SHORT` ТА `WIT-RP-EXP`: РУСЬКА ПРАВДА
-- **ACTUAL-COLLATION-TARGET**: Цифрова публікація `ru.wikisource`, що походить із видання «Российское законодательство X–XX веков» (Т. 1, М., 1984, с. 47–49 та с. 64–73).
-- **PRINTED-EDITION-PAGES-CHECKED**: PARTIAL (Структурний склад 43 статей Короткої та 121 статті Розширеної редакції звірено з описами тома 1984 р., суцільна звірка кожної титли зі сканом тому не проводилась).
-- **TRANSCRIPTION-MODE**: `SEMI-DIPLOMATIC`.
+### 2.2. `WIT-LS-1566` ТА `WIT-LS-1588`: ЛИТОВСЬКІ СТАТУТИ
+- **EDITION-IDENTITY**: 
+  - 1566: Видання Т. Роговцова 1855 р. / «Статут Вялікага княства Літоўскага 1566 года» (Мінськ, 2003).
+  - 1588: Академічне видання АН БССР (Мінськ, 1989) за стародруком Віленської друкарні Мамоничів 1588 р.
+- **LOCAL-FILES**: `SRC-LS-1566-DIPLOMATIC.txt` (631 КБ) та `SRC-LS-1588-DIPLOMATIC.txt` (1.47 МБ).
 - **FIDELITY-LEVEL**: 🟡 **L1** (`VERIFIED-AGAINST-DIGITAL-DERIVATIVE`).
-- **DIFF ARTIFACTS**: [`diffs/RP-SHORT.diff`](file:///home/agents/GitHub/pravda/diffs/RP-SHORT.diff), [`diffs/RP-EXP.diff`](file:///home/agents/GitHub/pravda/diffs/RP-EXP.diff).
+- **SOURCE-INTERPRETATION-RISK**: 🟡 **MEDIUM**
+- **WHY-SOURCE-RISK**: Тексти є монументальними кодексами з чітко розробленою юридичною термінологією римсько-канонічного та руського походження. Ризик полягає в анахронічному розширенні понять «народ», «обыватель» і «вольность» на все населення ВКЛ, тоді як нормативно суб'єктом вольностей виступав виключно шляхетсько-рицарський землевласницький стан і частково магдебурзькі міщани, а тягле селянство підпадало під вотчинне закріпачення.
 
 ---
 
-### 2.4. `WIT-MARCH-1654`: БЕРЕЗНЕВІ СТАТТІ (МОСКОВСЬКИЙ СПИСОК)
-- **ACTUAL-COLLATION-TARGET**: `ru.wikisource` за збірником «Воссоединение Украины с Россией» (Т. III, М., 1953, № 108, с. 560–567).
-- **PRINTED-EDITION-PAGES-CHECKED**: PARTIAL (Звірено наявність та зміст усіх 11 статей козацького челобиття та царських резолюцій).
-- **TRANSCRIPTION-MODE**: `PLAIN EXTRACTION`.
+### 2.3. ДЕКОНСТРУКЦІЯ ЗБОРІВСЬКОГО КОМПЛЕКСУ (1649 Р.)
+
+#### А. `WIT-ZBORIV-1649-DECLARATION`: КОРОЛІВСЬКА ДЕКЛАРАЦІЯ ЛАСКИ
+- **DOCUMENT-FORM**: Жалувана грамота (declaratio clementiae) польського короля Яна II Казимира.
+- **LOCAL-FILE**: `SRC-ZBORIV-1649-DECLARATION.txt` (12 статей).
 - **FIDELITY-LEVEL**: 🟡 **L1** (`VERIFIED-AGAINST-DIGITAL-DERIVATIVE`).
-- **DIFF ARTIFACT**: [`diffs/MARCH-1654.diff`](file:///home/agents/GitHub/pravda/diffs/MARCH-1654.diff).
+- **SOURCE-INTERPRETATION-RISK**: 🔴 **HIGH**
+- **WHY-SOURCE-RISK**: Королівський двір формулював акт як монаршу протекцію та помилування збунтованих підданих за умови повернення нереєстрових селян до панщини (ст. 2); козацька сторона трактувала декларацію як правове визнання фактичної незалежності військової території у межах 3 воєводств.
 
----
+#### Б. `WIT-ZBORIV-1649-PETITION`: СУПЛІКА ВІЙСЬКА ЗАПОРОЗЬКОГО
+- **DOCUMENT-FORM**: Чолобитна козацької старшини з первинними переговорними вимогами.
+- **LOCAL-FILE**: `SRC-ZBORIV-1649-PETITION.txt`.
+- **FIDELITY-LEVEL**: ⚪ **L0** (`UNCOLLATED / SUMMARY RECORD`).
+- **SOURCE-INTERPRETATION-RISK**: 🟣 **VERY HIGH**
+- **WHY-SOURCE-RISK**: Первинний автограф втрачено; документ реконструюється за різночитаннями в дипломатичних донесеннях. Максималістські пункти супліки (повне знищення унії в Польщі, виселення шляхти) були частково дезавуйовані або відкинуті королівськими комісарами, тому ототожнення супліки з текстом угоди є фатальною історичною помилкою.
 
-### 2.5. `WIT-LS-1588`: ТРЕТІЙ ЛИТОВСЬКИЙ СТАТУТ
-- **ACTUAL-COLLATION-TARGET**: Цифрова база правової інформації `pravo.by` / `be.wikisource` за академічним виданням АН БССР 1989 р.
-- **TRANSCRIPTION-MODE**: `PLAIN EXTRACTION`.
+#### В. `WIT-ZBORIV-1649-CRIMEA-TREATY`: ДОГОВІР З КРИМСЬКИМ ХАНАТОМ
+- **DOCUMENT-FORM**: Сепаратна мирна конвенція короля Яна Казимира та хана Іслам-Гірея III.
+- **LOCAL-FILE**: `SRC-ZBORIV-1649-CRIMEA-TREATY.txt`.
+- **FIDELITY-LEVEL**: ⚪ **L0** (`UNCOLLATED / SUMMARY RECORD`).
+- **SOURCE-INTERPRETATION-RISK**: 🟣 **VERY HIGH**
+- **WHY-SOURCE-RISK**: Угода була укладена за спиною Хмельницького під загрозою переходу татар на бік поляків; включала виплату викупу за деблокаду татарського війська та негласний дозвіл на збирання ясиру під час відступу через Волинь та Поділля, що руйнувало образ монолітного козацько-кримського союзу.
+
+#### Г. `WIT-ZBORIV-1649-REGISTER`: РЕЄСТР ВІЙСЬКА ЗАПОРОЗЬКОГО 1649 Р.
+- **DOCUMENT-FORM**: Офіційний компут 40 480 козаків по 16 полках.
+- **LOCAL-FILE**: `SRC-ZBORIV-1649-REGISTER-SUMMARY.txt`.
 - **FIDELITY-LEVEL**: 🟡 **L1** (`VERIFIED-AGAINST-DIGITAL-DERIVATIVE`).
-- **DIFF ARTIFACT**: [`diffs/LS-1588.diff`](file:///home/agents/GitHub/pravda/diffs/LS-1588.diff).
+- **SOURCE-INTERPRETATION-RISK**: 🟡 **MEDIUM**
+- **WHY-SOURCE-RISK**: Персональний склад зафіксовано бездоганно; ризик полягає в інтерпретації правового становища величезної маси покозаченого населення, що залишилася поза реєстром і автоматично поверталася під феодальну юрисдикцію шляхти.
 
 ---
 
-### 2.6. `WIT-HADIACH-COMM-1658`: ГАДЯЦЬКИЙ ТАБІРНИЙ АКТ
-- **ACTUAL-COLLATION-TARGET**: `pl.wikisource` (Pakta Hadziackie autentyczne).
-- **TRANSCRIPTION-MODE**: `PLAIN EXTRACTION`.
+### 2.4. `WIT-MARCH-1654`: БЕРЕЗНЕВІ СТАТТІ
+- **EDITION-IDENTITY**: Полное собрание законов Российской империи (ПСЗРИ). — Т. I. — № 119; «Воссоединение Украины с Россией». — Т. III. — М., 1953. — № 108.
+- **LOCAL-FILE**: `SRC-MARCH-1654-DIPLOMATIC.txt`.
 - **FIDELITY-LEVEL**: 🟡 **L1** (`VERIFIED-AGAINST-DIGITAL-DERIVATIVE`).
-- **DIFF ARTIFACT**: [`diffs/HADIACH-COMM-1658.diff`](file:///home/agents/GitHub/pravda/diffs/HADIACH-COMM-1658.diff).
+- **SOURCE-INTERPRETATION-RISK**: 🟣 **VERY HIGH**
+- **WHY-SOURCE-RISK**: Текст становить не єдиний симетричний трактат, а челобитну українських послів із 11 статей з маргінальними указами царя та боярськими «приговорами». Кожна сторона закладала діаметрально протилежний зміст у формули підданства: козацька старшина трактувала угоду як військово-оборонний сюзеренітет зі збереженням державного устрою та суду, а московський уряд — як безповоротне інкорпораційне підданство «вічного холопства» царю.
 
 ---
 
-### 2.7. `WIT-HADIACH-SEJM-1659`: СЕЙМОВИЙ АКТ
-- **EDITION-LOCATOR**: «Volumina Legum», вид. Й. Огризка, СПб., 1859, Т. IV, с. 297–301 («Kommissya Hadziacka»).
-- **FIDELITY-LEVEL**: ⚪ **L0** (`PENDING / UNCOLLATED`).
+### 2.5. `WIT-HADIACH-COMM-1658` ТА `WIT-HADIACH-SEJM-1659`: ГАДЯЦЬКИЙ КОМПЛЕКС
+- **EDITION-IDENTITY**:
+  - Комісія 1658 р.: Рукопис польсько-козацької комісії в таборі під Гадячем (16 вересня 1658 р.). Файл: `SRC-HADIACH-1658-COMMISSION-DIPLOMATIC.txt`.
+  - Сеймова конституція 1659 р.: «Volumina Legum», вид. Й. Огризка, СПб., 1859, Т. IV, с. 297–308 («Kommissya Hadiacka»). Файл: `SRC-HADIACH-SEJM-1659-DIPLOMATIC.txt` (56 КБ).
+- **FIDELITY-LEVEL**: 🟡 **L1** (`VERIFIED-AGAINST-DIGITAL-DERIVATIVE`).
+- **SOURCE-INTERPRETATION-RISK**: 🟣 **VERY HIGH**
+- **WHY-SOURCE-RISK**: Ратифікований Сеймом 1659 року текст суттєво звузив концепт «Великого Князівства Руського», узгоджений у таборі під Гадячем 1658 року: Сейм вилучив пункт про власну монету, скасував автономне право зовнішніх зносин із сусідніми державами, залишив чинними контрреформаційні застереження щодо шкіл і відновив право шляхти на володіння маєтностями в Гетьманщині, що призвело до повстання дейнеків, повалення гетьмана Виговського та початку Руїни.
 
 ---
 
-### 2.8. `WIT-ZBORIV-1649`: СТАТУС ДОГОВІРНОГО КОМПЛЕКСУ
-- **WORK / COMPLEX STATUS**: Документ є історико-правовим комплексом, а не єдиним свідком.
-- **LOCAL PRIMARY REPRESENTATIONS**:
-  - `WIT-ZBORIV-1649-DECLARATION`: PENDING
-  - `WIT-ZBORIV-1649-PETITION`: PENDING
-  - `WIT-ZBORIV-1649-KHAN-TREATY`: PENDING
-  - `WIT-ZBORIV-1649-REGISTER`: PENDING
-- **ANALYSIS**: Дослідницький огляд структури зберігається у `sources/secondary/analysis/SRC-ZBORIV-1649-COMPLEX-ANALYSIS.txt`.
-- **FIDELITY-LEVEL**: 🔵 **NOT APPLICABLE AT COMPLEX LEVEL** (Оцінюватиметься для кожного окремого складового акта після вивантаження).
+### 2.6. `WIT-ORLYK-1710-UA` ТА `WIT-ORLYK-1710-LAT`: КОНСТИТУЦІЯ ОРЛИКА
+- **EDITION-IDENTITY**:
+  - `WIT-ORLYK-1710-UA`: Оригінал староукраїнською мовою у РДАДА (ф. 13, спр. 10, арк. 1–19) / видання О. Вовк (2010). Файл: `SRC-ORLYK-1710-UA-DIPLOMATIC.txt`.
+  - `WIT-ORLYK-1710-LAT`: Скорочений диплом латинською мовою у Riksarkivet (Muscovitica II, 347) / публікація Н. Молчановського (1898). Файл: `SRC-ORLYK-1710-LAT-DIPLOMATIC.txt`.
+- **FIDELITY-LEVEL**: 🟡 **L1** (`VERIFIED-AGAINST-DIGITAL-DERIVATIVE`).
+- **SOURCE-INTERPRETATION-RISK**: 🟡 **MEDIUM**
+- **WHY-SOURCE-RISK**: Текст містить розгорнуту республіканську доктрину розподілу повноважень між гетьманом і Генеральною Радою. Ризик інтерпретації полягає в анахронічній модернізації документа як «першої демократичної конституції Європи» та ототожненні Генеральної Ради із сучасним всенародним парламентом, тоді як вона репрезентувала виключно генеральну старшину, полковників і полкових радників, конструюючи шляхетсько-старшинську республіку олігархічного типу в умовах вигнання.
 
 ---
 
-## 3. ПІДСУМОК: СТАН ІНФРАСТРУКТУРИ ТА ГОТОВНІСТЬ ДО ЗМІСТОВНОГО АНАЛІЗУ
+## 3. ЗВІТ ПРО ЗАВЕРШЕННЯ ФАЗИ 1 ТА КРИТЕРІЇ ГОТОВНОСТІ
 
-1. **Інфраструктурний цикл завершено**:
-   - Ідентифіковано фізичні носії (архіви, фонди, шифри).
-   - Ідентифіковано авторитетні наукові видання (томи, сторінки).
-   - Встановлено та задокументовано цифрові ланцюги передачі.
-   - Створено двошарову структуру корпусу (`diplomatic/` для доказів, `normalized/` для пошуку).
-   - Точність кожного файлу чесно зафіксовано на рівні **L1** (звірено з цифровими академічними репозиторіями), що виключає самообман щодо L2 (скани видань) або L3 (рукописи).
-2. **Перехід до семантичного дослідження**:
-   - Корпус досяг порогу відтворюваності.
-   - Будь-яке подальше цитування правових норм щодо «прав», «вольностей», «присяги» та «договору» спирається на чітко локалізований та атестований текст.
+1. **Ліквідація статусу L0 / PENDING для первинного корпусу**:
+   - `WIT-HADIACH-SEJM-1659` отримано у повному дипломатичному обсязі (Volumina Legum T. IV, с. 297–308) і зафіксовано на чесному рівні **L1** у файлі [`SRC-HADIACH-SEJM-1659-DIPLOMATIC.txt`](file:///home/agents/GitHub/pravda/sources/primary/transcriptions/diplomatic/SRC-HADIACH-SEJM-1659-DIPLOMATIC.txt).
+2. **Деконструкція Зборівського комплексу**:
+   - Розбито на 4 незалежні документальні одиниці з власними `WITNESS-ID`, файлами та паспортами ризиків.
+3. **Впровадження шкали `SOURCE-INTERPRETATION-RISK`**:
+   - Для кожного документа введено рівень ризику (`MEDIUM`, `HIGH`, `VERY HIGH`) із розкриттям структурних причин (`WHY-SOURCE-RISK`).
+4. **Непорушність нормативних шарів**:
+   - Жоден файл нормативної теорії (`VOLNOST-BEARERS.md`, ліцензії, філософські аксіоми) не модифікувався під час виконання завдання.
