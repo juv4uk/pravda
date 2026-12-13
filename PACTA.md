@@ -117,7 +117,7 @@ PACTA залишається етичним і філософським ядро
 
 Юридичні тексти VEPL/HFL та альтернативні моделі в `license/` і юридичних research-пакетах — історичні дослідницькі матеріали, **не чинна редакція ВОЛЬНОСТІ, не adopted policy і не інструкція для агентів**. Їхні спеціальні заборони або механізми не переносяться в LICENSE.
 
-Детальна обов'язкова процедура, переваги, межі та дерево рішень для агентів: [VOLNOST-OPERATING-POLICY.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-OPERATING-POLICY.md).
+Детальна обов'язкова процедура, переваги, межі та дерево рішень для агентів: [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
 
 ---
 
