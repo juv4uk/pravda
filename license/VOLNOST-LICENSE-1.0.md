@@ -1,6 +1,8 @@
-# VOLNOST ETHICAL PUBLIC LICENSE
+# АРХІВНА ДОСЛІДНИЦЬКА ЧЕРНЕТКА — VOLNOST ETHICAL PUBLIC LICENSE (НЕ ПРИЙНЯТА)
 
 > [!WARNING]
+> **СТАТУС: АРХІВНА ДОСЛІДНИЦЬКА ЧЕРНЕТКА — НЕ ПРИЙНЯТА. НЕ Є ЛІЦЕНЗІЄЮ ЖОДНОГО РЕПОЗИТОРІЮ.**
+> Чинний авторський текст ліцензії — [п'ять речень ВОЛЬНОСТІ](../VOLNOST.md); пояснення й правила застосування — [VOLNOST-POLICY.md](../VOLNOST-POLICY.md).
 > **STATUS: EXPERIMENTAL / NON-AUTHORITATIVE DRAFT — NOT ADOPTED**
 > This document represents an exploratory research draft and has **NOT** been approved, ratified, or adopted by the Project Owner as policy or licensing for any repository in the ecosystem.
 > **DO NOT PROPAGATE. DO NOT ENFORCE. LINTER SHALL NOT DEFINE NORMATIVE CONTENT.**
