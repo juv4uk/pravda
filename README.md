@@ -88,6 +88,7 @@ PRAVDA
 | Документ | Роль |
 |----------|------|
 | **[VOLNOST.md](VOLNOST.md)** | Канонічні 5 речень ліцензії |
+| [VOLNOST-APPLICATION.md](VOLNOST-APPLICATION.md) | Повне пояснення змісту, переваг, меж і застосування ВОЛЬНОСТІ |
 | **[PACTA.md](PACTA.md)** | Етика майстерні |
 | **[GETTING-STARTED.md](GETTING-STARTED.md)** | Рівні читання для новачка |
 | [HISTORICAL-CLAIMS-REGISTER.md](HISTORICAL-CLAIMS-REGISTER.md) | Атомарні історичні свідчення |
