@@ -59,6 +59,19 @@ the ecosystem contract take precedence if they conflict.
 - Always `git fetch` before push; inspect the diff and run relevant checks.
 - Do not rewrite Git history or turn unknown provenance into an assumption.
 
+## Ліцензійна політика — обов'язково для кожного агента
+
+**Наш авторський внесок, права на який належать власнику або щодо якого він має підтверджене право ліцензування, — під ВОЛЬНІСТЮ. Чужа робота — під її власною ліцензією.** Ні акаунт, ні репозиторій, ні форк, ні mirror, ні факт копіювання або генерації не змінюють авторство чи ліцензію.
+
+- Перед будь-яким перенесенням, зміною або публікацією прочитай [VOLNOST-POLICY.md](VOLNOST-POLICY.md), кореневий LICENSE, NOTICE, LICENSES/ та документи provenance.
+- Класифікуй матеріал як OWNER_ORIGINAL / THIRD_PARTY / MIXED / NOT_VERIFIED. Для невідомого походження — BLOCK / NOT_VERIFIED; не вигадуй права й передавай точне питання власнику.
+- Не перелiцензовуй upstream, форки, імпортовані дерева, залежності, датасети, моделі, переклади, медіа та внески інших авторів. Зберігай їхні ліцензії, copyright, attribution та NOTICE.
+- У змішаному репозиторії позначай точний файл/каталог/commit scope. Не заявляй, що весь репозиторій під ВОЛЬНІСТЮ, якщо є сторонні частини.
+- Канонічні LICENSE і VOLNOST.md — незмінний дослівний текст; не додавай до них юридичних умов без прямого рішення власника. PACTA — філософія, не додаткова ліцензія; VEPL v1.0 — нератифікована чернетка, її не застосовувати.
+- LicenseRef-Volnist — локальна SPDX-позначка, не офіційний SPDX-listed ID і не OSI approval. Не називай ВОЛЬНІСТЬ GPL/MIT-compatible, copyleft/permissive чи OSI-approved без офіційної підстави.
+
+Повний опис змісту, переваг, меж, SPDX та алгоритму агента — у [VOLNOST-POLICY.md](VOLNOST-POLICY.md). Цей документ має пріоритет над короткими переказами в README, але не розширює текст самої ліцензії.
+
 ## Repository boundary
 
 `pravda` is an owner-authored research repository about Ukrainian legal
