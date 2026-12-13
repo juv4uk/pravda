@@ -1,7 +1,7 @@
 ## Обов'язкова політика ліцензії ВОЛЬНІСТЬ
 
 Канонічний текст — [LICENSE](LICENSE) та [VOLNOST.md](VOLNOST.md); повний
-посібник застосування — [VOLNOST-APPLICATION.md](VOLNOST-APPLICATION.md).
+посібник застосування — [VOLNOST-POLICY.md](VOLNOST-POLICY.md).
 
 - Уся підтверджена власна авторська робота цього проєкту поширюється під
   ВОЛЬНІСТЮ. Не замінюйте її GPL, MIT, Apache, BSD чи іншою ліцензією за
