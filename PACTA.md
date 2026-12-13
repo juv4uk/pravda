@@ -125,7 +125,7 @@ GPL-місток чи гібрид.
 на авторську частину, на яку проєкт має належні права.
 
 Повний порядок застосування, переваги та чесно визначені межі тексту:
-[VOLNOST-APPLICATION.md](VOLNOST-APPLICATION.md).
+[VOLNOST-POLICY.md](VOLNOST-POLICY.md).
 
 ## Підсумок
 
