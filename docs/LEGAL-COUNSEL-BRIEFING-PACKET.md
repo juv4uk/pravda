@@ -1,10 +1,11 @@
-# LEGAL COUNSEL BRIEFING PACKET: VOLNOST ETHICAL PUBLIC LICENSE (VEPL v1.0)
+# АРХІВНА ДОСЛІДНИЦЬКА ДОВІДКА — НЕПРИЙНЯТИЙ ПРОЄКТ VEPL 1.0
 
 > [!WARNING]
 > **СТАТУС: АРХІВНА ДОСЛІДНИЦЬКА ЧЕРНЕТКА — НЕ ПРИЙНЯТА, НЕ ЧИННА ЛІЦЕНЗІЯ І НЕ ІНСТРУКЦІЯ ДЛЯ АГЕНТІВ.**
 > This document represents an exploratory research draft and has **NOT** been approved, ratified, or adopted by the Project Owner as policy or licensing for any repository in the ecosystem.
 > **НЕ ПОШИРЮВАТИ ЯК ЧИННІ УМОВИ. НЕ ЗАСТОСОВУВАТИ. НЕ ПЕРЕНОСИТИ ДО LICENSE, README АБО AGENTS ЯК НОРМУ. ЛІНТЕР НЕ ВИЗНАЧАЄ НОРМАТИВНИЙ ЗМІСТ.**
 > Methodology in effect: `SOURCE → EXTRACTION → RESEARCH → NORMATIVE`. We are currently at .
+> **Чинна «ВОЛЬНІСТЬ» — лише п'ять речень у [LICENSE](../LICENSE) та дослівній копії [VOLNOST.md](../VOLNOST.md).** Її єдине міжрепозиторне пояснення: [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md). Ця довідка аналізує неприЙнятий VEPL-проєкт і не описує чинні умови.
 
 ## Практичний меморандум для юридичного радника та спеціалістів з міжнародного права й IP
 ### Архівна довідка: дослідницький знімок від 2026-09-05 · НЕ є готовою ліцензією або затвердженим завданням на її прийняття
