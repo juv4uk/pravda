@@ -2,7 +2,7 @@
 
 Наш підтверджений оригінальний авторський внесок — під ВОЛЬНІСТЮ. Чужі роботи, upstream-код, форки, vendor, submodule, пакети, залежності, дані, книги, моделі, ваги й медіа — під власними ліцензіями та notices. Кореневий LICENSE не перелицензовує автоматично все дерево.
 
-Прочитай [міжрепозиторну політику ВОЛЬНОСТІ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md) і [реєстр provenance](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
+Прочитай [міжрепозиторну політику ВОЛЬНОСТІ](https://github.com/juv4uk/pravda/blob/master/VOLNOST-POLICY.md) і [реєстр provenance](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
 
 **Переваги, які випливають із тексту:** вільне користування/вивчення/зміна/творення нового; взаємність волі; відмова від влади над наступником; рівність автора й користувача; орієнтир на більше можливостей і менше залежності; простий людський текст. Це цінності, не додаткові юридичні гарантії.
 
