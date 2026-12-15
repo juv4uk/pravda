@@ -5,7 +5,7 @@
 > Цей документ є дослідницькою чернеткою і **НЕ Є** прийнятою політикою чи чинною ліцензією для жодного репозиторію екосистеми.
 > **НЕ ПОШИРЮВАТИ. НЕ ВПРОВАДЖУВАТИ. LINTER SHALL NOT DEFINE NORMATIVE CONTENT.**
 > Чинна методологія: `SOURCE → EXTRACTION → RESEARCH → NORMATIVE`. Ми перебуваємо на етапі .
-> **Чинний текст «ВОЛЬНОСТІ» — лише п'ять речень у [кореневому LICENSE](../LICENSE) та його дослівній копії [VOLNOST.md](../VOLNOST.md).** Єдина міжрепозиторна політика: [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md). Ця чернетка не має сили й не може застосовуватися як ліцензія.
+> **Чинний текст «ВОЛЬНОСТІ» — лише п'ять речень у [кореневому LICENSE](../LICENSE) та його дослівній копії [VOLNOSTI.md](../VOLNOSTI.md).** Єдина міжрепозиторна політика: [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md). Ця чернетка не має сили й не може застосовуватися як ліцензія.
 
 ## Версія 1.0, вересень 2026 року
 
