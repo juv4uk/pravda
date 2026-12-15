@@ -22,7 +22,7 @@
 Автор стоїть перед цими словами так само, як і кожен інший.
 ```
 
-Це канонічний текст ВОЛЬНОСТІ для підтвердженої авторської роботи PRAVDA. Він не перелицензовує сторонні тексти, джерела, цитати, корпуси чи інші запозичені матеріали: для них діють власні умови та notices. Це не кодекс покарань і не суд — це слово майстра до майстра.
+Це канонічний текст ВОЛЬНОСТЕЙ для підтвердженої авторської роботи PRAVDA. Він не перелицензовує сторонні тексти, джерела, цитати, корпуси чи інші запозичені матеріали: для них діють власні умови та notices. Це не кодекс покарань і не суд — це слово майстра до майстра.
 
 → Повний текст: [VOLNOSTI.md](VOLNOSTI.md)  
 → Межі авторства, переваги та правила для агентів: [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md)
@@ -41,7 +41,7 @@
         ↓
 PACTA (етика відношення)
         ↓
-VOLNOST (5 речень ліцензії)
+ВОЛЬНОСТІ (5 речень)
 ```
 
 3. Один ключовий принцип:  
@@ -68,7 +68,7 @@ VOLNOST (5 речень ліцензії)
 - `semantics/` і `dictionary/` — семантика *право*, *вольність*, *влада*, *ряд* тощо
 - `research/` — 17+ монографічних розвідок по епохах
 - `RED-TEAM-AUDIT*.md` — внутрішні аудити на слабкі місця
-- `license/` — архівні чернетки (superseded). Актуальне — тільки VOLNOST
+- `license/` — архівні чернетки (superseded). Актуальне — тільки VOLNOSTI
 
 ---
 
@@ -78,7 +78,7 @@ VOLNOST (5 речень ліцензії)
 
 It is the cradle of:
 - **PACTA** — workshop ethics (master to master)
-- **VOLNOST** — a five-sentence living license
+- **VOLNOSTI** — a five-sentence ethical statement
 
 Core idea: freedom to create must not become power over the next person. The author stands under the same words as everyone else.
 
