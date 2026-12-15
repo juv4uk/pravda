@@ -2,7 +2,7 @@
 
 **Наша підтверджена оригінальна робота власника — під ВОЛЬНІСТЮ. Чужі роботи — під ліцензіями їхніх правовласників. Змішане — розділити. Невідоме — NOT_VERIFIED / BLOCK / ASK-OWNER.** Це постійний вибір власника: агент не повинен щоразу перепитувати про ліцензію нового підтвердженого авторського файла.
 
-Канонічна повна політика для всіх репозиторіїв: [ecosystem/docs/policy/VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md). Єдине публічне дзеркало: [docs/LICENSING-POLICY.md](docs/LICENSING-POLICY.md). Реєстр походження: [ecosystem/docs/policy/REPOSITORIES-LICENSE-AUDIT.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
+Канонічна повна політика для всіх репозиторіїв: [ecosystem/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md). Єдине публічне дзеркало: [docs/LICENSING-POLICY.md](docs/LICENSING-POLICY.md). Реєстр походження: [ecosystem/docs/policy/REPOSITORIES-LICENSE-AUDIT.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
 
 - Класифікуй кожний матеріал як OWNER_ORIGINAL / THIRD_PARTY / MIXED / NOT_VERIFIED. GitHub owner, назва репозиторію, fork, mirror, import, commit або наявність файла не доводять авторства чи права на перелiцензування.
 - Для OWNER_ORIGINAL застосовуй ВОЛЬНІСТЬ у межах підтвердженого права власника. Для зовнішнього контриб'ютора потрібна явна ліцензійна заява/умова внеску та підтверджене право її надати; не припускай автоматичного передавання прав.
