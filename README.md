@@ -30,9 +30,9 @@ Research into the thousand-year Ukrainian legal tradition of will, bound authori
 **Найкоротший шлях:**
 
 1. Прочитай [**GETTING-STARTED.md**](GETTING-STARTED.md) (рівні читання)
-2. Або одразу [**VOLNOST.md**](VOLNOST.md) — п'ять речень, що є ліцензією
+2. Або одразу [**VOLNOSTI.md**](VOLNOSTI.md) — п'ять речень, що є ліцензією
 
-### ВОЛЬНІСТЬ (ядро)
+### ВОЛЬНОСТІ (ядро)
 
 ```text
 Цей твір дано тобі для вільного користування, вивчення, зміни й творення нового.
@@ -55,7 +55,7 @@ Research into the thousand-year Ukrainian legal tradition of will, bound authori
 ## Про проєкт · About
 
 **PRAVDA** — фундаментальний дослідницький репозиторій екосистеми.  
-Він є колискою етики майстерні [PACTA](PACTA.md) та ліцензії [ВОЛЬНІСТЬ](VOLNOST.md), яку застосовуємо до підтвердженої оригінальної роботи власника; сторонні твори зберігають власні ліцензії.
+Він є колискою етики майстерні [PACTA](PACTA.md) та ліцензії [ВОЛЬНОСТІ](VOLNOSTI.md), яку застосовуємо до підтвердженої оригінальної роботи власника; сторонні твори зберігають власні ліцензії.
 
 ### Архітектура думки
 
@@ -68,7 +68,7 @@ PRAVDA
   ├── PACTA.md
   │   Етика майстерні: відношення, симетрія, зв'язана влада
   │         ↓
-  └── VOLNOST.md
+  └── VOLNOSTI.md
       Канонічний текст ліцензії для підтвердженого авторського внеску; сторонні матеріали зберігають власні умови
 ```
 
@@ -89,7 +89,7 @@ PRAVDA
 
 | Документ | Роль |
 |----------|------|
-| **[VOLNOST.md](VOLNOST.md)** | Канонічні 5 речень ліцензії |
+| **[VOLNOSTI.md](VOLNOSTI.md)** | Канонічні 5 речень ліцензії |
 | **[PACTA.md](PACTA.md)** | Етика майстерні |
 | **[GETTING-STARTED.md](GETTING-STARTED.md)** | Рівні читання для новачка |
 | [HISTORICAL-CLAIMS-REGISTER.md](HISTORICAL-CLAIMS-REGISTER.md) | Атомарні історичні свідчення |
@@ -107,7 +107,7 @@ It is the cradle of:
 
 Core stance: any attempt to turn received freedom into unilateral power over the next person is rejected. The author stands under the same words as everyone else. This is deliberately *not* a punitive legal code.
 
-Start with [GETTING-STARTED.md](GETTING-STARTED.md) or go straight to [VOLNOST.md](VOLNOST.md).
+Start with [GETTING-STARTED.md](GETTING-STARTED.md) or go straight to [VOLNOSTI.md](VOLNOSTI.md).
 
 ---
 
@@ -117,7 +117,7 @@ Start with [GETTING-STARTED.md](GETTING-STARTED.md) or go straight to [VOLNOST.m
 pravda/
 ├── README.md                  # Фасад і навігація
 ├── GETTING-STARTED.md         # Рівні читання (новий вхід)
-├── VOLNOST.md                 # 5 речень ліцензії
+├── VOLNOSTI.md                 # 5 речень ліцензії
 ├── PACTA.md                   # Етика майстерні
 ├── LICENSE                    # Той самий текст ВОЛЬНОСТІ
 │
@@ -136,7 +136,7 @@ pravda/
 
 > Будь-яка спроба створити юридичний кодекс покарань неминуче робить автора «суворим дядьком» і верховним суддею, відтворюючи ту саму владу, яку ми прагнули зв'язати.
 
-Тому юридичні чернетки в `license/` мають **архівний статус**. Актуальний результат — **[ВОЛЬНІСТЬ](VOLNOST.md)**.
+Тому юридичні чернетки в `license/` мають **архівний статус**. Актуальний результат — **[ВОЛЬНОСТІ](VOLNOSTI.md)**.
 
 ---
 
