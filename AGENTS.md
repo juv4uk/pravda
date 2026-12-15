@@ -5,11 +5,11 @@
 Канонічна повна політика для всіх репозиторіїв: [ecosystem/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md). Єдине публічне дзеркало: [docs/LICENSING-POLICY.md](docs/LICENSING-POLICY.md). Реєстр походження: [ecosystem/docs/policy/REPOSITORIES-LICENSE-AUDIT.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
 
 - Класифікуй кожний матеріал як OWNER_ORIGINAL / THIRD_PARTY / MIXED / NOT_VERIFIED. GitHub owner, назва репозиторію, fork, mirror, import, commit або наявність файла не доводять авторства чи права на перелiцензування.
-- Для OWNER_ORIGINAL застосовуй ВОЛЬНІСТЬ у межах підтвердженого права власника. Для зовнішнього контриб'ютора потрібна явна ліцензійна заява/умова внеску та підтверджене право її надати; не припускай автоматичного передавання прав.
+- Для OWNER_ORIGINAL застосовуй ВОЛЬНОСТІ у межах підтвердженого права власника. Для зовнішнього контриб'ютора потрібна явна ліцензійна заява/умова внеску та підтверджене право її надати; не припускай автоматичного передавання прав.
 - Для AI/service-generated результату перевіряй умови сервісу, походження вхідних матеріалів і право на подальше використання/ліцензування. Такий результат не стає автоматично авторською роботою власника.
 - Зберігай чужі LICENSE, COPYING, NOTICE, SPDX, copyright, attribution та provenance. Кореневий LICENSE не перелiцензовує upstream, залежності, книги, переклади, корпуси, моделі чи медіа.
 - Переваги задуму: зрозумілість і стислість; свобода користування, вивчення, зміни й творення нового; взаємність; відмова від панування над наступниками; більше можливостей і менше залежності; рівність автора й отримувача; технологічна нейтральність. Це етичні/комунікаційні переваги, не приховані юридичні гарантії.
-- Не називай ВОЛЬНІСТЬ MIT/GPL/Apache-compatible, OSI-approved, public domain, copyleft чи permissive без офіційної підстави. LicenseRef-VOLNOSTI — локальний SPDX LicenseRef, не стандартний SPDX short ID і не схвалення.
+- Не називай ВОЛЬНОСТІ MIT/GPL/Apache-compatible, OSI-approved, public domain, copyleft чи permissive без офіційної підстави. LicenseRef-VOLNOSTI — локальний SPDX LicenseRef, не стандартний SPDX short ID і не схвалення.
 - Не змінюй п'ятиреченнєвий LICENSE/VOLNOSTI.md без прямого рішення власника; PACTA — етичне пояснення, VEPL/HFL — нератифіковані чернетки.
 
 <!-- SENS-DOMAIN-LADDER-2026-10-08:BEGIN -->
