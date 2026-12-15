@@ -10,7 +10,7 @@
 - Зберігай чужі LICENSE, COPYING, NOTICE, SPDX, copyright, attribution та provenance. Кореневий LICENSE не перелiцензовує upstream, залежності, книги, переклади, корпуси, моделі чи медіа.
 - Переваги задуму: зрозумілість і стислість; свобода користування, вивчення, зміни й творення нового; взаємність; відмова від панування над наступниками; більше можливостей і менше залежності; рівність автора й отримувача; технологічна нейтральність. Це етичні/комунікаційні переваги, не приховані юридичні гарантії.
 - Не називай ВОЛЬНІСТЬ MIT/GPL/Apache-compatible, OSI-approved, public domain, copyleft чи permissive без офіційної підстави. LicenseRef-VOLNOSTI — локальний SPDX LicenseRef, не стандартний SPDX short ID і не схвалення.
-- Не змінюй п'ятиреченнєвий LICENSE/VOLNOST.md без прямого рішення власника; PACTA — етичне пояснення, VEPL/HFL — нератифіковані чернетки.
+- Не змінюй п'ятиреченнєвий LICENSE/VOLNOSTI.md без прямого рішення власника; PACTA — етичне пояснення, VEPL/HFL — нератифіковані чернетки.
 
 <!-- SENS-DOMAIN-LADDER-2026-10-08:BEGIN -->
 ## Чинна доменна доктрина SENS — для всіх агентів (2026-10-08)
@@ -46,7 +46,7 @@
 - Scope мовної політики — усі авторські репозиторії власника. Форки,
   дзеркала, vendored-залежності й upstream-код не стають авторськими через
   локальну присутність.
-- Канонічний текст `LICENSE`/`VOLNOST.md` не змінювати без прямого рішення;
+- Канонічний текст `LICENSE`/`VOLNOSTI.md` не змінювати без прямого рішення;
   пояснення меж ліцензії писати в README.
 - Перед commit будь-якого `.my`/`.wsm` запускати `my-lisp --oracle-check`.
 - Перед push завжди робити `git fetch`; commit/push виконувати лише після
@@ -68,7 +68,7 @@ the ecosystem contract take precedence if they conflict.
   English, identifiers, APIs, commands, quotations, and code exactly.
 - The language-policy scope is all owner-authored repositories. Forks, mirrors,
   vendored dependencies, and upstream code do not become authored by presence.
-- Do not alter canonical `LICENSE`/`VOLNOST.md` text without a direct owner
+- Do not alter canonical `LICENSE`/`VOLNOSTI.md` text without a direct owner
   decision; explain license boundaries in README.
 - Before committing any `.my`/`.wsm`, run `my-lisp --oracle-check`.
 - Always `git fetch` before push; inspect the diff and run relevant checks.
