@@ -55,7 +55,7 @@ Research into the thousand-year Ukrainian legal tradition of will, bound authori
 ## Про проєкт · About
 
 **PRAVDA** — фундаментальний дослідницький репозиторій екосистеми.  
-Він є колискою етики майстерні [PACTA](PACTA.md) та тексту ВОЛЬНОСТЕЙ(VOLNOSTI.md), яку застосовуємо до підтвердженої оригінальної роботи власника; сторонні твори зберігають власні ліцензії.
+Він є колискою етики майстерні [PACTA](PACTA.md) та тексту ВОЛЬНОСТЕЙ ([VOLNOSTI.md](VOLNOSTI.md)), який застосовуємо до підтвердженої оригінальної роботи власника; сторонні твори зберігають власні ліцензії.
 
 ### Архітектура думки
 
@@ -69,7 +69,7 @@ PRAVDA
   │   Етика майстерні: відношення, симетрія, зв'язана влада
   │         ↓
   └── VOLNOSTI.md
-      Канонічний текст ліцензії для підтвердженого авторського внеску; сторонні матеріали зберігають власні умови
+      Канонічний текст ВОЛЬНОСТЕЙ для підтвердженого авторського внеску; сторонні матеріали зберігають власні умови
 ```
 
 ### Що зібрано в репозиторії
@@ -103,7 +103,7 @@ PRAVDA
 
 It is the cradle of:
 - **PACTA** — workshop ethics (master speaking to master about relation, symmetry, and bound authority)
-- **VOLNOST** — a five-sentence living license used across the ecosystem
+- **VOLNOSTI** — a five-sentence ethical statement used across the ecosystem
 
 Core stance: any attempt to turn received freedom into unilateral power over the next person is rejected. The author stands under the same words as everyone else. This is deliberately *not* a punitive legal code.
 
@@ -119,7 +119,7 @@ pravda/
 ├── GETTING-STARTED.md         # Рівні читання (новий вхід)
 ├── VOLNOSTI.md                 # 5 речень ВОЛЬНОСТЕЙ
 ├── PACTA.md                   # Етика майстерні
-├── LICENSE                    # Той самий текст ВОЛЬНОСТІ
+├── LICENSE                    # Той самий текст ВОЛЬНОСТЕЙ
 │
 ├── sources/                   # Першоджерела
 ├── research/                  # Аналітика і тести влади
@@ -153,7 +153,7 @@ python3 scripts/guard-inbox-latency.py /path/to/guard-inbox.mylog
 
 ## Права та ВОЛЬНОСТІ
 
-Канонічний текст у [LICENSE](LICENSE) — п'ять речень ВОЛЬНОСТІ. Він визначає етичний принцип вільного користування, вивчення, зміни й творення нового, пам'ятання про волю іншого, недопущення влади над наступниками та прагнення залишати більше можливостей і менше залежності.
+Канонічний текст у [LICENSE](LICENSE) — п'ять речень ВОЛЬНОСТЕЙ. Він визначає етичний принцип вільного користування, вивчення, зміни й творення нового, пам'ятання про волю іншого, недопущення влади над наступниками та прагнення залишати більше можливостей і менше залежності.
 
 **Наша оригінальна робота — під ВОЛЬНОСТЯМИ; чужа робота — під її власною ліцензією.** Upstream, форки, дзеркала, імпортовані дерева, бібліотеки, залежності, сторонні тексти, дані, моделі й медіа зберігають свої LICENSE, COPYING, NOTICE, SPDX, copyright та атрибуцію. Сам факт розміщення в нашому репозиторії не змінює походження.
 
