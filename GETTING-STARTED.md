@@ -24,7 +24,7 @@
 
 Це канонічний текст ВОЛЬНОСТІ для підтвердженої авторської роботи PRAVDA. Він не перелицензовує сторонні тексти, джерела, цитати, корпуси чи інші запозичені матеріали: для них діють власні умови та notices. Це не кодекс покарань і не суд — це слово майстра до майстра.
 
-→ Повний текст: [VOLNOST.md](VOLNOST.md)  
+→ Повний текст: [VOLNOSTI.md](VOLNOSTI.md)  
 → Межі авторства, переваги та правила для агентів: [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md)
 
 ---
@@ -82,7 +82,7 @@ It is the cradle of:
 
 Core idea: freedom to create must not become power over the next person. The author stands under the same words as everyone else.
 
-Start with [VOLNOST.md](VOLNOST.md), then [PACTA.md](PACTA.md).
+Start with [VOLNOSTI.md](VOLNOSTI.md), then [PACTA.md](PACTA.md).
 
 ---
 
