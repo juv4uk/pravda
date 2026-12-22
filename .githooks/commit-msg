@@ -1,0 +1,18 @@
+#!/bin/sh
+set -eu
+
+fail() {
+    printf '%s\n' "Pravda commit guard: $1" >&2
+    exit 1
+}
+
+[ "$#" -eq 1 ] || fail "commit message path is required"
+message_file=$1
+[ -f "$message_file" ] || fail "commit message file does not exist"
+
+repo_root=$(git rev-parse --show-toplevel 2>/dev/null) || fail "cannot locate repository root"
+sh "$repo_root/scripts/clean-commit-message.sh" "$message_file" || fail "cannot clean commit message"
+
+if grep -Fq 'AHAPXICT' "$message_file"; then
+    fail "the owner Git display name belongs in Author/Committer metadata, not in commit messages"
+fi
