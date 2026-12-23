@@ -76,7 +76,7 @@
 {{reflist}}
 
 == Джерела та література ==
-* ''Гурбик А. О.'' [http://www.history.org.ua/?termin=Statuty_V Статути Великого князівства Литовського 1529, 1566, 1588] {{Webarchive|url=https://web.archive.org/web/20160419141214/http://history.org.ua/?termin=Statuty_V |date=19 квітня 2016 }} // {{ЕІУ|9|834}}
+* ''Гурбик А. О.'' [http://resource.history.org.ua/cgi-bin/eiu/history.exe?I21DBN=EIU&P21DBN=EIU&S21STN=1&S21REF=10&S21FMT=eiu_all&C21COM=S&S21CNR=20&S21P01=0&S21P02=0&S21P03=TRN%3D&S21COLORTERMS=0&S21STR=Statuty_V Статути Великого князівства Литовського 1529, 1566, 1588] {{Webarchive|url=https://web.archive.org/web/20160419141214/http://history.org.ua/?termin=Statuty_V |date=19 квітня 2016 }} // {{ЕІУ|9|834}}
 * Статут Великого княжества Литовского 1529 года. Минск. АН БССР. 1960. (vostlit.info) (архівна копія: 13 травня 2008) {{ref-ru}} (Сигизмунд I. Статут 1529 г.)
 * [http://litopys.org.ua/statut2/st1566.htm Статут Вялікага княства Літоўскага 1566 года.&nbsp;— Мінск, 2003.&nbsp;— С.35-263. За виданням 1855 року.] {{Webarchive|url=https://web.archive.org/web/20080613183638/http://litopys.org.ua/statut2/st1566.htm |date=13 червня 2008 }}
 * Статут Вялікага княства Літоўскага 1588. Тэксты. Даведнік. Каментарыі. Мінск., 1989. (starbel.narod.ru)
