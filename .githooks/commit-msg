@@ -14,5 +14,5 @@ repo_root=$(git rev-parse --show-toplevel 2>/dev/null) || fail "cannot locate re
 sh "$repo_root/scripts/clean-commit-message.sh" "$message_file" || fail "cannot clean commit message"
 
 if grep -Fq 'AHAPXICT' "$message_file"; then
-    fail "the owner Git display name belongs in Author/Committer metadata, not in commit messages"
+    fail "the author name AHAPXICT belongs in README, copyright lines and documents, not in commit messages; the Git name is juv4uk"
 fi
