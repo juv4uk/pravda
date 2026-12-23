@@ -20,7 +20,7 @@
 Власник вдячний за зроблену працю, але після [випадку 21.12.2026](https://github.com/juv4uk/wsm-desktop/blob/main/docs/audit/2026-12-21-second-law-review.md) насторожений. Довіру агент заслуговує ділом. [Чому так і повні правила](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md), [закони повністю](https://github.com/juv4uk/wsm-desktop/blob/main/AGENTS.md).
 <!-- OWNER-MAIN-COMMAND-20261223:END -->
 
-# ПОЛІТИКА ЗАСТОСУВАННЯ «ВОЛЬНОСТЕЙ» — ОБОВ'ЯЗКОВО ДЛЯ АГЕНТІВ
+# ПОЛІТИКА ЗАСТОСУВАННЯ ВОЛЬНОСТЕЙ — ОБОВ'ЯЗКОВО ДЛЯ АГЕНТІВ
 
 ## Це сховище — щит прав власника й ВОЛЬНОСТЕЙ
 
