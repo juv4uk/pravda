@@ -25,7 +25,7 @@
 Це канонічний текст ВОЛЬНОСТЕЙ для підтвердженої авторської роботи PRAVDA. Він не перелицензовує сторонні тексти, джерела, цитати, корпуси чи інші запозичені матеріали: для них діють власні умови та notices. Це не кодекс покарань і не суд — це слово майстра до майстра.
 
 → Повний текст: [VOLNOSTI.md](VOLNOSTI.md)  
-→ Межі авторства, переваги та правила для агентів: [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md)
+→ Межі авторства, переваги та правила для агентів: [LICENSING-POLICY.md](docs/LICENSING-POLICY.md)
 
 ---
 
