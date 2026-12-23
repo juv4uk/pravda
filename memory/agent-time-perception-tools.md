@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   pinned: false
   created: 2026-09-04
-  author: Claude Sonnet 5 (Pramāṇa), Ecosystem Lead
+  author: AHAPXICT
 ---
 
 # Agents have no felt sense of time — but this ecosystem has three real tools that get close

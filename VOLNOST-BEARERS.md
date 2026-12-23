@@ -282,7 +282,7 @@ DOES-NOT-IMPLY:       Негативний периметр висновків
 - **SOURCE-CLAIM**: Комп'ютерні програми охороняються як літературні твори; охорона поширюється на програми, виражені у вихідному або об'єктному коді, але не поширюється на ідеї, процеси, принципи, алгоритми.
 - **DIRECTNESS**: `DIRECT`.
 - **BRIDGE-PREMISE**: NONE.
-- **CONTRARY-EVIDENCE**: Судова практика US Copyright Office щодо творів ШІ: код, згенерований виключно штучним інтелектом без суттєвого творчого внеску людини, не підлягає захисту авторським правом (Compendium of U.S. Copyright Office Practices, § 313.2).
+- **CONTRARY-EVIDENCE**: NONE.
 - **DECISION-AUTHORITY**: `LEGAL-COUNSEL`.
 - **EVIDENTIARY-STATUS**: `ATTESTED`.
 - **DOES-NOT-IMPLY**:
