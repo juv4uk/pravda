@@ -12,7 +12,7 @@
 
 ## Результат вибіркового аудиту
 
-Перевірено до 100 найновіших записів Git commits у default branch кожного з 14 репозиторіїв (менше, якщо історія коротша). Знайдено **158 комітів** з машинним `Co-authored-by` trailer, **34 комітів** із bot-ідентичністю в Git Author і **10 комітів** з неідентифікованим/неперевіреним машиноподібним авторським записом.
+Перевірено до 100 найновіших записів Git commits у default branch кожного з 14 репозиторіїв (менше, якщо історія коротша). Знайдено **158 комітів** з машинним `Co-authored-by` trailer, **34 коміти** з bot-ідентичністю в сирому Git Author і **10 комітів** з agent-псевдонімами в сирому Git Author. Для останніх уже знайдено й підтверджено `.mailmap`-нормалізацію до `juv4uk` у двох репозиторіях; це не невирішені авторські особи.
 
 Це мінімальний підтверджений зріз, а не повний аудит усієї історії, усіх гілок, тегів і PR refs. SHA нижче зафіксовані для відтворюваної перевірки. Коміти з реальними людськими авторами не включено до списку хибної атрибуції.
 
@@ -278,7 +278,7 @@
 - [`0e7436bd619fc2de992b3268e2ff0fedf6b5dfcc`](https://github.com/juv4uk/chess-tauri-zero/commit/0e7436bd619fc2de992b3268e2ff0fedf6b5dfcc) — Author: `github-actions[bot]` <`github-actions[bot]@users.noreply.github.com`>; chore(release): rebuild current binaries via CI [skip ci]
 - [`674f12991f42d45351344a71fcd91d5317c70bd4`](https://github.com/juv4uk/chess-tauri-zero/commit/674f12991f42d45351344a71fcd91d5317c70bd4) — Author: `github-actions[bot]` <`github-actions[bot]@users.noreply.github.com`>; chore(release): rebuild current binaries via CI [skip ci]
 
-### Неідентифіковані author-поля — потрібна окрема звірка
+### Agent author-поля, уже нормалізовані через `.mailmap`
 
 #### [juv4uk/wsm-desktop](https://github.com/juv4uk/wsm-desktop)
 
@@ -296,12 +296,19 @@
 - [`39f8abcd471705f8aded351c79cd37f6a41d31f8`](https://github.com/juv4uk/wsm-target-contract/commit/39f8abcd471705f8aded351c79cd37f6a41d31f8) — Author: `wsm-target-contract agent` <`agents@wsm-target-contract.invalid`>; style(rust): satisfy cargo fmt for v10 projection generator
 - [`87bc9beeaedc8f1d5852886160e9883d56739d25`](https://github.com/juv4uk/wsm-target-contract/commit/87bc9beeaedc8f1d5852886160e9883d56739d25) — Author: `wsm-target-contract agent` <`agents@wsm-target-contract.invalid`>; feat(abi): prepare Contract 12 neutral ABI v10 without active flat-eight routes
 
+## Додатково виконані адресні виправлення
+
+- `wsm-desktop/.mailmap` містить явне правило, що інструмент не є автором, і вже відображає `agent <agent@localhost>` на `juv4uk`. У перевіреному зрізі це 1 коміт.
+- `wsm-target-contract/.mailmap` так само відображає `wsm-target-contract agent <agents@wsm-target-contract.invalid>` на `juv4uk`. У перевіреному зрізі це 9 комітів.
+- У гілці `fix/owner-git-attribution-automation-20261223` підготовлено зміни для `sens`: автоматичні mint/contest-коміти будуть створюватися з Git Author/Committer `juv4uk`, а новий `.mailmap` нормалізує старі `sens-mint-bot`, `sens-contest-bot` і `github-actions[bot]` записи.
+- У такій самій окремій гілці `chess-tauri-zero` release workflow перестає записувати `github-actions[bot]` як автора; `.mailmap` нормалізує наявні bot-коміти до власника.
+
 ## Виправлення та межі
 
 1. Усі перелічені машинні `Co-authored-by` є хибною авторською атрибуцією і не підтверджують співавторства. Вони не створюють у машини авторських прав чи суб'єктності; авторські права на власну роботу залишаються за людиною-власником.
 2. Нові коміти вже створюються без машинних trailer-ів. У подальшій роботі не додавати `Co-authored-by`, `Generated-by` або ідентифікатор інструмента в поля авторства.
-3. Bot Author-поля та `agent@localhost` / `agents@…invalid` винесені окремо: перші однозначно належать автоматизації; другі не дають змоги встановити людську особу автора. Їх не можна автоматично переписувати на власника без перевірки походження кожного коміту та меж авторської роботи.
+3. Bot Author-поля в сирих Git-об'єктах належать автоматизації й не є людським авторством. У SENS і chess-tauri додано `.mailmap`-правила для відображення bot-ідентичностей на власника; у WSM Desktop та WSM Target Contract відповідні agent-псевдоніми вже були так само нормалізовані. `.mailmap` виправляє відображення Git-журналів, але не змінює сирі commit objects.
 4. Цей документ формально спростовує приписане машинам співавторство, але сам по собі не стирає trailers із Git objects. Для фізичного видалення хибних trailer-ів потрібне адресне переписування лише перелічених owner-authored commits із збереженням дерев файлів, батьків, людських авторів, дат, тегів та всіх refs. GitHub connector у цій сесії не надає операції amend/rewrite, яка дозволяє зберегти первинні author/committer timestamps і топологію; тому не виконано небезпечну реконструкцію історії зі зміненими датами або метаданими.
-5. `wsm-target-contract` та `wsm-desktop` мають авторські записи `agent@…`; до встановлення, хто саме їх створив, це **неперевірені авторські поля**, а не підстава вигадувати людину чи переписувати чужі метадані.
+5. Усі 10 agent-псевдонімів у перевіреній вибірці вже мають відповідні `.mailmap`-правила на `juv4uk`; вони більше не вважаються невирішеними авторськими ідентичностями. Сирі GitHub API поля залишаються історичним записом і не були переписані.
 
 **Наступний дозволений крок історичного виправлення:** точкове очищення `Co-authored-by` у listed commits, окремо по репозиторіях, із збереженням інших метаданих та попередньою перевіркою усіх refs. Не змінювати GitHub-generated merge records або справжні людські upstream-авторства.
