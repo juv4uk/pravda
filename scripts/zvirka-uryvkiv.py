@@ -19,7 +19,7 @@ ZAMINA = [('ѯ', 'кс'), ('ε', 'е'), ('ω', 'о'), ('ѡ', 'о'), ('ү', 'у')
 def zvedy(s):
     s = ''.join(c for c in unicodedata.normalize('NFKD', s.lower()) if not unicodedata.combining(c))
     s = re.sub(r'\[([^\]]*)\]', r'\1', s)
-    s = re.sub(r'(?<=[а-яѣεω])[zn]|[zn](?=[а-яѣεω])', lambda m: {'z': 'з', 'n': 'н'}[m[0]], s)
+    s = re.sub(r'(?<=[а-яѣεω])[zn]|[zn](?=[а-яѣεω])|(?<![a-z])[zn](?![a-z])', lambda m: {'z': 'з', 'n': 'н'}[m[0]], s)
     for a, b in ZAMINA:
         s = s.replace(a, b)
     return re.sub(r'[\W_\d]+', '', s)
