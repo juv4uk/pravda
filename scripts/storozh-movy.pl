@@ -18,7 +18,7 @@ my $uves   = grep { $_ eq '--uves' } @arg;   @arg = grep { $_ ne '--uves' } @arg
 
 # Пам'ятки, відкладені розвідки, сам словник, текст ВОЛЬНОСТЕЙ і перелік виправлень авторства
 my $poza = qr{^(sources/|davni-rozvidky/|scratch/|SLOVNYK\.md|LICENSE|VOLNOSTI\.md|(docs/)?AUTHORSHIP-)};
-my $svoi = qr{^(([a-z0-9-]+\.)*ua|uk\.(wikipedia|wikisource|wiktionary)\.org|slovnyk\.me)$}i;
+my $svoi = qr{^(([a-z0-9-]+\.)*ua|uk\.(wikipedia|wikisource|wiktionary)\.org|slovnyk\.me|kovrkv\.org)$}i;
 
 sub chytaj { my $f = shift; open my $h, '<', $f or die "Не можу прочитати $f: $!\n"; my @r = <$h>; s/\r?\n$// for @r; return @r }
 
