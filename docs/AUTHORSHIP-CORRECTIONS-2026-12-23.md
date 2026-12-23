@@ -447,3 +447,32 @@ GitHub metadata was checked for all 24 latest workflow commit SHAs and all 6 loc
 Також оновлено перевірки для [ecosystem](https://github.com/juv4uk/ecosystem/commit/961a015227fb28646a609e02995047f24063a7c3), [spanda](https://github.com/juv4uk/spanda/commit/5b8f5c008520185e60dab4ea4d89df91a1272750), [chess-tauri-zero](https://github.com/juv4uk/chess-tauri-zero/commit/81fbb75de2e1ac5f0e3e2aa5bdfdf21447151f40), [my-lisp-cyberpunk](https://github.com/juv4uk/my-lisp-cyberpunk/commit/61a1d8407d3783e4e3e72de7defe727516bed2ae) і [my-lisp-panini](https://github.com/juv4uk/my-lisp-panini/commit/396e87591dc48eee23a48a7a02cff340eb66edac). Усі ці профілактичні зміни не редагують старі commit objects.
 
 README у виявлених репозиторіях доповнені посиланням на цей реєстр там, де кореневий README існує. Це публічно фіксує відкликання машинної атрибуції, але не замінює фізичного видалення старих trailers.
+
+## Оновлений стан додаткових перевірок і локальних правил · 23.12.2026
+
+Після першої публікації workflow перевірки уточнено: окреме ім'я людини саме по собі не є достатнім доказом машинної ідентичності. Claude розпізнається як інструмент за ознаками Anthropic або назвами моделей; службові `agent`/`bot` — за відомими агентськими іменами, адресами та GitHub bot accounts. Справжні людські Author/Committer і upstream-контриб'ютори не повинні відхилятися лише через іншу людську ідентичність.
+
+Останні SHA уточнених workflow:
+
+| Репозиторій | Останній workflow commit | Останній відомий запуск |
+|---|---|---|
+| [pravda](https://github.com/juv4uk/pravda) | [552d042c](https://github.com/juv4uk/pravda/commit/552d042cd392bb44eb7bcf930d1d0c038f4019c6) | [queued](https://github.com/juv4uk/pravda/actions/runs/51292142257) |
+| [panca-vac](https://github.com/juv4uk/panca-vac) | [8fdf4b84](https://github.com/juv4uk/panca-vac/commit/8fdf4b8456f7c8c004b63be068904f3f518657dc) | [queued](https://github.com/juv4uk/panca-vac/actions/runs/51292151346) |
+| [vault-semantic-mcp](https://github.com/juv4uk/vault-semantic-mcp) | [3a8a117f](https://github.com/juv4uk/vault-semantic-mcp/commit/3a8a117f391e6f064c79594b925e3e975b3a0f02) | [queued](https://github.com/juv4uk/vault-semantic-mcp/actions/runs/51292161960) |
+| [WSM-24](https://github.com/juv4uk/WSM-24) | [4068a547](https://github.com/juv4uk/WSM-24/commit/4068a54769e2ef1296c623fe60d97a8bb3769ded) | [queued](https://github.com/juv4uk/WSM-24/actions/runs/51292170596) |
+| [chess-lisp-zero](https://github.com/juv4uk/chess-lisp-zero) | [0b9e414a](https://github.com/juv4uk/chess-lisp-zero/commit/0b9e414a215123f80dd52158a56e6ed2fad1c41e) | [queued](https://github.com/juv4uk/chess-lisp-zero/actions/runs/51292196847) |
+| [radio-log](https://github.com/juv4uk/radio-log) | [7b702264](https://github.com/juv4uk/radio-log/commit/7b702264c51ae85b9675352641f0365fdd6c4e15) | [queued](https://github.com/juv4uk/radio-log/actions/runs/51292205671) |
+| [ecosystem-observer](https://github.com/juv4uk/ecosystem-observer) | [af8006f3](https://github.com/juv4uk/ecosystem-observer/commit/af8006f304a38a661362dd0613af1460a2138445) | [queued](https://github.com/juv4uk/ecosystem-observer/actions/runs/51292215199) |
+| [my-idea](https://github.com/juv4uk/my-idea) | [8b9a8092](https://github.com/juv4uk/my-idea/commit/8b9a8092d6815266e7b3ba52540e86b846d75373) | [queued](https://github.com/juv4uk/my-idea/actions/runs/51292225499) |
+| [ukrainian-books](https://github.com/juv4uk/ukrainian-books) | [21e72f84](https://github.com/juv4uk/ukrainian-books/commit/21e72f840299e07d77c83f49feb878c10cd89171) | окремий запуск Authorship integrity не підтверджений у першій сторінці результатів |
+| [swift-learning](https://github.com/juv4uk/swift-learning) | [1c92e225](https://github.com/juv4uk/swift-learning/commit/1c92e225b132b1bbf07e10813a14fd42058892e1) | [queued](https://github.com/juv4uk/swift-learning/actions/runs/51292258211) |
+| [wsm](https://github.com/juv4uk/wsm) | [ec0bb2d8](https://github.com/juv4uk/wsm/commit/ec0bb2d8afb148a86684746fb1637388fd568a30) | [queued](https://github.com/juv4uk/wsm/actions/runs/51292268523) |
+| [chebupelka](https://github.com/juv4uk/chebupelka) | [0057e695](https://github.com/juv4uk/chebupelka/commit/0057e695d7e975db5683a67258c069d191bc9fe2) | [queued](https://github.com/juv4uk/chebupelka/actions/runs/51291758581) |
+
+GitHub API підтвердив для цих уточнених workflow-комітів GitHub Author і Committer login `juv4uk`. Черга Actions не є результатом PASS.
+
+Окремі відхилення від стандартного workflow:
+- [fallout76-ua](https://github.com/juv4uk/fallout76-ua) отримав пряму норму в [AGENTS.md](https://github.com/juv4uk/fallout76-ua/blob/main/AGENTS.md) ([коміт](https://github.com/juv4uk/fallout76-ua/commit/9229b80d40c15771956eac22be8413aa59fea5a7)). Одноразова перевірка мала `success`, але сам workflow потім видалено: інструкції цього репозиторію прямо забороняють додавати окремі нові GitHub Actions workflow без дозволу. Правило людського авторства залишено в AGENTS і README.
+- [chebupelka](https://github.com/juv4uk/chebupelka) — upstream-форк. Його workflow переведено з вимоги "лише owner login" на перевірку саме машинних ідентичностей, щоб не відхиляти справжніх авторів оригінального проєкту; README уточнено без зміни upstream-авторства, ліцензій чи NOTICE.
+
+Ці зміни не переписують старі SHA. Історичні машинні трейлери й Author/Committer поля досі залишаються в старих commit objects; їхнє фізичне очищення окремо заблоковане вимогою зберегти всі людські метадані та чинною забороною force-push.
