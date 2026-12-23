@@ -1,4 +1,7 @@
 # ДОСЬЄ 02: ДІАХРОНІЧНІ ФАЗИ ТА ФУНКЦІОНАЛЬНА КАРТА ЛАТИНСЬКОЇ ПРАВОВОЇ МОВИ (XI–XVIII ст.)
+
+> **Звірка 23.12.2026.** Слова пам'ятки приведено до [тексту, що маємо](../../sources/primary/transcriptions/SRC-ORLYK-1710-UA-TRANSCRIPTION.txt). Уривків, яких там немає, більше немає й тут.
+
 ## Інституційна присутність латини, статус текстів 1710 року та спостережувані функції термінів
 
 > **Статус документа:** HISTORICAL FOUNDATION DOSSIER (CALIBRATED).  
@@ -25,12 +28,12 @@
 | Словоформа | Документ / Свідок | Фрагмент (Exact Locus) | Спостережувана функція в тексті |
 | :--- | :--- | :--- | :--- |
 | **`pacta`** | Orlyk 1710 (Riksarkivet Cosacica) | Заголовок: *«Pacta et Constitutiones»* | Умови, про які сторони взаємно домовилися. |
-| **`conventas`** | Orlyk 1710 (Riksarkivet Cosacica) | Преамбула: *«inter me et eundem Exercitum conventas»* | Характеризує умови як двосторонньо узгоджені між гетьманом і Військом. |
-| **`iuramento` / `iuramentum`** | Orlyk 1710 (Riksarkivet Cosacica) | Затвердження: *«iuramento nostro corporali confirmamus»* | Пов'язане з формальною урочистою присягою, якою володар сам зв'язує себе дотримувати умови. |
+| **`conventa`** | Orlyk 1710 (Riksarkivet Cosacica) | Назва: *«publico utriusque partis laudo conventa»* | Характеризує умови як двосторонньо узгоджені між гетьманом і Військом. |
+| **`iuramento` / `iuramentum`** | Orlyk 1710 (Riksarkivet Cosacica) | Назва: *«formali iuramento ab eodem illustrissimo duce corroborata»* | Пов'язане з формальною урочистою присягою, якою володар сам зв'язує себе дотримувати умови. |
 | **`confirmatio`** | Грамота Карла XII (10.05.1710) | Заголовок акта: *«Confirmatio horum Pactorum»* | Акт зовнішнього володаря/протектора, що підтверджує вже укладені між сторонами пакти. |
 | **`libertates`** | Orlyk 1710 (Riksarkivet Cosacica) | Заголовок: *«legum libertatumque»* | Об'єкт охорони та збереження в конкретних статтях від свавілля влади. |
-| **`privata auctoritate`** | Orlyk 1710 (Riksarkivet Cosacica) | Стаття VI: *«nihil... privata sua auctoritate»* | Заборонена форма одноосібного самовладдя володаря. |
-| **`liberis suffragiis`** | Orlyk 1710 (Riksarkivet Cosacica) | Стаття X: *«absque libero suffragio»* | Процедура обрання на посади за вільною згодою без нав'язування. |
+| **`privata authoritate`** | Orlyk 1710 (Riksarkivet Cosacica) | Стаття VI: *«privata authoritate inchoandum»* | Заборонена форма одноосібного самовладдя володаря. |
+| **`liberis suffragiis`** | Orlyk 1710 (Riksarkivet Cosacica) | Стаття X: *«sine liberis totius districtus suffragiis»* | Процедура обрання на посади за вільною згодою без нав'язування. |
 
 ---
 
