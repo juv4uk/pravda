@@ -5,7 +5,7 @@
 > This document represents an exploratory research draft and has **NOT** been approved, ratified, or adopted by the Project Owner as policy or licensing for any repository in the ecosystem.
 > **DO NOT PROPAGATE. DO NOT ENFORCE. LINTER SHALL NOT DEFINE NORMATIVE CONTENT.**
 > Methodology in effect: `SOURCE → EXTRACTION → RESEARCH → NORMATIVE`. We are currently at .
-> **Поточний чинний текст ВОЛЬНОСТІ — [кореневий LICENSE](../LICENSE) та його дослівна копія [VOLNOSTI.md](../VOLNOSTI.md), лише п'ять речень.** Міжрепозиторна політика: [LICENSING-POLICY.md](../docs/LICENSING-POLICY.md). Усі положення цього Framework — дослідницькі пропозиції, не чинні умови.
+> **Поточний чинний текст ВОЛЬНОСТІ — [кореневий LICENSE](../../LICENSE) та його дослівна копія [VOLNOSTI.md](../../VOLNOSTI.md), лише п'ять речень.** Міжрепозиторна політика: [LICENSING-POLICY.md](../../docs/LICENSING-POLICY.md). Усі положення цього Framework — дослідницькі пропозиції, не чинні умови.
 
 ## Від історичного синтезу до точних юридичних формулювань
 
@@ -18,12 +18,12 @@
 
 ## 1. Архітектурна демаркація та подолання відкритих юридичних дилем
 
-На підставі інструкції для юридичного радника ([`WSM-LICENSE-MANIFESTO.md`](file:///home/agents/GitHub/pravda/license/drafts/WSM-LICENSE-MANIFESTO.md)) та історичного синтезу ([`HISTORICAL-SYNTHESIS.md`](file:///home/agents/GitHub/pravda/HISTORICAL-SYNTHESIS.md)), ліцензія базується на наступних розмежуваннях:
+На підставі інструкції для юридичного радника ([`WSM-LICENSE-MANIFESTO.md`](WSM-LICENSE-MANIFESTO.md)) та історичного синтезу ([`HISTORICAL-SYNTHESIS.md`](../../HISTORICAL-SYNTHESIS.md)), ліцензія базується на наступних розмежуваннях:
 
 ### 1.1. OSI Open Source vs Ethical Source / Source-Available: Ідентифікація напруги
 - **Реальність Open Source Definition (OSD) та GPLv3:** Пункт 5 (No Discrimination Against Persons or Groups) та Пункт 6 (No Discrimination Against Fields of Endeavor) OSD суворо забороняють обмеження на сфери використання (включно з військовою діяльністю чи агресією). Крім того, §10 GPLv3 прямо забороняє будь-які «further restrictions». Тому будь-яке пряме copyright restriction щодо сфер використання автоматично створює юридичну несумісність з OSD та чистою GPL.
 - **Статус напруги:** Напругу **не вважаємо розв'язаною**. Вона ідентифікована як фундаментальний архітектурний виклик.
-- **Двошарова архітектура (Copyright Layer vs PACTA Layer):** Детально розроблено в [`VOLNOST-COMPATIBILITY-SPEC.md`](file:///home/agents/GitHub/pravda/license/VOLNOST-COMPATIBILITY-SPEC.md). Щоб не ізолювати проєкт у гетто несумісності:
+- **Двошарова архітектура (Copyright Layer vs PACTA Layer):** Детально розроблено в [`VOLNOST-COMPATIBILITY-SPEC.md`](VOLNOST-COMPATIBILITY-SPEC.md). Щоб не ізолювати проєкт у гетто несумісності:
   1. *Copyright Layer:* Досліджується максимально дружня до композиції модель (за інженерним прецедентом file-level copyleft MPL-2.0, де «Independent Code remains under its own terms solely by reason of combination with Covered Code»).
   2. *Secondary Licenses (міст до GPL):* Досліджується умова, за якої код у складі GPL Larger Work може переходити під GPL, усвідомлюючи ціну: при такому переході специфічні обмеження VOLNOST мусять поступитися місцем чистій GPL, аби не порушувати §10 GPLv3.
   3. *PACTA Layer:* Досліджується як нормативний шар прав і вольностей, який не обов'язково має бути прямою copyright-use restriction clause.

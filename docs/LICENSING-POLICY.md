@@ -98,7 +98,7 @@ Upstream, форки, vendor, залежності та зовнішні вне�
 
 ### PACTA та експериментальні чернетки
 
-PACTA.md є філософським та етичним обґрунтуванням майстерні, а не юридичним текстом або додатком до LICENSE. Файли license/VOLNOST-LICENSE-1.0.md, license/VOLNOST-LICENSE-1.0.uk.md і docs/LEGAL-COUNSEL-BRIEFING-PACKET.md у pravda позначені як експериментальні/неавторитетні та не прийняті. Їхні спеціальні заборони, anti-enclosure/DRM, safe harbor, termination/cure, гарантії, обмеження відповідальності й арбітраж не є чинними умовами ВОЛЬНОСТЕЙ. Не впроваджуй їх і не описуй як чинні положення.
+PACTA.md є філософським та етичним обґрунтуванням майстерні, а не юридичним текстом або додатком до LICENSE. Файли VOLNOST-LICENSE-1.0.md, VOLNOST-LICENSE-1.0.uk.md і LEGAL-COUNSEL-BRIEFING-PACKET.md у теці davni-rozvidky/nepryiniati-chernetky/ сховища pravda позначені як експериментальні/неавторитетні та не прийняті. Їхні спеціальні заборони, anti-enclosure/DRM, safe harbor, termination/cure, гарантії, обмеження відповідальності й арбітраж не є чинними умовами ВОЛЬНОСТЕЙ. Не впроваджуй їх і не описуй як чинні положення.
 
 ## 5. Межі авторства та походження
 

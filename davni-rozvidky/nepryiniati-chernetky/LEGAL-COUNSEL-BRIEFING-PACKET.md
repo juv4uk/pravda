@@ -5,7 +5,7 @@
 > This document represents an exploratory research draft and has **NOT** been approved, ratified, or adopted by the Project Owner as policy or licensing for any repository in the ecosystem.
 > **НЕ ПОШИРЮВАТИ ЯК ЧИННІ УМОВИ. НЕ ЗАСТОСОВУВАТИ. НЕ ПЕРЕНОСИТИ ДО LICENSE, README АБО AGENTS ЯК НОРМУ. ЛІНТЕР НЕ ВИЗНАЧАЄ НОРМАТИВНИЙ ЗМІСТ.**
 > Methodology in effect: `SOURCE → EXTRACTION → RESEARCH → NORMATIVE`. We are currently at .
-> **Чинні ВОЛЬНОСТІ — це п'ять речень у [LICENSE](../LICENSE) та дослівній копії [VOLNOSTI.md](../VOLNOSTI.md).** Її єдине міжрепозиторне пояснення: [LICENSING-POLICY.md](LICENSING-POLICY.md). Ця довідка аналізує неприйнятий проєкт VEPL і не описує чинні умови.
+> **Чинні ВОЛЬНОСТІ — це п'ять речень у [LICENSE](../../LICENSE) та дослівній копії [VOLNOSTI.md](../../VOLNOSTI.md).** Її єдине міжрепозиторне пояснення: [LICENSING-POLICY.md](../../docs/LICENSING-POLICY.md). Ця довідка аналізує неприйнятий проєкт VEPL і не описує чинні умови.
 
 ## Практичний меморандум для юридичного радника та спеціалістів з міжнародного права й IP
 ### Архівна довідка: дослідницький знімок від 2026-09-05 · НЕ є готовою ліцензією або затвердженим завданням на її прийняття
@@ -67,12 +67,12 @@ Counsel should advise clients and stakeholders with complete honesty:
 
 ## 5. RELEVANT ARTIFACTS IN REPOSITORY
 
-1. **Full Legal Text (EN):** [VOLNOST-LICENSE-1.0.md](file:///home/agents/GitHub/pravda/license/VOLNOST-LICENSE-1.0.md)
-2. **Full Legal Text (UK):** [VOLNOST-LICENSE-1.0.uk.md](file:///home/agents/GitHub/pravda/license/VOLNOST-LICENSE-1.0.uk.md)
-3. **Legal Architecture & Analysis:** [VOLNOST-LICENSE-FRAMEWORK.md](file:///home/agents/GitHub/pravda/license/VOLNOST-LICENSE-FRAMEWORK.md)
-4. **Historical Synthesis & Axiomatic Derivation:** [HISTORICAL-SYNTHESIS.md](file:///home/agents/GitHub/pravda/HISTORICAL-SYNTHESIS.md)
-5. **Begriffsgeschichte Matrix:** [BEGRIFFSGESCHICHTE-MATRIX.md](../davni-rozvidky/BEGRIFFSGESCHICHTE-MATRIX.md)
-6. **Machine-Readable Linter:** [volnost_lint.py](file:///home/agents/GitHub/pravda/scripts/volnost_lint.py)
+1. **Full Legal Text (EN):** [VOLNOST-LICENSE-1.0.md](VOLNOST-LICENSE-1.0.md)
+2. **Full Legal Text (UK):** [VOLNOST-LICENSE-1.0.uk.md](VOLNOST-LICENSE-1.0.uk.md)
+3. **Legal Architecture & Analysis:** [VOLNOST-LICENSE-FRAMEWORK.md](VOLNOST-LICENSE-FRAMEWORK.md)
+4. **Historical Synthesis & Axiomatic Derivation:** [HISTORICAL-SYNTHESIS.md](../../HISTORICAL-SYNTHESIS.md)
+5. **Begriffsgeschichte Matrix:** [BEGRIFFSGESCHICHTE-MATRIX.md](../BEGRIFFSGESCHICHTE-MATRIX.md)
+6. **Machine-Readable Linter:** [volnost_lint.py](../../scripts/volnost_lint.py)
 
 ---
 *Документ підготовлено для координації та передачі юридичним радникам.*

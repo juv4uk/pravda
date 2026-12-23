@@ -70,7 +70,7 @@ PACTA (етика відношення)
 - [`research/`](research/README.md) — розвідки за добами українського права
 - [`davni-rozvidky/`](davni-rozvidky/README.md) — давніші чернетки, що спиралися на чужі вчення; це не основа
 - `RED-TEAM-AUDIT*.md` — внутрішні аудити на слабкі місця
-- `license/` — архівні чернетки (superseded). Актуальне — тільки VOLNOSTI
+- [`davni-rozvidky/nepryiniati-chernetky/`](davni-rozvidky/nepryiniati-chernetky/README.md) — чернетки, яких не прийнято. Чинні лише ВОЛЬНОСТІ
 
 ---
 
