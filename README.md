@@ -29,6 +29,8 @@ Research into the thousand-year Ukrainian legal tradition of will, bound authori
 
 ## Почни звідси · Start here
 
+**Це сховище — щит прав творця й ВОЛЬНОСТЕЙ.** Засади й завдання: [ЩИТ](SHCHYT.md).
+
 **Найкоротший шлях:**
 
 1. Прочитай [**GETTING-STARTED.md**](GETTING-STARTED.md) (рівні читання)
