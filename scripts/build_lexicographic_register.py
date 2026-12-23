@@ -6,6 +6,8 @@ LEX-EVID-ID, DICTIONARY, EDITION, VOLUME, PAGE/COLUMN, HEADWORD,
 EXACT OR CLOSE ENTRY TEXT, CLAIM SUPPORTED, DIRECTLY CHECKED, FIDELITY / ACCESS MODE.
 """
 
+raise SystemExit("Реєстр ведемо вручну: 23.12.2026 дані нижче виявилися хибними, запуск повернув би їх назад.")
+
 entries = [
     {
         'id': 'LEX-EVID-001',
