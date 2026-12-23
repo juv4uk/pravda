@@ -5,7 +5,7 @@
 > This document represents an exploratory research draft and has **NOT** been approved, ratified, or adopted by the Project Owner as policy or licensing for any repository in the ecosystem.
 > **DO NOT PROPAGATE. DO NOT ENFORCE. LINTER SHALL NOT DEFINE NORMATIVE CONTENT.**
 > Methodology in effect: `SOURCE → EXTRACTION → RESEARCH → NORMATIVE`. We are currently at .
-> **Поточний чинний текст ВОЛЬНОСТІ — [кореневий LICENSE](../LICENSE) та його дослівна копія [VOLNOSTI.md](../VOLNOSTI.md), лише п'ять речень.** Міжрепозиторна політика: [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md). Усі положення цього Framework — дослідницькі пропозиції, не чинні умови.
+> **Поточний чинний текст ВОЛЬНОСТІ — [кореневий LICENSE](../LICENSE) та його дослівна копія [VOLNOSTI.md](../VOLNOSTI.md), лише п'ять речень.** Міжрепозиторна політика: [LICENSING-POLICY.md](../docs/LICENSING-POLICY.md). Усі положення цього Framework — дослідницькі пропозиції, не чинні умови.
 
 ## Від історичного синтезу до точних юридичних формулювань
 
