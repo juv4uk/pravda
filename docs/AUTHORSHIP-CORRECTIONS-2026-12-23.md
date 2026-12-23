@@ -173,7 +173,12 @@ Git застосовує `.mailmap` до локального показу Autho
 - [wsm-cuda](https://github.com/juv4uk/wsm-cuda/commit/117e81edb740c831fa4173edec5dc1d4adc78004)
 - [laya-real-world-validation](https://github.com/juv4uk/laya-real-world-validation/commit/40916b7f9cd83f9d202e705191a45af1b5145304)
 
-GitHub API підтвердив, що Author і Committer усіх шести нових комітів належать акаунту `juv4uk`. Автоматичні push-перевірки для цих SHA створено; на момент перевірки вони ще мали стани `queued` або `pending`, тому результат PASS не заявляється.
+GitHub API підтвердив, що Author і Committer усіх шести нових комітів належать акаунту `juv4uk`. Push-перевірки для цих SHA: `wsm-lazarus`, `wsm-graalvm` і `wsm-my-lisp` завершилися `success`; перевірка `wsm-target-contract` і `wsm-cuda` залишалися в черзі; перевірка `laya-real-world-validation` згодом завершилася `success` ([запуск](https://github.com/juv4uk/laya-real-world-validation/actions/runs/51288204908)). Для інших запусків результат не домислюється.
+
+Додаткові корекції:
+- [shiva-sutras](https://github.com/juv4uk/shiva-sutras/commit/29974b9502dd63c4a3f530ea8a70cccd3fde176f) — workflow тепер також відхиляє загальні машинні позначки `agent` і `bot`.
+- [gx3201q-vyshnia](https://github.com/juv4uk/gx3201q-vyshnia/commit/cf305ebcf09837f94ee6339be065193402a0221a) — розширено чинний workflow, щоб він відхиляв OpenCode, Sourcegraph Cody, JetBrains AI, Continue, SWE-agent та загальні позначки `agent` і `bot`.
+- Перевірки цих двох комітів були `queued` під час останнього опитування.
 
 ## Статус корекції історії
 
@@ -247,7 +252,7 @@ GitHub API-перевірка метаданих усіх 18 commit SHA підт
 
 ## Аудит ще шести авторських репозиторіїв · 23.12.2026
 
-Перевірено основні гілки та вибірки commit metadata. Таблиця відокремлює підтверджені машинні trailers, машинні Author/Committer і широкі пошукові збіги, що ще потребують повної класифікації.
+Перевірено основні гілки та вибірки commit metadata. Результати відокремлюють підтверджені машинні trailers, машинні Author/Committer і широкі пошукові збіги.
 
 | Репозиторій | Машинні Co-authored-by | Машинні Git Author/Committer | Приклад |
 |---|---:|---:|---|
@@ -258,21 +263,21 @@ GitHub API-перевірка метаданих усіх 18 commit SHA підт
 | [my-idea](https://github.com/juv4uk/my-idea) | 98 широких збігів пошуку; не всі окремо підтверджені як машинні | Не виявлено у вибірці останніх 100 комітів | [83da64ba](https://github.com/juv4uk/my-idea/commit/83da64baea8026f0fa51d32922baa1e967827a10) |
 | [swift-learning](https://github.com/juv4uk/swift-learning) | 3 коміти з Claude Sonnet 5.5 | Не виявлено у вибірці останніх 82 комітів | [1b849dd1](https://github.com/juv4uk/swift-learning/commit/1b849dd1a64e3e951637aa6f705480fa1fa19033) |
 
-Числа для radio-log, vault-semantic-mcp, ukrainian-books і swift-learning — результати пошуку за машинними trailer-ами; для my-idea 98 — широкі збіги пошуку, а не підтверджений підсумок 98 порушень. Для п'яти репозиторіїв, крім natural-tuner, перевірено лише останню вибірку комітів на наявність машинних Git Author/Committer; відсутність збігів у вибірці не доводить їх відсутності в усій історії. Для natural-tuner 62 — нижня межа в 500 переглянутих комітах, не повний підрахунок.
+Для my-idea 98 — широкі збіги пошуку, а не підтверджений підсумок 98 порушень. Для п'яти репозиторіїв, крім natural-tuner, остання вибірка комітів не виявила машинних Author/Committer; це не доводить відсутності таких записів у всій історії. Для natural-tuner 62 — нижня межа в 500 переглянутих комітах.
 
 ### Запобіжники та стан виправлень
 
 - [vault-semantic-mcp PR #20](https://github.com/juv4uk/vault-semantic-mcp/pull/20) — злитий; перевірка авторства перед злиттям і push-перевірка успішні.
 - [swift-learning PR #29](https://github.com/juv4uk/swift-learning/pull/29) — злитий; перевірка авторства перед злиттям успішна.
 - [radio-log PR #55](https://github.com/juv4uk/radio-log/pull/55) — злитий; перевірка авторства перед злиттям успішна.
-- [ukrainian-books PR #802](https://github.com/juv4uk/ukrainian-books/pull/802) — відкритий; старіший PR #801 із паралельною зміною README спершу злито, гілку #802 оновлено; нові перевірки очікують завершення.
-- [natural-tuner PR #492](https://github.com/juv4uk/natural-tuner/pull/492) — відкритий; гілку узгоджено з актуальною main; нові перевірки очікують завершення.
+- [ukrainian-books PR #802](https://github.com/juv4uk/ukrainian-books/pull/802) — відкритий; старіший PR #801 злито, гілку #802 оновлено; нові перевірки очікують завершення.
+- [natural-tuner PR #492](https://github.com/juv4uk/natural-tuner/pull/492) — відкритий; гілку узгоджено з останньою main, перевірки очікують завершення.
 - [my-idea PR #94](https://github.com/juv4uk/my-idea/pull/94) — відкритий; guard авторства успішний, загальна збірка очікує завершення.
 
-Злиті PR додають захист від повторення порушень, але не видаляють старі trailers із уже опублікованих commit objects.
+Злиті PR додають захист від повторення порушень, але не видаляють старі trailers з уже опублікованих commit objects.
 
-### Незмінний блокер щодо старої історії
+### Блокер щодо старої історії
 
-Старі машинні trailers і прямі поля Author/Committer ще фізично присутні в історії перелічених репозиторіїв. Їхнє вилучення потребує створення нових commit objects для уражених комітів і нащадків та переміщення гілок на переписаний ланцюг. Це змінює SHA; публікація такого ланцюга зазвичай потребує non-fast-forward оновлення refs. Чинна політика власника забороняє force-push і обхід branch protection, а доступна операція створення Git-коміту не дозволяє задати первісні author/committer поля для точного збереження людських метаданих. Тому стару історію не переписано й справжніх людських авторів не підмінено. Це відкритий технічний блокер, а не завершене очищення.
+Старі машинні trailers і прямі поля Author/Committer ще фізично присутні. Їх вилучення потребує нових commit objects для уражених комітів і нащадків та переміщення гілок на переписаний ланцюг, що змінює SHA і зазвичай вимагає non-fast-forward оновлення refs. Чинна політика власника забороняє force-push і обхід branch protection; доступна операція створення Git-коміту не дозволяє задати первісні author/committer поля для точного збереження людських метаданих. Стару історію не переписано, справжніх людських авторів не підмінено. Це відкритий технічний блокер, а не завершене очищення.
 
 Основний принцип незмінний: **машина не має суб'єктності й не може бути автором або співавтором**. Машинна назва в старому trailer чи Git-полі є хибною атрибуцією, а не визнаним авторством чи часткою прав.
