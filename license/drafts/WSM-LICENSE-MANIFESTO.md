@@ -1,5 +1,7 @@
 # WSM Ecosystem License Manifesto & Legal Brief
 
+> **АРХІВНА ЧЕРНЕТКА, НЕ ПРИЙНЯТА І НЕ Є ЛІЦЕНЗІЄЮ ЖОДНОГО РЕПОЗИТОРІЮ.** Наведені нижче обмеження не є умовами ВОЛЬНОСТЕЙ. Чинний текст: [п'ять речень ВОЛЬНОСТЕЙ](../../VOLNOSTI.md); правила: [LICENSING-POLICY.md](../../docs/LICENSING-POLICY.md).
+
 **Date:** 2026-09-04
 **Status:** DRAFT / INSTRUCTION FOR LEGAL COUNSEL
 
