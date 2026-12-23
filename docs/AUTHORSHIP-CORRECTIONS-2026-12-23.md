@@ -336,8 +336,8 @@ GitHub API-перевірка метаданих усіх 18 commit SHA підт
 | [my-lisp-panini](https://github.com/juv4uk/my-lisp-panini/commit/3ff4d085247e42917d010fbed7ce866938a7e557) | `3ff4d08` |
 | [sens-futhark](https://github.com/juv4uk/sens-futhark/commit/67be79ab052d14fa59cd569282edbc8e6bdb030c) | `67be79a` |
 
-GitHub metadata was checked for the first 18 commits in the preceding pass; they use `juv4uk` for author and committer and contain no `Co-authored-by` line. The latest 6 workflow commits and 6 local correction documents were also verified with the same owner identity. The commits that only add the explicit PR-head checkout were created through the same owner-linked GitHub account.
+GitHub metadata was checked for all 24 latest workflow commit SHAs and all 6 local correction-document commits added in this batch. All 30 have Author and Committer `juv4uk` and none contains a `Co-authored-by` line.
 
-**CI execution status:** the latest push checks were queued or pending at the last poll, except the `wsm-my-lisp` authorship check which completed successfully. A queued run is not a PASS. Branch-protection enforcement remains unverified because the GitHub integration cannot read branch protection/ruleset settings (403).
+**CI execution status at final poll (23.12.2026):** 22 of the 24 latest authorship checks were `queued`; `wsm-my-lisp` completed with `success`; `shiva-sutras` has an active workflow definition but GitHub returned no run for the checked commit. No queued run is a PASS. Branch-protection enforcement remains unverified because the GitHub integration cannot read branch protection/ruleset settings (403).
 
 **Historical status remains BLOCKED:** this is wider preventive coverage and public correction, not physical removal of legacy machine trailers or raw Author/Committer fields. No old commit objects, real human attribution, dates, tags, or branch refs have been rewritten.
