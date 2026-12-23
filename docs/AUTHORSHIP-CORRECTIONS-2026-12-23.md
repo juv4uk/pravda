@@ -4,7 +4,7 @@
 **Автор творів:** [AHAPXICT](https://github.com/juv4uk)  
 **GitHub-ідентичність власника:** `juv4uk`
 
-Цей запис виправляє значення історичних Git-метаданих у п'яти авторських репозиторіях. Авторські твори належать власникові. Claude, Junie та інші програмні інструменти не є людьми й не є авторами або співавторами. Їхні назви в `Co-authored-by`, `Author` або `Committer` не створюють авторства, частки авторства чи прав на твір.
+Цей запис виправляє значення історичних Git-метаданих у перевірених авторських репозиторіях. Оновлення 23.12.2026 розширило початкову перевірку ще на чотири проєкти. Авторські твори належать власникові. Claude, Junie та інші програмні інструменти не є людьми й не є авторами або співавторами. Їхні назви в `Co-authored-by`, `Author` або `Committer` не створюють авторства, частки авторства чи прав на твір.
 
 ## Підсумок перевірки основних гілок
 
@@ -61,6 +61,30 @@
 - У CML трейлер `Co-authored-by: pratyaksha <pratyaksha@localhost>` у [804eed35](https://github.com/juv4uk/cml/commit/804eed35fec46dd9ac6ca72bcd858759877fb050) не включено до машинних порушень і не змінюється.
 - У GP107 трейлер власника `Co-authored-by: juv4uk <juv4uk@users.noreply.github.com>` у [f798023b](https://github.com/juv4uk/gp107-nvidia-re/commit/f798023b5c8bcbbe3a22c988e9c502e64b442c70) не є машинною атрибуцією і не включено до машинних порушень.
 - Зовнішні людські автори, upstream-авторство, ліцензійні повідомлення й NOTICE не переписуються.
+
+## Додатково перевірені авторські репозиторії · 23.12.2026
+
+Тут наведено результати пошуку точних машинних trailer-ів у commit search. Це нижня межа для запитів, обрізаних лімітом 100 результатів; числа не слід трактувати як повний аудит усіх refs.
+
+| Репозиторій | Знайдені машинні trailer-и | Кількість результатів пошуку |
+|---|---|---:|
+| [sens](https://github.com/juv4uk/sens) | Claude | не менше 100 (ліміт пошуку — 100) |
+| [natural-tuner](https://github.com/juv4uk/natural-tuner) | `wsm agent <agents@wsm.invalid>` | 47 |
+| [shiva-sutras](https://github.com/juv4uk/shiva-sutras) | Claude / Claude Sonnet | не менше 100 (ліміт пошуку — 100) |
+| [wsm-desktop](https://github.com/juv4uk/wsm-desktop) | `wsm-agent <agent@wsm.local>` | 3 |
+
+Перевірені приклади:
+
+- [sens e84da1b8](https://github.com/juv4uk/sens/commit/e84da1b83606f228102b3788ee00b2a17648ddec) — `Co-authored-by: Claude`; коміт від 13.12.2026.
+- [natural-tuner 2e5dfdd7](https://github.com/juv4uk/natural-tuner/commit/2e5dfdd761a16030929362c668018a091ff770a0) — `Co-authored-by: wsm agent`; коміт від 05.12.2026.
+- [shiva-sutras f831eecd](https://github.com/juv4uk/shiva-sutras/commit/f831eecdb5ec2a26d8fdb247c6d94c7174fde08b) — `Co-Authored-By: Claude Sonnet 5.5`; коміт від 13.12.2026.
+- [wsm-desktop 4b8e92aa](https://github.com/juv4uk/wsm-desktop/commit/4b8e92aa227118d72789ae3fb6042c5d6f463af6) — `Co-authored-by: wsm-agent`; коміт від 21.12.2026.
+
+Окремо: у WSM Desktop трапляється один trailer `Co-authored-by: AHAPXICT` — це псевдонім власника, а не машинна ідентичність. Він не зарахований до машинних записів. Самостійні записи про AHAPXICT у тексті повідомлень комітів також не є машинним авторством.
+
+## Принцип виправлення
+
+**Машина не має суб'єктності й не може бути автором або співавтором.** AI-модель, агент, компілятор чи інший програмний інструмент є засобом роботи. Його назва в Git trailer `Co-authored-by`, у полі Git Author або Committer не надає йому авторства, частки авторства, прав на твір чи права на визнання співавтором. Авторська робота, створена власником, належить авторові AHAPXICT; Git-коміти від його імені створюються через GitHub-ідентичність `juv4uk`. Сторонні людські автори й upstream-метадані залишаються недоторканими.
 
 ## Статус корекції історії
 
