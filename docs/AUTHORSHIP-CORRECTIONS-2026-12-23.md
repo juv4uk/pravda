@@ -341,3 +341,35 @@ GitHub metadata was checked for all 24 latest workflow commit SHAs and all 6 loc
 **CI execution status at final poll (23.12.2026):** 22 of the 24 latest authorship checks were `queued`; `wsm-my-lisp` completed with `success`; `shiva-sutras` has an active workflow definition but GitHub returned no run for the checked commit. No queued run is a PASS. Branch-protection enforcement remains unverified because the GitHub integration cannot read branch protection/ruleset settings (403).
 
 **Historical status remains BLOCKED:** this is wider preventive coverage and public correction, not physical removal of legacy machine trailers or raw Author/Committer fields. No old commit objects, real human attribution, dates, tags, or branch refs have been rewritten.
+
+
+## Прямі заяви власника в дев'яти репозиторіях · 23.12.2026
+
+У кожному з наведених репозиторіїв опубліковано локальну заяву, яка прямо відкликає машинну атрибуцію, пояснює підтверджені приклади й розрізняє машинний трейлер від справжніх людських або службових GitHub записів. README кожного репозиторію посилається на локальну заяву та/або центральний реєстр.
+
+| Репозиторій | Заява власника | README | Останній контрольний workflow commit | Запуск |
+|---|---|---|---|---|
+| [sens](https://github.com/juv4uk/sens) | [локальна заява](https://github.com/juv4uk/sens/blob/main/docs/AUTHORSHIP-ATTRIBUTION-CORRECTION-2026-12-23.md) | [README](https://github.com/juv4uk/sens/blob/main/README.md) | [e27a03a](https://github.com/juv4uk/sens/commit/e27a03a5e1bda02d9c2c236260ab6fb4ad2ddb6f) | [queued](https://github.com/juv4uk/sens/actions/runs/51290320916) |
+| [cml](https://github.com/juv4uk/cml) | [локальна заява](https://github.com/juv4uk/cml/blob/master/docs/AUTHORSHIP-ATTRIBUTION-CORRECTION-2026-12-23.md) | [README](https://github.com/juv4uk/cml/blob/master/README.md) | [9178ba1](https://github.com/juv4uk/cml/commit/9178ba11be45d8cf8e3f5b969fb575420f426a7d) | [queued](https://github.com/juv4uk/cml/actions/runs/51290329348) |
+| [fpga-lisp](https://github.com/juv4uk/fpga-lisp) | [локальна заява](https://github.com/juv4uk/fpga-lisp/blob/master/docs/AUTHORSHIP-ATTRIBUTION-CORRECTION-2026-12-23.md) | [README](https://github.com/juv4uk/fpga-lisp/blob/master/README.md) | [f6cc3b1](https://github.com/juv4uk/fpga-lisp/commit/f6cc3b17ea7ef582b00450f9f030557d6b1db062) | [queued](https://github.com/juv4uk/fpga-lisp/actions/runs/51290338142) |
+| [gp107-nvidia-re](https://github.com/juv4uk/gp107-nvidia-re) | [локальна заява](https://github.com/juv4uk/gp107-nvidia-re/blob/master/docs/AUTHORSHIP-ATTRIBUTION-CORRECTION-2026-12-23.md) | [README](https://github.com/juv4uk/gp107-nvidia-re/blob/master/README.md) | [12777a5](https://github.com/juv4uk/gp107-nvidia-re/commit/12777a5db0a837d458241605c994c05d30373e42) | [queued](https://github.com/juv4uk/gp107-nvidia-re/actions/runs/51290348223) |
+| [natural-tuner](https://github.com/juv4uk/natural-tuner) | [локальна заява](https://github.com/juv4uk/natural-tuner/blob/main/docs/AUTHORSHIP-ATTRIBUTION-CORRECTION-2026-12-23.md) | [README](https://github.com/juv4uk/natural-tuner/blob/main/README.md) | [cedf1cf](https://github.com/juv4uk/natural-tuner/commit/cedf1cfd1c195dad22fcf10bf6c27ef4e95f313e) | [queued](https://github.com/juv4uk/natural-tuner/actions/runs/51290356555) |
+| [shiva-sutras](https://github.com/juv4uk/shiva-sutras) | [локальна заява](https://github.com/juv4uk/shiva-sutras/blob/master/docs/AUTHORSHIP-ATTRIBUTION-CORRECTION-2026-12-23.md) | [README](https://github.com/juv4uk/shiva-sutras/blob/master/README.md) | [b6c021b](https://github.com/juv4uk/shiva-sutras/commit/b6c021b8e28dac3e77b1a37ff8b6a37303e785e1) | [queued](https://github.com/juv4uk/shiva-sutras/actions/runs/51290366585) |
+| [wsm-desktop](https://github.com/juv4uk/wsm-desktop) | [локальна заява](https://github.com/juv4uk/wsm-desktop/blob/main/docs/AUTHORSHIP-ATTRIBUTION-CORRECTION-2026-12-23.md) | [README](https://github.com/juv4uk/wsm-desktop/blob/main/README.md) | [427b29d](https://github.com/juv4uk/wsm-desktop/commit/427b29d5e57eb0a1215c1846298939c74e628117) | [queued](https://github.com/juv4uk/wsm-desktop/actions/runs/51290374178) |
+| [mccarthy-eval](https://github.com/juv4uk/mccarthy-eval) | [локальна заява](https://github.com/juv4uk/mccarthy-eval/blob/main/docs/AUTHORSHIP-ATTRIBUTION-CORRECTION-2026-12-23.md) | [README](https://github.com/juv4uk/mccarthy-eval/blob/main/README.md) | [ce07894](https://github.com/juv4uk/mccarthy-eval/commit/ce078948397f7e1202b635beae6ea2b0cbff1c97) | [queued](https://github.com/juv4uk/mccarthy-eval/actions/runs/51290382041) |
+| [esp32-pendulum](https://github.com/juv4uk/esp32-pendulum) | [локальна заява](https://github.com/juv4uk/esp32-pendulum/blob/master/docs/AUTHORSHIP-ATTRIBUTION-CORRECTION-2026-12-23.md) | [README](https://github.com/juv4uk/esp32-pendulum/blob/master/README.md) | [e5cb752](https://github.com/juv4uk/esp32-pendulum/commit/e5cb752ae3634b6a2f156921fa27d4384dffb31e) | [queued](https://github.com/juv4uk/esp32-pendulum/actions/runs/51290390265) |
+
+Окремо в локальних заявах CML і GP107 тепер прямо відкликано машинні службові ідентичності в Git Author/Committer: CML — 80 комітів (`wsm agent` 78, `sens agent` 2); GP107 — 53 коміти (`wsm-os-lisp agent` 26, `gp107-nvidia-re agent` 27). Це не машинне співавторство в trailer, а окремий тип хибної авторської метаатрибуції. Справжній людський трейлер `pratyaksha` у CML та власний псевдонім `AHAPXICT` у GP107 збережено.
+
+## Оновлена схема попередження для цих дев'яти репозиторіїв
+
+Найновіша версія `.github/workflows/authorship-integrity.yml` у цих дев'яти репозиторіях:
+- запускається на push у будь-яку гілку;
+- запускається через `pull_request_target`, використовуючи базову версію workflow, а не довіряючи зміненому PR workflow;
+- checkout-ить лише Git-об'єкти й не виконує код із PR;
+- перевіряє машинні ідентичності в Author і Committer та машинні `Co-authored-by` trailers, включно з merge-комітами;
+- не відхиляє справжніх людей лише через те, що вони не є власником репозиторію.
+
+Усі дев'ять останніх workflow-комітів мають GitHub Author і Committer login `juv4uk`. На час останнього опитування всі дев'ять запусків були в стані `queued`; це не є PASS. Обов'язковість статусу для merge все ще не підтверджена: GitHub-інтеграція не надала доступу до branch protection/rulesets (403).
+
+**Залишковий стан:** ці заяви відкликають машинну атрибуцію публічно, але не видаляють старі трейлери та сирі Git Author/Committer поля. Історичне виправлення фізичних commit objects не завершене. Не переписувати й не переміщувати refs без точної збережувальної процедури, яка не підміняє людське авторство, дати, tree, батьківські зв'язки чи upstream provenance і не обходить захист гілок.
