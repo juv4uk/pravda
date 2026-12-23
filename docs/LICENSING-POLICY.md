@@ -147,7 +147,7 @@ PACTA.md є філософським та етичним обґрунтуван�
 
 - Кореневий `LICENSE` — канонічний текст; його не редагувати як спосіб додати пояснення.
 - `LICENSES/LicenseRef-VOLNOSTI.txt`, коли він використовується, має містити той самий текст без розбіжностей.
-- `LicenseRef-VOLNOSTI` — локально визначений SPDX `LicenseRef` для власного тексту поза SPDX License List, не стандартний SPDX short ID, не схвалення SPDX та не сертифікація ліцензії ([SPDX Specification, Clause 10](https://spdx.github.io/spdx-spec/v2.3/other-licensing-information-detected/)).
+- `LicenseRef-VOLNOSTI` — локально визначений SPDX `LicenseRef` для власного тексту поза SPDX License List, не стандартний SPDX short ID, не схвалення SPDX та не сертифікація ліцензії (настанова SPDX 2.3, розділ 10).
 - README, AGENTS.md, CONTRIBUTING і docs мають узгоджено пояснювати **scope**, а не розширювати чи применшувати ліцензію.
 - README авторського репозиторію називає автора — `AHAPXICT` — і каже, що применшувати його внесок або приписувати його роботу машині не дозволено.
 - Якщо репозиторій містить upstream-код чи інші сторонні матеріали, root LICENSE не скасовує їхні LICENSE/NOTICE і не змінює upstream-умови.

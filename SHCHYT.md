@@ -43,7 +43,7 @@
 
 - ✓ [Щит 11. Засадничі пам'ятки українського права: скласти хребет](https://github.com/juv4uk/pravda/issues/31)
 - [Щит 12. Новітні пам'ятки: Універсали, УНР, 1990, 1991](https://github.com/juv4uk/pravda/issues/32)
-- [Щит 13. Замінити чужомовні посилання українськими](https://github.com/juv4uk/pravda/issues/33)
+- ✓ [Щит 13. Замінити чужомовні посилання українськими](https://github.com/juv4uk/pravda/issues/33)
 - [Щит 14. Урятувати посилання на Чтиво й інші згаслі сторінки](https://github.com/juv4uk/pravda/issues/34)
 - [Щит 15. Українські тексти Орлика, Гадяча, Зборова й Березневих статей](https://github.com/juv4uk/pravda/issues/35)
 - [Щит 16. Чужі правові вчення вивести з основи](https://github.com/juv4uk/pravda/issues/36)
