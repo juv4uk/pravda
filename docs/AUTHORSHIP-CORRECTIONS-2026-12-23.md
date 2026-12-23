@@ -93,6 +93,67 @@ Git застосовує `.mailmap` до локального показу Autho
 
 Окремо: у WSM Desktop трапляється один trailer `Co-authored-by: AHAPXICT` — це псевдонім власника, а не машинна ідентичність. Він не зарахований до машинних записів. Самостійні записи про AHAPXICT у тексті повідомлень комітів також не є машинним авторством.
 
+## Додатковий аудит чотирьох WSM-репозиторіїв · основні гілки · 23.12.2026
+
+Цей зріз доповнює пошук trailer-ів вище перевіркою commit history основних гілок через GitHub API. Межі вибірки наведено явно: це не перевірка прихованих refs, усіх старих гілок чи GitHub-generated PR refs.
+
+| Репозиторій | Перевірена історія `main` | Машинний Author/Committer | Машинні `Co-authored-by` |
+|---|---:|---:|---:|
+| [wsm-desktop](https://github.com/juv4uk/wsm-desktop) | перші 4000 комітів (40 сторінок) | 21 Author; 20 підтверджених Committer | 7 комітів, 8 trailer-рядків |
+| [wsm-os](https://github.com/juv4uk/wsm-os) | 122 коміти (2 сторінки; далі порожньо) | 0 виявлених агентських Author; 2 локальні Committer `user@desktop.lan` | 61 коміт із Claude |
+| [wsm-os-lisp](https://github.com/juv4uk/wsm-os-lisp) | 1096 комітів (11 сторінок; далі порожньо) | 73 коміти | 28 комітів, 30 trailer-рядків |
+| [gx3201q-vyshnia](https://github.com/juv4uk/gx3201q-vyshnia) | 3 коміти (вся доступна `main`) | не виявлено | не виявлено |
+
+### wsm-desktop
+
+Машинні Author-ідентичності у перевіреній історії `main`:
+
+- `Vyakarana <vyakarana@volnosti.local>` — 14 комітів;
+- `agent <agent@localhost>` — 4;
+- `wsm-agent <agent@example.invalid>` — 1;
+- `WSM agent <agent@users.noreply.github.com>` — 1;
+- `wsm-agent <agent@localhost>` — 1.
+
+Підтверджені приклади: [ea9fc5f19c82](https://github.com/juv4uk/wsm-desktop/commit/ea9fc5f19c8206f106728859dede02c6c23aed22), [16cc84dd](https://github.com/juv4uk/wsm-desktop/commit/16cc84ddaaa409facc7de298fd6b25be1cb6ebbe), [8131eb32](https://github.com/juv4uk/wsm-desktop/commit/8131eb32bd79b5a3a873b5310ab9e3cb08db4f72), [73c58bda](https://github.com/juv4uk/wsm-desktop/commit/73c58bda5be4b5a3a873b5310ab9e3cb08db4f72).
+
+У 7 commit messages знайдено 8 машинних trailer-рядків:
+
+- `wsm-agent <agent@wsm.local>` — 2;
+- `wsm-ci-agent <ci-agent@users.noreply.github.com>` — 2;
+- `Kistochka Agent <agent@users.noreply.github.com>` — 1;
+- `Kistochka agent <agent@volnosti.invalid>` — 1;
+- `wsm-agent <agent@volnosti.local>` — 1;
+- `agent <agent@localhost>` — 1.
+
+Приклади: [4b8e92aa](https://github.com/juv4uk/wsm-desktop/commit/4b8e92aa227118d72789ae3fb6042c5d6f463af6), [7019cd01](https://github.com/juv4uk/wsm-desktop/commit/7019cd012d47e07224744e3372edc3a69bd77f3d), [111e9928](https://github.com/juv4uk/wsm-desktop/commit/111e992806bd54b929083e6604ad57866b142ec7), [62a68c8e](https://github.com/juv4uk/wsm-desktop/commit/62a68c8ea536b633adf519c2af061d68866a6ca6).
+
+Кореневий `.mailmap` у цьому репозиторії вже містить канонізацію відомих агентських Author/Committer identities. Невідомий committer `V <v@v>` у [160c7d1d](https://github.com/juv4uk/wsm-desktop/commit/160c7d1d247c111bf2b63fe6ab69ddf422012122) не віднесено до машинних і не переназначено: його походження не підтверджене.
+
+### wsm-os
+
+У 61 commit message присутній машинний `Co-Authored-By: Claude`; Author і Committer у цих записах — власник `juv4uk`. Приклади: [30bf2f6d](https://github.com/juv4uk/wsm-os/commit/30bf2f6d7c89bdbafbd8d83345ba7b6483213bba), [446b889c](https://github.com/juv4uk/wsm-os/commit/446b889c54edc3f6dc10670d40e948af010f23dd).
+
+Два старі коміти мають локальний committer `user <user@desktop.lan>`: [c848a63f](https://github.com/juv4uk/wsm-os/commit/c848a63fcdfc63337641c1efc28d9e7bd73062dd) і [96891563](https://github.com/juv4uk/wsm-os/commit/968915635bcd37ea2eccfecb2a7afcea81edb7db). Кореневий `.mailmap` тепер локально відображає цю ідентичність як `juv4uk`.
+
+### wsm-os-lisp
+
+У 1096 перевірених комітах `main` знайдено 73 коміти з машинним Author і Committer:
+
+- `github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>` — 20;
+- `agent <agent@sens.local>` — 16;
+- `sens agent <agents@sens.invalid>` — 11;
+- `wsm-os-lisp agent <agents@wsm-os-lisp.invalid>` — 26.
+
+Приклади: [76a706c9](https://github.com/juv4uk/wsm-os-lisp/commit/76a706c9068b483c4579da6d2a989a70cb1f6d42), [f4682755](https://github.com/juv4uk/wsm-os-lisp/commit/f46827551acb3fe8a26a742333cc7e3386880b15), [35ce9503](https://github.com/juv4uk/wsm-os-lisp/commit/35ce95035e0a8ebccf03a76f6d289053cba7a591), [bd8bed50](https://github.com/juv4uk/wsm-os-lisp/commit/bd8bed503f8810906801e0fbd68320eacf6c452f).
+
+У 28 commit messages є машинні co-author trailers: 18 `Claude Sonnet 5`, 8 `Claude Sonnet 5.5`, 2 `Claude` і 2 `sens agent` у двох комітах (останні числа trailer-рядків перетинаються: у кожному з двох комітів є і Claude, і sens agent). У 15 комітах також є приватні `Claude-Session` trailers.
+
+Кореневий `.mailmap` тепер локально відображає чотири виявлені машинні Author/Committer identities — `github-actions[bot]`, `agent@sens.local`, `sens agent` і `wsm-os-lisp agent` — на GitHub-ідентичність власника. Це не змінює GitHub UI і не видаляє жодного co-author trailer.
+
+### Публічне відображення виправлення
+
+У README `wsm-os` і `wsm-os-lisp` додано посилання на цей реєстр. `.mailmap` у `wsm-desktop`, `wsm-os` і `wsm-os-lisp` корисний для локального `git log`/`git shortlog`, але GitHub web UI його ігнорує; це підтверджує [GitHub Community discussion #212676](https://github.com/orgs/community/discussions/212676). Отже, ці файли не видаються за фізичне виправлення відображення на GitHub.
+
 ## Принцип виправлення
 
 **Машина не має суб'єктності й не може бути автором або співавтором.** AI-модель, агент, компілятор чи інший програмний інструмент є засобом роботи. Його назва в Git trailer `Co-authored-by`, у полі Git Author або Committer не надає йому авторства, частки авторства, прав на твір чи права на визнання співавтором. Авторська робота, створена власником, належить авторові AHAPXICT; Git-коміти від його імені створюються через GitHub-ідентичність `juv4uk`. Сторонні людські автори й upstream-метадані залишаються недоторканими.
