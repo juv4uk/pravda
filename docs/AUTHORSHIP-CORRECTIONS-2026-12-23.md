@@ -58,11 +58,15 @@
 
 ## Локальна нормалізація Git і межі GitHub
 
-У двох репозиторіях є кореневі `.mailmap`:
+У семи перевірених репозиторіях є кореневі .mailmap; у п'яти з них є відповідності для машинних Author/Committer identities, знайдених аудитом:
 
-- [cml/.mailmap](https://github.com/juv4uk/cml/blob/master/.mailmap) зіставляє `wsm agent <agents@wsm.invalid>` і `sens agent <agents@sens.invalid>` з локальною канонічною ідентичністю `juv4uk`.
-- [gp107-nvidia-re/.mailmap](https://github.com/juv4uk/gp107-nvidia-re/blob/master/.mailmap) зіставляє `wsm-os-lisp agent <agents@wsm-os-lisp.invalid>` і `gp107-nvidia-re agent <agents@gp107-nvidia-re.invalid>` з локальною канонічною ідентичністю `juv4uk`.
+- [cml/.mailmap](https://github.com/juv4uk/cml/blob/master/.mailmap) зіставляє wsm agent і sens agent з локальною канонічною ідентичністю juv4uk.
+- [gp107-nvidia-re/.mailmap](https://github.com/juv4uk/gp107-nvidia-re/blob/master/.mailmap) зіставляє wsm-os-lisp agent і gp107-nvidia-re agent з juv4uk.
+- [wsm-lazarus/.mailmap](https://github.com/juv4uk/wsm-lazarus/blob/main/.mailmap) зіставляє wsm-lazarus agent і SENS agent з juv4uk.
+- [wsm-target-contract/.mailmap](https://github.com/juv4uk/wsm-target-contract/blob/main/.mailmap) зіставляє wsm-target-contract agent з juv4uk.
+- [laya-real-world-validation/.mailmap](https://github.com/juv4uk/laya-real-world-validation/blob/master/.mailmap) зіставляє agent з juv4uk.
 
+Додатково локальні .mailmap є в [natural-tuner](https://github.com/juv4uk/natural-tuner/blob/main/.mailmap) та [wsm-desktop](https://github.com/juv4uk/wsm-desktop/blob/main/.mailmap); вони містять інші службові відповідності.
 Git застосовує `.mailmap` до локального показу Author/Committer у командах на кшталт `git log`, `git shortlog` і `git blame` ([документація Git](https://git-scm.com/docs/gitmailmap)). Але `.mailmap` **не змінює commit objects і не виправляє GitHub-відображення**: обговорення GitHub Community #212676 від 11 листопада 2026 року є запитом додати підтримку `.mailmap` до GitHub UI й прямо зазначає, що GitHub ігнорує цей файл ([обговорення](https://github.com/orgs/community/discussions/212676)). Отже, попереднє твердження, що `.mailmap` уже виправив видиме авторство на GitHub, було неправильним. Наявні файли корисні лише для локальної нормалізації Git.
 
 Жоден `.mailmap` не переписує текстові `Co-authored-by` trailers. GitHub трактує такі trailers як спосіб атрибуції кількох авторів ([GitHub Docs](https://docs.github.com/en/pull-requests/how-tos/commit-changes/creating-a-commit-with-multiple-authors)). Тому старі машинні trailers і далі залишаються у відповідних повідомленнях комітів і можуть показуватися як співавторство на GitHub.
