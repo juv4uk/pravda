@@ -1,0 +1,29 @@
+# SPDX-License-Identifier: LicenseRef-VOLNOSTI
+name: Сторож мови й посилань
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  storozh:
+    name: Питомі слова й українські посилання
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Проби сторожа
+        run: sh scripts/test-storozh-movy.sh
+      - name: Нові рядки (лише попереджає)
+        env:
+          VID: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if ! git cat-file -e "$VID^{commit}" 2>/dev/null; then VID=HEAD~1; fi
+          perl scripts/storozh-movy.pl "$VID" HEAD

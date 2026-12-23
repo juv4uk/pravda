@@ -36,7 +36,7 @@
 
 - [Щит 9. Переписати головні сторінки питомою мовою](https://github.com/juv4uk/pravda/issues/29)
 - [Щит 10. Українські назви для карток, сторінок і заголовків](https://github.com/juv4uk/pravda/issues/30)
-- [Щит 19. Сторож мови й посилань](https://github.com/juv4uk/pravda/issues/39)
+- ✓ [Щит 19. Сторож мови й посилань](https://github.com/juv4uk/pravda/issues/39)
 - [Щит 20. Опис сховища на GitHub](https://github.com/juv4uk/pravda/issues/40)
 
 ### Українське право й посилання
