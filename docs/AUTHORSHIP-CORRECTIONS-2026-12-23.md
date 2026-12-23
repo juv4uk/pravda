@@ -244,3 +244,35 @@ README у CML, FPGA-Lisp, GP107, McCarthy Eval та ESP32 Pendulum уточне�
 GitHub API-перевірка метаданих усіх 18 commit SHA підтвердила: Author і Committer — `juv4uk`, у повідомленнях цих комітів немає `Co-authored-by`. Це підтверджує правильність авторства саме нових змін. Запуски CI створені push-подіями; їхній результат має оцінюватися окремо за фактичними статусами Actions.
 
 **Межа:** ці workflow блокують відомі порушення в нових власних комітах. Вони не переписують наявну Git-історію, не видаляють старі trailers і не доводять обов'язковість статусу для злиття, оскільки доступ до branch protection/rulesets через GitHub integration відсутній.
+
+## Аудит ще шести авторських репозиторіїв · 23.12.2026
+
+Перевірено основні гілки та вибірки commit metadata. Таблиця відокремлює підтверджені машинні trailers, машинні Author/Committer і широкі пошукові збіги, що ще потребують повної класифікації.
+
+| Репозиторій | Машинні Co-authored-by | Машинні Git Author/Committer | Приклад |
+|---|---:|---:|---|
+| [ukrainian-books](https://github.com/juv4uk/ukrainian-books) | 3 коміти з Claude Sonnet 5.5 | Не виявлено у вибірці останніх 100 комітів | [cd08ceca](https://github.com/juv4uk/ukrainian-books/commit/cd08ceca79ead4f48b3929e4054d255dae5f200b) |
+| [natural-tuner](https://github.com/juv4uk/natural-tuner) | 47 збігів wsm agent зафіксовано вище | Щонайменше 62 збіги машинних ідентичностей серед останніх 500 перевірених комітів | [a0a17018](https://github.com/juv4uk/natural-tuner/commit/a0a1701811f15b665d0442ad1393f33c4b1046d0), [89310675](https://github.com/juv4uk/natural-tuner/commit/89310675bfdf14f82926be286d9b44651bbc18e0) |
+| [radio-log](https://github.com/juv4uk/radio-log) | 39 збігів із Claude | Не виявлено у вибірці останніх 100 комітів | [a465e3af](https://github.com/juv4uk/radio-log/commit/a465e3af8da8fd2d45c2dd5c0a7b3dff26489771) |
+| [vault-semantic-mcp](https://github.com/juv4uk/vault-semantic-mcp) | 26 збігів із Claude | Не виявлено у вибірці останніх 79 комітів | [effd6878](https://github.com/juv4uk/vault-semantic-mcp/commit/effd6878e3624bff75ffe9fc757bf48e7e92a3b1) |
+| [my-idea](https://github.com/juv4uk/my-idea) | 98 широких збігів пошуку; не всі окремо підтверджені як машинні | Не виявлено у вибірці останніх 100 комітів | [83da64ba](https://github.com/juv4uk/my-idea/commit/83da64baea8026f0fa51d32922baa1e967827a10) |
+| [swift-learning](https://github.com/juv4uk/swift-learning) | 3 коміти з Claude Sonnet 5.5 | Не виявлено у вибірці останніх 82 комітів | [1b849dd1](https://github.com/juv4uk/swift-learning/commit/1b849dd1a64e3e951637aa6f705480fa1fa19033) |
+
+Числа для radio-log, vault-semantic-mcp, ukrainian-books і swift-learning — результати пошуку за машинними trailer-ами; для my-idea 98 — широкі збіги пошуку, а не підтверджений підсумок 98 порушень. Для п'яти репозиторіїв, крім natural-tuner, перевірено лише останню вибірку комітів на наявність машинних Git Author/Committer; відсутність збігів у вибірці не доводить їх відсутності в усій історії. Для natural-tuner 62 — нижня межа в 500 переглянутих комітах, не повний підрахунок.
+
+### Запобіжники та стан виправлень
+
+- [vault-semantic-mcp PR #20](https://github.com/juv4uk/vault-semantic-mcp/pull/20) — злитий; перевірка авторства перед злиттям і push-перевірка успішні.
+- [swift-learning PR #29](https://github.com/juv4uk/swift-learning/pull/29) — злитий; перевірка авторства перед злиттям успішна.
+- [radio-log PR #55](https://github.com/juv4uk/radio-log/pull/55) — злитий; перевірка авторства перед злиттям успішна.
+- [ukrainian-books PR #802](https://github.com/juv4uk/ukrainian-books/pull/802) — відкритий; старіший PR #801 із паралельною зміною README спершу злито, гілку #802 оновлено; нові перевірки очікують завершення.
+- [natural-tuner PR #492](https://github.com/juv4uk/natural-tuner/pull/492) — відкритий; гілку узгоджено з актуальною main; нові перевірки очікують завершення.
+- [my-idea PR #94](https://github.com/juv4uk/my-idea/pull/94) — відкритий; guard авторства успішний, загальна збірка очікує завершення.
+
+Злиті PR додають захист від повторення порушень, але не видаляють старі trailers із уже опублікованих commit objects.
+
+### Незмінний блокер щодо старої історії
+
+Старі машинні trailers і прямі поля Author/Committer ще фізично присутні в історії перелічених репозиторіїв. Їхнє вилучення потребує створення нових commit objects для уражених комітів і нащадків та переміщення гілок на переписаний ланцюг. Це змінює SHA; публікація такого ланцюга зазвичай потребує non-fast-forward оновлення refs. Чинна політика власника забороняє force-push і обхід branch protection, а доступна операція створення Git-коміту не дозволяє задати первісні author/committer поля для точного збереження людських метаданих. Тому стару історію не переписано й справжніх людських авторів не підмінено. Це відкритий технічний блокер, а не завершене очищення.
+
+Основний принцип незмінний: **машина не має суб'єктності й не може бути автором або співавтором**. Машинна назва в старому trailer чи Git-полі є хибною атрибуцією, а не визнаним авторством чи часткою прав.
