@@ -180,3 +180,24 @@ GitHub API підтвердив, що Author і Committer усіх шести н
 Коригувальний реєстр не є остаточним очищенням. Наявні `.mailmap` нормалізують лише локальний Git-показ Author/Committer; GitHub UI їх ігнорує, а message trailers не змінюються. Точні приклади й кількості наведено вище; повний перепис без втрати метаданих наразі не має дозволеного шляху публікації.
 
 Отже, до завершення окремої безпечної процедури старі машинні поля залишаються порушенням власної політики атрибуції, а не визнаним авторством машини. Авторське ім'я у творах — AHAPXICT; нові Git-коміти мають належати акаунту власника `juv4uk`, без машинних `Co-authored-by`, `Generated-by` та agent Author/Committer identity.
+
+
+## Контроль авторства нових комітів · 23.12.2026
+
+У дев'яти репозиторіях опубліковано GitHub Actions workflow `.github/workflows/authorship-integrity.yml`. Він перевіряє нові коміти при push до основної гілки та в pull request: GitHub-акаунт автора й комітера має бути `juv4uk`, а відомі машинні ідентичності не можуть з'являтися в `Co-authored-by`. Перевірка враховує, що Git-поле імені профілю може показувати `AHAPXICT`, тоді як авторський акаунт GitHub — `juv4uk`.
+
+| Репозиторій | Workflow | Коміт із виправленим workflow | Статус запуску |
+|---|---|---|---|
+| [sens](https://github.com/juv4uk/sens) | [authorship-integrity.yml](https://github.com/juv4uk/sens/blob/main/.github/workflows/authorship-integrity.yml) | [2c25cbc] (https://github.com/juv4uk/sens/commit/2c25cbcaeac0e7bdcdf8b899c1a54a4ebedb23bc) | успішно |
+| [cml](https://github.com/juv4uk/cml) | [authorship-integrity.yml](https://github.com/juv4uk/cml/blob/master/.github/workflows/authorship-integrity.yml) | [540ef67] (https://github.com/juv4uk/cml/commit/540ef6722e02f1664c6854d7ebd80227cafbf954) | успішно |
+| [fpga-lisp](https://github.com/juv4uk/fpga-lisp) | [authorship-integrity.yml](https://github.com/juv4uk/fpga-lisp/blob/master/.github/workflows/authorship-integrity.yml) | [db6b5b6] (https://github.com/juv4uk/fpga-lisp/commit/db6b5b60b8c269fa4c04b3ab2f1cf5d9dd966cd9) | успішно |
+| [gp107-nvidia-re](https://github.com/juv4uk/gp107-nvidia-re) | [authorship-integrity.yml](https://github.com/juv4uk/gp107-nvidia-re/blob/master/.github/workflows/authorship-integrity.yml) | [fef2137] (https://github.com/juv4uk/gp107-nvidia-re/commit/fef21373575f77bb281b298e6f9730a0c8444c8e) | очікує виконання |
+| [natural-tuner](https://github.com/juv4uk/natural-tuner) | [authorship-integrity.yml](https://github.com/juv4uk/natural-tuner/blob/main/.github/workflows/authorship-integrity.yml) | [cb156ff] (https://github.com/juv4uk/natural-tuner/commit/cb156ff0dfd3b37101a1f5e2eaa915cf9abb6807) | успішно |
+| [shiva-sutras](https://github.com/juv4uk/shiva-sutras) | [authorship-integrity.yml](https://github.com/juv4uk/shiva-sutras/blob/master/.github/workflows/authorship-integrity.yml) | [6fa3c50] (https://github.com/juv4uk/shiva-sutras/commit/6fa3c50c6e31ab1aacfb4b70e6e7030b44f4ebde) | очікує виконання |
+| [wsm-desktop](https://github.com/juv4uk/wsm-desktop) | [authorship-integrity.yml](https://github.com/juv4uk/wsm-desktop/blob/main/.github/workflows/authorship-integrity.yml) | [3a3cb03] (https://github.com/juv4uk/wsm-desktop/commit/3a3cb035537f382b0a9d51f4376006b00d993f8a) | очікує виконання |
+| [mccarthy-eval](https://github.com/juv4uk/mccarthy-eval) | [authorship-integrity.yml](https://github.com/juv4uk/mccarthy-eval/blob/main/.github/workflows/authorship-integrity.yml) | [386ff43] (https://github.com/juv4uk/mccarthy-eval/commit/386ff4379ce60645d3b38b6a9cb91ad905d7ed5f) | очікує виконання |
+| [esp32-pendulum](https://github.com/juv4uk/esp32-pendulum) | [authorship-integrity.yml](https://github.com/juv4uk/esp32-pendulum/blob/master/.github/workflows/authorship-integrity.yml) | [57d61d7] (https://github.com/juv4uk/esp32-pendulum/commit/57d61d737236eb83759762a73d6e1cab92f9a6f5) | очікує виконання |
+
+На момент цього оновлення 4 перевірки завершилися успішно; 5 ще очікували виконання. Це не доводить, що захист гілки вимагає цей статус перед злиттям: GitHub-конектор не надав доступу до правил захисту та rulesets (HTTP 403). Workflow є автоматичним виявленням і блокуванням у CI, але обов'язковість статусу для merge окремо не підтверджена.
+
+**Межа виправлення:** ці перевірки захищають нові коміти; вони не прибирають наявні історичні машинні трейлери й не переписують старі Git author/committer поля. Історичний стан залишається позначеним вище як BLOCKED до появи способу, який зберігає справжніх людських авторів, дати, батьківські зв'язки й не порушує заборону force-push.
