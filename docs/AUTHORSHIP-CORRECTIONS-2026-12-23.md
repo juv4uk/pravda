@@ -394,3 +394,56 @@ GitHub metadata was checked for all 24 latest workflow commit SHAs and all 6 loc
 Усі дев'ять запусків на момент опитування стояли в черзі GitHub Actions. Тому результатів PASS ще немає. Статус required check для злиття окремо не підтверджено: читання правил branch protection/rulesets через доступний GitHub-конектор повертає 403.
 
 Заяви власника в усіх дев'яти репозиторіях прямо відкликають машинні трейлери; додатково CML відкликає 80 машинних Git Author/Committer записів, GP107 — 53. Це виправляє публічне значення цих записів, але не змінює старі commit objects.
+
+## Розширений пошук машинних трейлерів у всіх репозиторіях · 23.12.2026
+
+Пошук GitHub за власником `juv4uk` і фразою `Co-authored-by: Claude` повернув сторінку з 100 результатів — це ліміт вибірки, а не повна кількість. У видимих результатах підтверджено такі додаткові приклади поза початковим переліком:
+
+| Репозиторій | Приклад машинного трейлера |
+|---|---|
+| [ecosystem](https://github.com/juv4uk/ecosystem) | [02499858](https://github.com/juv4uk/ecosystem/commit/02499858325bd7557fede9f0db5b2b522f7bc68e) |
+| [spanda](https://github.com/juv4uk/spanda) | [e470c6d1](https://github.com/juv4uk/spanda/commit/e470c6d13cc63e1b1f4844c11cdf4c25c4138c74) |
+| [wsm-os](https://github.com/juv4uk/wsm-os) | [30bf2f6d](https://github.com/juv4uk/wsm-os/commit/30bf2f6d7c89bdbafbd8d83345ba7b6483213bba) |
+| [chess-tauri-zero](https://github.com/juv4uk/chess-tauri-zero) | [f8640807](https://github.com/juv4uk/chess-tauri-zero/commit/f86408073c495ea7200d6d1df8ca4eec46104dcd) |
+| [my-lisp-cyberpunk](https://github.com/juv4uk/my-lisp-cyberpunk) | [ab44de46](https://github.com/juv4uk/my-lisp-cyberpunk/commit/ab44de46963c6122eff3089283724b89e3ecc575) |
+| [my-lisp-panini](https://github.com/juv4uk/my-lisp-panini) | [e4f30903](https://github.com/juv4uk/my-lisp-panini/commit/e4f30903d8b3d444e8dcf2686b0a268ec919b7d6) |
+| [pravda](https://github.com/juv4uk/pravda) | [0f4ec73a](https://github.com/juv4uk/pravda/commit/0f4ec73ae406568147ad176a7c01ed76f285894e) |
+| [panca-vac](https://github.com/juv4uk/panca-vac) | [e7c80d57](https://github.com/juv4uk/panca-vac/commit/e7c80d578768df25b348add4e2391b7eca0a7ecd) |
+| [vault-semantic-mcp](https://github.com/juv4uk/vault-semantic-mcp) | [effd6878](https://github.com/juv4uk/vault-semantic-mcp/commit/effd6878e3624bff75ffe9fc757bf48e7e92a3b1) |
+| [WSM-24](https://github.com/juv4uk/WSM-24) | [abb485b2](https://github.com/juv4uk/WSM-24/commit/abb485b2bd8229dcf3cd71e82158db34285eef21) |
+| [chess-lisp-zero](https://github.com/juv4uk/chess-lisp-zero) | [2ec2c694](https://github.com/juv4uk/chess-lisp-zero/commit/2ec2c6940b5f754df0dcef442a95851e130b456f) |
+| [radio-log](https://github.com/juv4uk/radio-log) | [a465e3af](https://github.com/juv4uk/radio-log/commit/a465e3af8da8fd2d45c2dd5c0a7b3dff26489771) |
+| [ecosystem-observer](https://github.com/juv4uk/ecosystem-observer) | [98449a48](https://github.com/juv4uk/ecosystem-observer/commit/98449a48c9a0182950363d75d833aa2983905927) |
+| [sens-futhark](https://github.com/juv4uk/sens-futhark) | [f174308b](https://github.com/juv4uk/sens-futhark/commit/f174308b628698aa6c40db45323fb9360b102c02) |
+| [my-idea](https://github.com/juv4uk/my-idea) | [83da64ba](https://github.com/juv4uk/my-idea/commit/83da64baea8026f0fa51d32922baa1e967827a10) |
+| [ukrainian-books](https://github.com/juv4uk/ukrainian-books) | [cd08ceca](https://github.com/juv4uk/ukrainian-books/commit/cd08ceca79ead4f48b3929e4054d255dae5f200b) |
+| [fallout76-ua](https://github.com/juv4uk/fallout76-ua) | [6073599b](https://github.com/juv4uk/fallout76-ua/commit/6073599b33bc7d771f5992e90ec21066b86847d0) |
+| [swift-learning](https://github.com/juv4uk/swift-learning) | [1b849dd1](https://github.com/juv4uk/swift-learning/commit/1b849dd1a64e3e951637aa6f705480fa1fa19033) |
+| [wsm](https://github.com/juv4uk/wsm) | [dd58a650](https://github.com/juv4uk/wsm/commit/dd58a6502a66ca7c170a1a5013f1b31b79bbd5c4) |
+| [WSM OS Lisp](https://github.com/juv4uk/wsm-os-lisp) | [6b0bb4e9](https://github.com/juv4uk/wsm-os-lisp/commit/6b0bb4e9840da7394244856bd78942bab5ae56d4) |
+| [chebupelka](https://github.com/juv4uk/chebupelka) | [afce40bc](https://github.com/juv4uk/chebupelka/commit/afce40bc1dea824d06270e600ab98b42d857248a) |
+
+У цих прикладах пошук знайшов машинні `Co-authored-by`/ `Co-Authored-By` повідомлення. Наведені SHA — репрезентативні записи, не кількість усіх уражених комітів. Окремі репозиторії, зокрема `chebupelka`, є upstream-форками; їхні сторонні людські автори, ліцензії та NOTICE не переписуються. Для `chebupelka` не робиться висновок, що весь вміст належить власнику.
+
+### Додані профілактичні перевірки
+
+У додаткових репозиторіях опубліковано або посилено машинно-атрибуційні workflow:
+
+| Репозиторій | Коміт із перевіркою |
+|---|---|
+| [pravda](https://github.com/juv4uk/pravda) | [72f71205](https://github.com/juv4uk/pravda/commit/72f71205286116fec8160941e30b88ec9e06a246) |
+| [panca-vac](https://github.com/juv4uk/panca-vac) | [03a8d334](https://github.com/juv4uk/panca-vac/commit/03a8d334a9308782d7a8db20a498e48546c7fd1b) |
+| [vault-semantic-mcp](https://github.com/juv4uk/vault-semantic-mcp) | [039b74d4](https://github.com/juv4uk/vault-semantic-mcp/commit/039b74d49eb32edd776a1e23e060b60586b82d2e) |
+| [WSM-24](https://github.com/juv4uk/WSM-24) | [03e3e9f2](https://github.com/juv4uk/WSM-24/commit/03e3e9f2b07b799e70de1311c3beb4c3e5295698) |
+| [chess-lisp-zero](https://github.com/juv4uk/chess-lisp-zero) | [24dab3e5](https://github.com/juv4uk/chess-lisp-zero/commit/24dab3e5cbb628fae918847e76437c63ade1e238) |
+| [radio-log](https://github.com/juv4uk/radio-log) | [75085071](https://github.com/juv4uk/radio-log/commit/75085071cf99696812326e7fc282db23b89129e5) |
+| [ecosystem-observer](https://github.com/juv4uk/ecosystem-observer) | [07ee9ed7](https://github.com/juv4uk/ecosystem-observer/commit/07ee9ed7e08dfad29dd89593b4cbc5b9d3d39864) |
+| [my-idea](https://github.com/juv4uk/my-idea) | [29f4e820](https://github.com/juv4uk/my-idea/commit/29f4e820d7347aadbed149eaeec2982413d09141) |
+| [ukrainian-books](https://github.com/juv4uk/ukrainian-books) | [ba2f0e2e](https://github.com/juv4uk/ukrainian-books/commit/ba2f0e2e232d8350cb1bc92d92991fecdb00b6a1) |
+| [fallout76-ua](https://github.com/juv4uk/fallout76-ua) | [6c0020d8](https://github.com/juv4uk/fallout76-ua/commit/6c0020d8236eb4f6bda41124907535473540bc6b) |
+| [swift-learning](https://github.com/juv4uk/swift-learning) | [ad357b9d](https://github.com/juv4uk/swift-learning/commit/ad357b9d21f7ca1c07d6392549c0a22aa7824d6b) |
+| [wsm](https://github.com/juv4uk/wsm) | [cee63121](https://github.com/juv4uk/wsm/commit/cee6312134c8b6d3a316833608ef3ae2137872a1) |
+
+Також оновлено перевірки для [ecosystem](https://github.com/juv4uk/ecosystem/commit/961a015227fb28646a609e02995047f24063a7c3), [spanda](https://github.com/juv4uk/spanda/commit/5b8f5c008520185e60dab4ea4d89df91a1272750), [chess-tauri-zero](https://github.com/juv4uk/chess-tauri-zero/commit/81fbb75de2e1ac5f0e3e2aa5bdfdf21447151f40), [my-lisp-cyberpunk](https://github.com/juv4uk/my-lisp-cyberpunk/commit/61a1d8407d3783e4e3e72de7defe727516bed2ae) і [my-lisp-panini](https://github.com/juv4uk/my-lisp-panini/commit/396e87591dc48eee23a48a7a02cff340eb66edac). Усі ці профілактичні зміни не редагують старі commit objects.
+
+README у виявлених репозиторіях доповнені посиланням на цей реєстр там, де кореневий README існує. Це публічно фіксує відкликання машинної атрибуції, але не замінює фізичного видалення старих trailers.
