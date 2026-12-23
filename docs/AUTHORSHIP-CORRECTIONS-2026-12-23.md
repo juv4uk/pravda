@@ -281,3 +281,63 @@ GitHub API-перевірка метаданих усіх 18 commit SHA підт
 Старі машинні trailers і прямі поля Author/Committer ще фізично присутні. Їх вилучення потребує нових commit objects для уражених комітів і нащадків та переміщення гілок на переписаний ланцюг, що змінює SHA і зазвичай вимагає non-fast-forward оновлення refs. Чинна політика власника забороняє force-push і обхід branch protection; доступна операція створення Git-коміту не дозволяє задати первісні author/committer поля для точного збереження людських метаданих. Стару історію не переписано, справжніх людських авторів не підмінено. Це відкритий технічний блокер, а не завершене очищення.
 
 Основний принцип незмінний: **машина не має суб'єктності й не може бути автором або співавтором**. Машинна назва в старому trailer чи Git-полі є хибною атрибуцією, а не визнаним авторством чи часткою прав.
+
+## Розширення захисту на додаткові авторські репозиторії · 23.12.2026
+
+До попереднього переліку додано шість непохідних (не fork) репозиторіїв, де пошук виявив машинні Claude trailers. Усі вони отримали локальну декларацію `AUTHORSHIP-CORRECTION.md` та `.github/workflows/authorship-integrity.yml`:
+
+| Репозиторій | Знайдені Claude trailers | Публічна декларація | Посилання з README |
+|---|---:|---|---|
+| [spanda](https://github.com/juv4uk/spanda) | 5 | [AUTHORSHIP-CORRECTION.md](https://github.com/juv4uk/spanda/blob/master/AUTHORSHIP-CORRECTION.md) | [README](https://github.com/juv4uk/spanda/commit/54dd32ab8b18e244411ae45bfd28482e0c44fee3) |
+| [chess-tauri-zero](https://github.com/juv4uk/chess-tauri-zero) | 10 | [AUTHORSHIP-CORRECTION.md](https://github.com/juv4uk/chess-tauri-zero/blob/master/AUTHORSHIP-CORRECTION.md) | README не виявлено у корені |
+| [chebupelka](https://github.com/juv4uk/chebupelka) | 6 | [AUTHORSHIP-CORRECTION.md](https://github.com/juv4uk/chebupelka/blob/main/AUTHORSHIP-CORRECTION.md) | README не містить рядка авторства власника |
+| [my-lisp-cyberpunk](https://github.com/juv4uk/my-lisp-cyberpunk) | 55 | [AUTHORSHIP-CORRECTION.md](https://github.com/juv4uk/my-lisp-cyberpunk/blob/main/AUTHORSHIP-CORRECTION.md) | [README](https://github.com/juv4uk/my-lisp-cyberpunk/commit/f2b17237fedb5f82761185e829334be8faffcaff) |
+| [my-lisp-panini](https://github.com/juv4uk/my-lisp-panini) | 56 | [AUTHORSHIP-CORRECTION.md](https://github.com/juv4uk/my-lisp-panini/blob/master/AUTHORSHIP-CORRECTION.md) | [README](https://github.com/juv4uk/my-lisp-panini/commit/90bd580ab61551724e894dce0ef1d955edc08168) |
+| [sens-futhark](https://github.com/juv4uk/sens-futhark) | є підтверджені збіги; точний рахунок не завершено | [AUTHORSHIP-CORRECTION.md](https://github.com/juv4uk/sens-futhark/blob/main/AUTHORSHIP-CORRECTION.md) | [README](https://github.com/juv4uk/sens-futhark/commit/3ccb3219e1dbcc4a4db499d780c973e3863135e3) |
+
+Декларації відверто зазначають, що старі commit objects ще не переписані. README-посилання додано там, де існував придатний рядок авторства; не створював штучних README для репозиторіїв, де кореневий README не знайдений або де немає підтвердженого рядка власника.
+
+## Остаточний стан уніфікованих workflow після виправлення checkout PR-head · 23.12.2026
+
+У всіх 24 репозиторіях workflow тепер:
+- запускається на push будь-якої гілки;
+- запускається на відкриття, повторне відкриття та оновлення pull request;
+- явно checkout-ить `pull_request.head.sha`, а не службовий merge ref;
+- перевіряє всі нові не-merge коміти у відповідному діапазоні;
+- вимагає GitHub author/committer login `juv4uk` та canonical noreply email власника;
+- відхиляє відомі машинні `Co-authored-by` trailers.
+
+Останній коміт із цим виправленням у кожному репозиторії:
+
+| Репозиторій | Останній workflow commit |
+|---|---|
+| [wsm-lazarus](https://github.com/juv4uk/wsm-lazarus/commit/77d8ee507aab364400d88da809f10260bcd714f7) | `77d8ee5` |
+| [wsm-graalvm](https://github.com/juv4uk/wsm-graalvm/commit/fdd89e70a3ec9451a8637d5dda10936c566ac728) | `fdd89e7` |
+| [wsm-my-lisp](https://github.com/juv4uk/wsm-my-lisp/commit/f5a11d9838535db39a5ce3cd5dcce8544bb53cc4) | `f5a11d9` |
+| [wsm-target-contract](https://github.com/juv4uk/wsm-target-contract/commit/46965d65d91de8d8e1c271a7a22ae41026223b5e) | `46965d6` |
+| [wsm-cuda](https://github.com/juv4uk/wsm-cuda/commit/430371f1169f4e2fa8f1b303995957122bf3aa41) | `430371f` |
+| [laya-real-world-validation](https://github.com/juv4uk/laya-real-world-validation/commit/4f44099db6b1b1050d40ac317d88654ac645c463) | `4f44099` |
+| [wsm-os](https://github.com/juv4uk/wsm-os/commit/eb9efabe1c0f60f68ecdb3ec9135fcca8e7b6899) | `eb9efab` |
+| [wsm-os-lisp](https://github.com/juv4uk/wsm-os-lisp/commit/fb06ee61e2e17a134d048df4a43efc06634d594e) | `fb06ee6` |
+| [ecosystem](https://github.com/juv4uk/ecosystem/commit/89ae8da6d5746f7e44c66f478e9e501545a96247) | `89ae8da` |
+| [sens](https://github.com/juv4uk/sens/commit/13837ace42fb9481114c99b847ea6ccb0fb2b81d) | `13837ac` |
+| [cml](https://github.com/juv4uk/cml/commit/5dd3c1744f99a6fb42c7c706b96ab3c967b0de5c) | `5dd3c17` |
+| [fpga-lisp](https://github.com/juv4uk/fpga-lisp/commit/8fbd24d8975900203c9447ca1774da277789a729) | `8fbd24d` |
+| [gp107-nvidia-re](https://github.com/juv4uk/gp107-nvidia-re/commit/f0700574b4b2f55ea230dfc669b097c2c33f2819) | `f070057` |
+| [natural-tuner](https://github.com/juv4uk/natural-tuner/commit/2d22a98381f0b01a1c2cd22715712a270131288f) | `2d22a98` |
+| [shiva-sutras](https://github.com/juv4uk/shiva-sutras/commit/90ec3bb69b30f36b78f8ca6bd27f801501235f83) | `90ec3bb` |
+| [wsm-desktop](https://github.com/juv4uk/wsm-desktop/commit/cdf6ebd4c130fe8b1fe0d0fad7b7b5a49f48a077) | `cdf6ebd` |
+| [mccarthy-eval](https://github.com/juv4uk/mccarthy-eval/commit/1c926449883a40f3df1f96cdc94b5112a4de3a2b) | `1c92644` |
+| [esp32-pendulum](https://github.com/juv4uk/esp32-pendulum/commit/04294029f13dc80a844f6ef84e2258e085b4b891) | `0429402` |
+| [spanda](https://github.com/juv4uk/spanda/commit/2570e075ef285b84cec2b7d20baf282bf177d187) | `2570e07` |
+| [chess-tauri-zero](https://github.com/juv4uk/chess-tauri-zero/commit/90d50c41dd868ed456a9ece91ce5e6a84ba3fe09) | `90d50c4` |
+| [chebupelka](https://github.com/juv4uk/chebupelka/commit/a68440042bfc1a24154baf1ac46971b031846d13) | `a684400` |
+| [my-lisp-cyberpunk](https://github.com/juv4uk/my-lisp-cyberpunk/commit/6fd471d1e5bfd55b82f2c19d11dda0c9cf6e5940) | `6fd471d` |
+| [my-lisp-panini](https://github.com/juv4uk/my-lisp-panini/commit/3ff4d085247e42917d010fbed7ce866938a7e557) | `3ff4d08` |
+| [sens-futhark](https://github.com/juv4uk/sens-futhark/commit/67be79ab052d14fa59cd569282edbc8e6bdb030c) | `67be79a` |
+
+GitHub metadata was checked for the first 18 commits in the preceding pass; they use `juv4uk` for author and committer and contain no `Co-authored-by` line. The latest 6 workflow commits and 6 local correction documents were also verified with the same owner identity. The commits that only add the explicit PR-head checkout were created through the same owner-linked GitHub account.
+
+**CI execution status:** the latest push checks were queued or pending at the last poll, except the `wsm-my-lisp` authorship check which completed successfully. A queued run is not a PASS. Branch-protection enforcement remains unverified because the GitHub integration cannot read branch protection/ruleset settings (403).
+
+**Historical status remains BLOCKED:** this is wider preventive coverage and public correction, not physical removal of legacy machine trailers or raw Author/Committer fields. No old commit objects, real human attribution, dates, tags, or branch refs have been rewritten.
