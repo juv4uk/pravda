@@ -140,13 +140,13 @@
 
 #### [juv4uk/wsm-graalvm](https://github.com/juv4uk/wsm-graalvm)
 
-Зріз: 100 комітів; tip першого запису вибірки: `075b1161843a7448da73587641abb2924cfb00b6`; хибних машинних trailer-ів: **5**.
+Зріз: 100 комітів; tip першого запису вибірки: `84760b2c2d5bafd9da47936616776e2d555511ea`; хибних машинних trailer-ів: **5**.
 
-- [`6fe586d2ee2b4d03da4643e2073dc6a45b6bb84e`](https://github.com/juv4uk/wsm-graalvm/commit/6fe586d2ee2b4d03da4643e2073dc6a45b6bb84e) — chore: вирівняно ASCII-логотип у README (без сірого фону); `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>`
-- [`e48129d6e780d629b06797c8e89a2e674fce5bc9`](https://github.com/juv4uk/wsm-graalvm/commit/e48129d6e780d629b06797c8e89a2e674fce5bc9) — chore: вирівняно ASCII-логотип у README (без сірого фону); `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>`
-- [`eec52ea76006e06a99bdaebaf6cab0fcbbcf4371`](https://github.com/juv4uk/wsm-graalvm/commit/eec52ea76006e06a99bdaebaf6cab0fcbbcf4371) — chore: ASCII-логотип «Вишня на торті» нагорі README; `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>`
-- [`a23ab88b9e5a4ea698696a0bb8ad7c0f132bac33`](https://github.com/juv4uk/wsm-graalvm/commit/a23ab88b9e5a4ea698696a0bb8ad7c0f132bac33) — ci: update the GPU parity script copy to accept the host-contract probe output (#293); `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>`
-- [`c879d6f705327307b8e026af285de5d3cf38bc2a`](https://github.com/juv4uk/wsm-graalvm/commit/c879d6f705327307b8e026af285de5d3cf38bc2a) — ci: add real GPU parity check for this repo's runner (#292); `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>`
+- [`f128c4788133b48075dbe40b5a49b75ef2492eb8`](https://github.com/juv4uk/wsm-graalvm/commit/f128c4788133b48075dbe40b5a49b75ef2492eb8) — chore: вирівняно ASCII-логотип у README (без сірого фону); `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>`
+- [`032abac6c4afbf58e4d2336141e99f2f2a87dfef`](https://github.com/juv4uk/wsm-graalvm/commit/032abac6c4afbf58e4d2336141e99f2f2a87dfef) — chore: вирівняно ASCII-логотип у README (без сірого фону); `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>`
+- [`e63010b779986448d284a775a9b2b2e7d81efb9d`](https://github.com/juv4uk/wsm-graalvm/commit/e63010b779986448d284a775a9b2b2e7d81efb9d) — chore: ASCII-логотип «Вишня на торті» нагорі README; `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>`
+- [`cdf965382bb09df0cd033e491f2a5f6ba20de809`](https://github.com/juv4uk/wsm-graalvm/commit/cdf965382bb09df0cd033e491f2a5f6ba20de809) — ci: update the GPU parity script copy to accept the host-contract probe output (#293); `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>`
+- [`d033e117a3c9ddc97ac848ae9c79c4d2187d9754`](https://github.com/juv4uk/wsm-graalvm/commit/d033e117a3c9ddc97ac848ae9c79c4d2187d9754) — ci: add real GPU parity check for this repo's runner (#292); `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>`
 
 #### [juv4uk/wsm-my-lisp](https://github.com/juv4uk/wsm-my-lisp)
 

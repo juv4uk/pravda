@@ -167,7 +167,7 @@ Git застосовує `.mailmap` до локального показу Autho
 У шести репозиторіях із раніше задокументованими машинними trailers оновлено `.github/workflows/human-authorship-guard.yml`. Перевірка для нових push і pull request тепер додатково розпізнає Junie, OpenCode, Windsurf, Codeium, Devin, Aider, Cline, Roo Code, Sourcegraph Cody, Tabnine, Amazon Q, DeepSeek, Qwen, Mistral та Grok у Author/Committer і `Co-authored-by`:
 
 - [wsm-lazarus](https://github.com/juv4uk/wsm-lazarus/commit/ce1c8ed45928d331e7bfb4902d40069195579e68)
-- [wsm-graalvm](https://github.com/juv4uk/wsm-graalvm/commit/b35e2613d561e3d151c75a8e0dd312003d070b73)
+- [wsm-graalvm](https://github.com/juv4uk/wsm-graalvm/commit/d4357e66b337b7fb970bd07a0c2084a0c7a575ff)
 - [wsm-my-lisp](https://github.com/juv4uk/wsm-my-lisp/commit/8db69a62f7c0398e69437fb7e5c53c81da64bc55)
 - [wsm-target-contract](https://github.com/juv4uk/wsm-target-contract/commit/db4b6d5d05028299114dc00b9d10d15d339a988d)
 - [wsm-cuda](https://github.com/juv4uk/wsm-cuda/commit/117e81edb740c831fa4173edec5dc1d4adc78004)
@@ -228,7 +228,7 @@ README у CML, FPGA-Lisp, GP107, McCarthy Eval та ESP32 Pendulum уточне�
 | Репозиторій | Workflow | Коміт оновлення |
 |---|---|---|
 | [wsm-lazarus](https://github.com/juv4uk/wsm-lazarus) | `.github/workflows/human-authorship-guard.yml` | [1f9e8ab](https://github.com/juv4uk/wsm-lazarus/commit/1f9e8ab3668bb2fb39d74ee61d14bae07f8d73e2) |
-| [wsm-graalvm](https://github.com/juv4uk/wsm-graalvm) | `.github/workflows/human-authorship-guard.yml` | [364d72b](https://github.com/juv4uk/wsm-graalvm/commit/364d72b31a938ac7116825f180be9cc38f26e68d) |
+| [wsm-graalvm](https://github.com/juv4uk/wsm-graalvm) | `.github/workflows/human-authorship-guard.yml` | [79c4ace](https://github.com/juv4uk/wsm-graalvm/commit/79c4acec3d19fb2219d13a8fc374b37bc4d578c4) |
 | [wsm-my-lisp](https://github.com/juv4uk/wsm-my-lisp) | `.github/workflows/human-authorship-guard.yml` | [d184f8f](https://github.com/juv4uk/wsm-my-lisp/commit/d184f8f4702ae0d17bc4984c620a81d480ab81f9) |
 | [wsm-target-contract](https://github.com/juv4uk/wsm-target-contract) | `.github/workflows/human-authorship-guard.yml` | [c9f5d44](https://github.com/juv4uk/wsm-target-contract/commit/c9f5d4476cb39dc00d62064ffc45b46010b340b5) |
 | [wsm-cuda](https://github.com/juv4uk/wsm-cuda) | `.github/workflows/human-authorship-guard.yml` | [585a253](https://github.com/juv4uk/wsm-cuda/commit/585a253cb43bd61edf53ba558921eb4ccdeb47ab) |
@@ -256,7 +256,7 @@ GitHub API-перевірка метаданих усіх 18 commit SHA підт
 
 | Репозиторій | Машинні Co-authored-by | Машинні Git Author/Committer | Приклад |
 |---|---:|---:|---|
-| [ukrainian-books](https://github.com/juv4uk/ukrainian-books) | 3 коміти з Claude Sonnet 5.5 | Не виявлено у вибірці останніх 100 комітів | [cd08ceca](https://github.com/juv4uk/ukrainian-books/commit/cd08ceca79ead4f48b3929e4054d255dae5f200b) |
+| [ukrainian-books](https://github.com/juv4uk/ukrainian-books) | 3 коміти з Claude Sonnet 5.5 | Не виявлено у вибірці останніх 100 комітів | [ceb41626](https://github.com/juv4uk/ukrainian-books/commit/ceb41626bd9a985f228fea48bcde3d886e58f8b1) |
 | [natural-tuner](https://github.com/juv4uk/natural-tuner) | 47 збігів wsm agent зафіксовано вище | Щонайменше 62 збіги машинних ідентичностей серед останніх 500 перевірених комітів | [a0a17018](https://github.com/juv4uk/natural-tuner/commit/a0a1701811f15b665d0442ad1393f33c4b1046d0), [89310675](https://github.com/juv4uk/natural-tuner/commit/89310675bfdf14f82926be286d9b44651bbc18e0) |
 | [radio-log](https://github.com/juv4uk/radio-log) | 39 збігів із Claude | Не виявлено у вибірці останніх 100 комітів | [a465e3af](https://github.com/juv4uk/radio-log/commit/a465e3af8da8fd2d45c2dd5c0a7b3dff26489771) |
 | [vault-semantic-mcp](https://github.com/juv4uk/vault-semantic-mcp) | 26 збігів із Claude | Не виявлено у вибірці останніх 79 комітів | [effd6878](https://github.com/juv4uk/vault-semantic-mcp/commit/effd6878e3624bff75ffe9fc757bf48e7e92a3b1) |
@@ -312,7 +312,7 @@ GitHub API-перевірка метаданих усіх 18 commit SHA підт
 | Репозиторій | Останній workflow commit |
 |---|---|
 | [wsm-lazarus](https://github.com/juv4uk/wsm-lazarus/commit/77d8ee507aab364400d88da809f10260bcd714f7) | `77d8ee5` |
-| [wsm-graalvm](https://github.com/juv4uk/wsm-graalvm/commit/fdd89e70a3ec9451a8637d5dda10936c566ac728) | `fdd89e7` |
+| [wsm-graalvm](https://github.com/juv4uk/wsm-graalvm/commit/24e99d057d5829809c7a11601729b2ac0bdeba2f) | `24e99d0` |
 | [wsm-my-lisp](https://github.com/juv4uk/wsm-my-lisp/commit/f5a11d9838535db39a5ce3cd5dcce8544bb53cc4) | `f5a11d9` |
 | [wsm-target-contract](https://github.com/juv4uk/wsm-target-contract/commit/46965d65d91de8d8e1c271a7a22ae41026223b5e) | `46965d6` |
 | [wsm-cuda](https://github.com/juv4uk/wsm-cuda/commit/430371f1169f4e2fa8f1b303995957122bf3aa41) | `430371f` |
@@ -416,7 +416,7 @@ GitHub metadata was checked for all 24 latest workflow commit SHAs and all 6 loc
 | [ecosystem-observer](https://github.com/juv4uk/ecosystem-observer) | [98449a48](https://github.com/juv4uk/ecosystem-observer/commit/98449a48c9a0182950363d75d833aa2983905927) |
 | [sens-futhark](https://github.com/juv4uk/sens-futhark) | [f174308b](https://github.com/juv4uk/sens-futhark/commit/f174308b628698aa6c40db45323fb9360b102c02) |
 | [my-idea](https://github.com/juv4uk/my-idea) | [83da64ba](https://github.com/juv4uk/my-idea/commit/83da64baea8026f0fa51d32922baa1e967827a10) |
-| [ukrainian-books](https://github.com/juv4uk/ukrainian-books) | [cd08ceca](https://github.com/juv4uk/ukrainian-books/commit/cd08ceca79ead4f48b3929e4054d255dae5f200b) |
+| [ukrainian-books](https://github.com/juv4uk/ukrainian-books) | [ceb41626](https://github.com/juv4uk/ukrainian-books/commit/ceb41626bd9a985f228fea48bcde3d886e58f8b1) |
 | [fallout76-ua](https://github.com/juv4uk/fallout76-ua) | [6073599b](https://github.com/juv4uk/fallout76-ua/commit/6073599b33bc7d771f5992e90ec21066b86847d0) |
 | [swift-learning](https://github.com/juv4uk/swift-learning) | [1b849dd1](https://github.com/juv4uk/swift-learning/commit/1b849dd1a64e3e951637aa6f705480fa1fa19033) |
 | [wsm](https://github.com/juv4uk/wsm) | [dd58a650](https://github.com/juv4uk/wsm/commit/dd58a6502a66ca7c170a1a5013f1b31b79bbd5c4) |
@@ -439,7 +439,7 @@ GitHub metadata was checked for all 24 latest workflow commit SHAs and all 6 loc
 | [radio-log](https://github.com/juv4uk/radio-log) | [75085071](https://github.com/juv4uk/radio-log/commit/75085071cf99696812326e7fc282db23b89129e5) |
 | [ecosystem-observer](https://github.com/juv4uk/ecosystem-observer) | [07ee9ed7](https://github.com/juv4uk/ecosystem-observer/commit/07ee9ed7e08dfad29dd89593b4cbc5b9d3d39864) |
 | [my-idea](https://github.com/juv4uk/my-idea) | [29f4e820](https://github.com/juv4uk/my-idea/commit/29f4e820d7347aadbed149eaeec2982413d09141) |
-| [ukrainian-books](https://github.com/juv4uk/ukrainian-books) | [ba2f0e2e](https://github.com/juv4uk/ukrainian-books/commit/ba2f0e2e232d8350cb1bc92d92991fecdb00b6a1) |
+| [ukrainian-books](https://github.com/juv4uk/ukrainian-books) | [8f994d5c](https://github.com/juv4uk/ukrainian-books/commit/8f994d5c632660fce55d8f1c3e83bfd59978e583) |
 | [fallout76-ua](https://github.com/juv4uk/fallout76-ua) | [6c0020d8](https://github.com/juv4uk/fallout76-ua/commit/6c0020d8236eb4f6bda41124907535473540bc6b) |
 | [swift-learning](https://github.com/juv4uk/swift-learning) | [ad357b9d](https://github.com/juv4uk/swift-learning/commit/ad357b9d21f7ca1c07d6392549c0a22aa7824d6b) |
 | [wsm](https://github.com/juv4uk/wsm) | [cee63121](https://github.com/juv4uk/wsm/commit/cee6312134c8b6d3a316833608ef3ae2137872a1) |
@@ -464,7 +464,7 @@ README у виявлених репозиторіях доповнені пос�
 | [radio-log](https://github.com/juv4uk/radio-log) | [7b702264](https://github.com/juv4uk/radio-log/commit/7b702264c51ae85b9675352641f0365fdd6c4e15) | [queued](https://github.com/juv4uk/radio-log/actions/runs/51292205671) |
 | [ecosystem-observer](https://github.com/juv4uk/ecosystem-observer) | [af8006f3](https://github.com/juv4uk/ecosystem-observer/commit/af8006f304a38a661362dd0613af1460a2138445) | [queued](https://github.com/juv4uk/ecosystem-observer/actions/runs/51292215199) |
 | [my-idea](https://github.com/juv4uk/my-idea) | [8b9a8092](https://github.com/juv4uk/my-idea/commit/8b9a8092d6815266e7b3ba52540e86b846d75373) | [queued](https://github.com/juv4uk/my-idea/actions/runs/51292225499) |
-| [ukrainian-books](https://github.com/juv4uk/ukrainian-books) | [21e72f84](https://github.com/juv4uk/ukrainian-books/commit/21e72f840299e07d77c83f49feb878c10cd89171) | окремий запуск Authorship integrity не підтверджений у першій сторінці результатів |
+| [ukrainian-books](https://github.com/juv4uk/ukrainian-books) | [da5cb59b](https://github.com/juv4uk/ukrainian-books/commit/da5cb59b26236f3be69a49eaf210d27c97edb195) | окремий запуск Authorship integrity не підтверджений у першій сторінці результатів |
 | [swift-learning](https://github.com/juv4uk/swift-learning) | [1c92e225](https://github.com/juv4uk/swift-learning/commit/1c92e225b132b1bbf07e10813a14fd42058892e1) | [queued](https://github.com/juv4uk/swift-learning/actions/runs/51292258211) |
 | [wsm](https://github.com/juv4uk/wsm) | [ec0bb2d8](https://github.com/juv4uk/wsm/commit/ec0bb2d8afb148a86684746fb1637388fd568a30) | [queued](https://github.com/juv4uk/wsm/actions/runs/51292268523) |
 | [chebupelka](https://github.com/juv4uk/chebupelka) | [0057e695](https://github.com/juv4uk/chebupelka/commit/0057e695d7e975db5683a67258c069d191bc9fe2) | [queued](https://github.com/juv4uk/chebupelka/actions/runs/51291758581) |
@@ -486,3 +486,7 @@ GitHub API підтвердив для цих уточнених workflow-ком
 ## Очищено історію `pravda` і `cml`
 
 23.12.2026, за словом власника, підписи машини прибрано з гілок `master` у `pravda` (3 коміти) і `cml` (1 коміт). Файли, автори й дати ті самі. Номери комітів `pravda` у цьому документі оновлено.
+
+## Очищено історію `ukrainian-books` і `wsm-graalvm`
+
+23.12.2026, за словом власника, підписи машини прибрано з гілок `main` в `ukrainian-books` і `wsm-graalvm`. Файли, автори й дати ті самі. Номери комітів обох сховищ у цьому документі оновлено.

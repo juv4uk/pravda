@@ -17,7 +17,7 @@
 | 2026-08-08 | [fpga-lisp](https://github.com/juv4uk/fpga-lisp) | Лісп-процесор на перепрограмовній мікросхемі | 2026-08-09, `8a1ee887b19c` | 362 |
 | 2026-08-08 | [sens](https://github.com/juv4uk/sens) | Мова SENS: точні двійкові значення й їхні домени | 2026-08-03, `7e16205e24b5` | 39386 |
 | 2026-08-10 | [cml](https://github.com/juv4uk/cml) | Перекладач обчислень для мовних праць | 2026-08-10, `3f2348816280` | 2033 |
-| 2026-08-12 | [my-lisp-panini](https://github.com/juv4uk/my-lisp-panini) | Граматика Паніні мовою обчислень | 2026-08-12, `512b376b801a` | 569 |
+| 2026-08-12 | [my-lisp-panini](https://github.com/juv4uk/my-lisp-panini) | Граматика Паніні мовою обчислень | 2026-08-12, `173d88d4c24f` | 569 |
 | 2026-08-14 | [shiva-sutras](https://github.com/juv4uk/shiva-sutras) | Дослідження Шіва-сутр | 2026-08-15, `986c6f12fa34` | 627 |
 | 2026-08-22 | [WSM-24](https://github.com/juv4uk/WSM-24) | Полярна карта й добовий відлік часу | 2026-08-22, `69209c5a6330` | 65 |
 | 2026-08-26 | [chess-lisp-zero](https://github.com/juv4uk/chess-lisp-zero) | Шаховий рушій мовою Лісп | 2026-08-27, `19c4073c8e71` | 129 |
