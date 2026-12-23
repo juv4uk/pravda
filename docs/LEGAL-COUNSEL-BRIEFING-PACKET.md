@@ -41,7 +41,6 @@ The objective of VEPL is to create a legally enforceable, robust source-availabl
 ## 3. CORE LEGAL INNOVATIONS & RISK MITIGATION
 
 ### 3.1. Elimination of Subjective Void-for-Vagueness
-- *Vulnerability in Predecessors (e.g. Hippocratic License 1.0, JSON "shall not be used for evil"):* Phrases like "evil" or "harm" are subjective, unenforceable in civil and common law courts, and trigger contract invalidation under the doctrine of vagueness.
 - *VEPL Solution:* Zero moralizing vocabulary. All prohibitions cite formal statutory articles of ratified international treaties. A breach occurs only when the conduct fulfills the statutory elements of crimes defined under the Rome Statute or UN conventions.
 
 ### 3.2. Safe Harbor for Legitimate Self-Defense (UN Charter Art. 51)
