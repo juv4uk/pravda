@@ -407,7 +407,7 @@ GitHub metadata was checked for all 24 latest workflow commit SHAs and all 6 loc
 | [chess-tauri-zero](https://github.com/juv4uk/chess-tauri-zero) | [f8640807](https://github.com/juv4uk/chess-tauri-zero/commit/f86408073c495ea7200d6d1df8ca4eec46104dcd) |
 | [my-lisp-cyberpunk](https://github.com/juv4uk/my-lisp-cyberpunk) | [ab44de46](https://github.com/juv4uk/my-lisp-cyberpunk/commit/ab44de46963c6122eff3089283724b89e3ecc575) |
 | [my-lisp-panini](https://github.com/juv4uk/my-lisp-panini) | [e4f30903](https://github.com/juv4uk/my-lisp-panini/commit/e4f30903d8b3d444e8dcf2686b0a268ec919b7d6) |
-| [pravda](https://github.com/juv4uk/pravda) | [0f4ec73a](https://github.com/juv4uk/pravda/commit/0f4ec73ae406568147ad176a7c01ed76f285894e) |
+| [pravda](https://github.com/juv4uk/pravda) | [1b7aca4e](https://github.com/juv4uk/pravda/commit/1b7aca4e0de4c6e12818b6968feadd5ccad2554c) |
 | [panca-vac](https://github.com/juv4uk/panca-vac) | [e7c80d57](https://github.com/juv4uk/panca-vac/commit/e7c80d578768df25b348add4e2391b7eca0a7ecd) |
 | [vault-semantic-mcp](https://github.com/juv4uk/vault-semantic-mcp) | [effd6878](https://github.com/juv4uk/vault-semantic-mcp/commit/effd6878e3624bff75ffe9fc757bf48e7e92a3b1) |
 | [WSM-24](https://github.com/juv4uk/WSM-24) | [abb485b2](https://github.com/juv4uk/WSM-24/commit/abb485b2bd8229dcf3cd71e82158db34285eef21) |
@@ -431,7 +431,7 @@ GitHub metadata was checked for all 24 latest workflow commit SHAs and all 6 loc
 
 | Репозиторій | Коміт із перевіркою |
 |---|---|
-| [pravda](https://github.com/juv4uk/pravda) | [72f71205](https://github.com/juv4uk/pravda/commit/72f71205286116fec8160941e30b88ec9e06a246) |
+| [pravda](https://github.com/juv4uk/pravda) | [f729bcbd](https://github.com/juv4uk/pravda/commit/f729bcbdf5eb3cd8b554633cc5d65f803539b996) |
 | [panca-vac](https://github.com/juv4uk/panca-vac) | [03a8d334](https://github.com/juv4uk/panca-vac/commit/03a8d334a9308782d7a8db20a498e48546c7fd1b) |
 | [vault-semantic-mcp](https://github.com/juv4uk/vault-semantic-mcp) | [039b74d4](https://github.com/juv4uk/vault-semantic-mcp/commit/039b74d49eb32edd776a1e23e060b60586b82d2e) |
 | [WSM-24](https://github.com/juv4uk/WSM-24) | [03e3e9f2](https://github.com/juv4uk/WSM-24/commit/03e3e9f2b07b799e70de1311c3beb4c3e5295698) |
@@ -456,7 +456,7 @@ README у виявлених репозиторіях доповнені пос�
 
 | Репозиторій | Останній workflow commit | Останній відомий запуск |
 |---|---|---|
-| [pravda](https://github.com/juv4uk/pravda) | [552d042c](https://github.com/juv4uk/pravda/commit/552d042cd392bb44eb7bcf930d1d0c038f4019c6) | [queued](https://github.com/juv4uk/pravda/actions/runs/51292142257) |
+| [pravda](https://github.com/juv4uk/pravda) | [105e5549](https://github.com/juv4uk/pravda/commit/105e5549dd3c7fe633e173214ae2a96c75cff55e) | [queued](https://github.com/juv4uk/pravda/actions/runs/51292142257) |
 | [panca-vac](https://github.com/juv4uk/panca-vac) | [8fdf4b84](https://github.com/juv4uk/panca-vac/commit/8fdf4b8456f7c8c004b63be068904f3f518657dc) | [queued](https://github.com/juv4uk/panca-vac/actions/runs/51292151346) |
 | [vault-semantic-mcp](https://github.com/juv4uk/vault-semantic-mcp) | [3a8a117f](https://github.com/juv4uk/vault-semantic-mcp/commit/3a8a117f391e6f064c79594b925e3e975b3a0f02) | [queued](https://github.com/juv4uk/vault-semantic-mcp/actions/runs/51292161960) |
 | [WSM-24](https://github.com/juv4uk/WSM-24) | [4068a547](https://github.com/juv4uk/WSM-24/commit/4068a54769e2ef1296c623fe60d97a8bb3769ded) | [queued](https://github.com/juv4uk/WSM-24/actions/runs/51292170596) |
@@ -482,3 +482,7 @@ GitHub API підтвердив для цих уточнених workflow-ком
 23.12.2026, за словом власника, з головної гілки `ecosystem` прибрано підписи машини: 171 рядок співавтора та 123 рядки сесій. Змінилися лише повідомлення комітів; файли, автори й дати ті самі, це звірено двома різними обчисленнями.
 
 Номери комітів `ecosystem` у цьому документі оновлено. Для його головної гілки сказане вище про «старі підписи ще лишаються» більше не чинне. Того самого дня очищено й решту гілок, зокрема стару `main`: відомих підписів машини в них більше немає.
+
+## Очищено історію `pravda` і `cml`
+
+23.12.2026, за словом власника, підписи машини прибрано з гілок `master` у `pravda` (3 коміти) і `cml` (1 коміт). Файли, автори й дати ті самі. Номери комітів `pravda` у цьому документі оновлено.
