@@ -6,7 +6,7 @@ metadata:
   pinned: true
   created: 2026-09-05
   last_updated: 2026-09-05
-  author: Darshana / Antigravity
+  author: AHAPXICT
   evidence_tier: source-confirmed
   status: active
 ---

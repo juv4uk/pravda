@@ -6,7 +6,7 @@ metadata:
   pinned: true
   created: 2026-09-04
   last_updated: 2026-09-04
-  author: Darshana / Antigravity (Ecosystem Legal & Temporal Lead)
+  author: AHAPXICT
   evidence_tier: empirically-confirmed
   status: active
 ---
