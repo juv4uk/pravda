@@ -14,7 +14,7 @@ local git repo you have checked out.
 Usage:
     python3 repo-time-rhythm.py [path-to-repo] [--since "72 hours ago"] [--top-gaps N]
 
-Origin: built 2026-09-04 by Claude Sonnet 5 (Pramāṇa), after the owner asked
+Origin: built 2026-09-04, after the owner asked
 whether an agent could "feel time" through the my-lisp repo's own history.
 The first real run (on my-lisp) found the month's single longest silence
 (1d 6.5h) sitting immediately before a large multi-agent session the same
