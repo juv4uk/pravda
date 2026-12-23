@@ -57,7 +57,7 @@
 
 - [Дослід 1. Наказ — це сигнал: що мусить статися, щоб він дійшов](https://github.com/juv4uk/pravda/issues/41)
 - [Дослід 2. Дріт, радіо, супутник: можливості й межі кожного носія](https://github.com/juv4uk/pravda/issues/42)
-- [Дослід 3. Чому один перерізаний дріт не глушить усієї системи](https://github.com/juv4uk/pravda/issues/43)
+- ✓ [Дослід 3. Чому один перерізаний дріт не глушить усієї системи](https://github.com/juv4uk/pravda/issues/43)
 - [Дослід 4. Сигнал і код: чому почути наказ не означає мати змогу його віддати](https://github.com/juv4uk/pravda/issues/44)
 - ✓ [Дослід 5. Заборонити легше, ніж запустити: погляд фізики](https://github.com/juv4uk/pravda/issues/45)
 - [Дослід 6. Прибрати «чарівну кнопку» зі сторінок щита](https://github.com/juv4uk/pravda/issues/46)
