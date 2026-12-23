@@ -941,7 +941,7 @@ __NOTOC__
 
 | год       = 1588
 
-| крыніца   = http://www.pravo.by/sm_full.aspx?guid=102423
+| крыніца   = pravo.by, запис 102423
 
 | арыгінал  =
 
