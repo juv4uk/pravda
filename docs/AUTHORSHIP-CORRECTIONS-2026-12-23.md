@@ -1,0 +1,69 @@
+# Виправлення історичної атрибуції авторства в репозиторіях власника
+
+**Дата:** 2026-12-23  
+**Автор творів:** [AHAPXICT](https://github.com/juv4uk)  
+**GitHub-ідентичність власника:** `juv4uk`
+
+Цей запис виправляє значення історичних Git-метаданих у п'яти авторських репозиторіях. Авторські твори належать власникові. Claude, Junie та інші програмні інструменти не є людьми й не є авторами або співавторами. Їхні назви в `Co-authored-by`, `Author` або `Committer` не створюють авторства, частки авторства чи прав на твір.
+
+## Підсумок перевірки основних гілок
+
+| Репозиторій | Машинні `Co-authored-by` | Агентські Git Author/Committer |
+|---|---:|---:|
+| [cml](https://github.com/juv4uk/cml) | 1 (Junie) | 80 комітів |
+| [gp107-nvidia-re](https://github.com/juv4uk/gp107-nvidia-re) | 9 (Claude) | 53 коміти |
+| [fpga-lisp](https://github.com/juv4uk/fpga-lisp) | 106 (Claude) | не виявлено в перевіреній історії основної гілки |
+| [mccarthy-eval](https://github.com/juv4uk/mccarthy-eval) | 25 (Claude) | не виявлено в перевіреній історії основної гілки |
+| [esp32-pendulum](https://github.com/juv4uk/esp32-pendulum) | 8 (Claude) | не виявлено в перевіреній історії основної гілки |
+
+Підрахунок виконано за commit history віддалених основних гілок, доступної через GitHub на 2026-12-23. Це аудит історії основних гілок, а не твердження про кожен прихований ref або недоступний об'єкт Git.
+
+## Неправдиві машинні трейлери співавторства
+
+Наведені нижче повідомлення комітів містять назви моделей/інструментів у полі `Co-authored-by`. Ці рядки є несанкціонованою атрибуцією інструмента як співавтора і не визначають авторство творів.
+
+| Репозиторій | Виявлені ідентичності |
+|---|---|
+| cml | `Junie <junie@jetbrains.com>` |
+| gp107-nvidia-re | `Claude <noreply@anthropic.com>`; `Claude Sonnet 5.5 <noreply@anthropic.com>` |
+| fpga-lisp | `Claude Sonnet 5 <noreply@anthropic.com>`; `Claude Sonnet 5.5 <noreply@anthropic.com>` |
+| mccarthy-eval | `Claude Sonnet 5 <noreply@anthropic.com>`; `Claude Sonnet 5.5 <noreply@anthropic.com>`; `Claude Opus 5.5 <noreply@anthropic.com>` |
+| esp32-pendulum | `Claude Sonnet 5 <noreply@anthropic.com>`; `Claude Sonnet 5.5 <noreply@anthropic.com>` |
+
+Приклади точних історичних записів:
+
+- [cml b8f723a7](https://github.com/juv4uk/cml/commit/b8f723a73e1825e5f4889aae03f604e6ad276db5) — Junie.
+- [gp107 928e802f](https://github.com/juv4uk/gp107-nvidia-re/commit/928e802fbd670c157d5f91a450d65e1898a57235) — Claude.
+- [fpga-lisp 5babcad2](https://github.com/juv4uk/fpga-lisp/commit/5babcad29a2321c24d9b911a9b2a90d93d561d14) — Claude Sonnet 5.5.
+- [mccarthy-eval 1195da66](https://github.com/juv4uk/mccarthy-eval/commit/1195da66243f8a498f65f909e8423547a48c0a41) — Claude Opus 5.5.
+- [esp32-pendulum 602c7166](https://github.com/juv4uk/esp32-pendulum/commit/602c7166187c3cba6bacd575392e5ba6f7370dbd) — Claude Sonnet 5.5.
+
+## Агентські Git Author/Committer у двох репозиторіях
+
+У CML виявлено 80 комітів із такими службовими ідентичностями:
+
+- `wsm agent <agents@wsm.invalid>` — 78 комітів;
+- `sens agent <agents@sens.invalid>` — 2 коміти.
+
+Приклади: [f4ed14ae](https://github.com/juv4uk/cml/commit/f4ed14ae88eb4cae66932ad4714659b54e85f311), [21809bbc](https://github.com/juv4uk/cml/commit/21809bbc1742a739e96b094081a12d283ec90dea), [cb9c3f6d](https://github.com/juv4uk/cml/commit/cb9c3f6d896cf5b4de57dc7e153b3a820ca7d1df).
+
+У GP107 виявлено 53 коміти:
+
+- `wsm-os-lisp agent <agents@wsm-os-lisp.invalid>` — 26 комітів;
+- `gp107-nvidia-re agent <agents@gp107-nvidia-re.invalid>` — 27 комітів.
+
+Приклади: [817f3a1f](https://github.com/juv4uk/gp107-nvidia-re/commit/817f3a1f8564b770bf916521afa853f7b7c83870), [60e7b40e](https://github.com/juv4uk/gp107-nvidia-re/commit/60e7b40e60a620d27cf10a748070898c58d50af1), [bbed4d73](https://github.com/juv4uk/gp107-nvidia-re/commit/bbed4d7372eeda71d5b87e6a56c6c8864067513f).
+
+Це службові `.invalid` адреси та назви агентів, а не GitHub-ідентичність власника. Вони не є авторським іменем AHAPXICT.
+
+## Справжні людські записи збережено
+
+- У CML трейлер `Co-authored-by: pratyaksha <pratyaksha@localhost>` у [804eed35](https://github.com/juv4uk/cml/commit/804eed35fec46dd9ac6ca72bcd858759877fb050) не включено до машинних порушень і не змінюється.
+- У GP107 трейлер власника `Co-authored-by: juv4uk <juv4uk@users.noreply.github.com>` у [f798023b](https://github.com/juv4uk/gp107-nvidia-re/commit/f798023b5c8bcbbe3a22c988e9c502e64b442c70) не є машинною атрибуцією і не включено до машинних порушень.
+- Зовнішні людські автори, upstream-авторство, ліцензійні повідомлення й NOTICE не переписуються.
+
+## Статус корекції історії
+
+Цей документ є чинним публічним виправленням значення перелічених історичних записів. Самі Git commit objects залишаються незмінними: GitHub не редагує поля Author, Committer або message trailer усередині вже створеного коміту. Їх фізична заміна вимагала б переписування історії та примусового переміщення основної гілки. Такої операції не виконано, оскільки чинна політика власника забороняє force-push і обхід захисту гілок.
+
+Отже, наведені історичні поля не можна тлумачити як підтвердження авторства чи співавторства інструмента. Авторське ім'я у творах — AHAPXICT; нові Git-коміти створюються від акаунта власника `juv4uk`, без машинних `Co-authored-by`, `Generated-by` та agent Author/Committer identity.
