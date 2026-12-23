@@ -30,7 +30,7 @@
 - ✓ [Щит 3. Що робити, коли зазіхнули на авторство](https://github.com/juv4uk/pravda/issues/23)
 - ✓ [Щит 4. Зразки листів на захист права](https://github.com/juv4uk/pravda/issues/24)
 - ✓ [Щит 5. Докази авторства: зібрати й берегти](https://github.com/juv4uk/pravda/issues/25)
-- [Щит 6. Здобутки творця: показати внесок повно](https://github.com/juv4uk/pravda/issues/26)
+- ✓ [Щит 6. Здобутки творця: показати внесок повно](https://github.com/juv4uk/pravda/issues/26)
 
 ### Мова
 
