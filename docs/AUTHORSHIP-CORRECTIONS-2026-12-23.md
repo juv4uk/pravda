@@ -212,3 +212,35 @@ GitHub API підтвердив, що Author і Committer усіх шести н
 README у CML, FPGA-Lisp, GP107, McCarthy Eval та ESP32 Pendulum уточнено: власник відкликав машинну атрибуцію, однак старі commit messages ще не переписані. README у всіх дев'яти репозиторіях містять пояснення про відсутність у машин суб'єктності авторства та посилання на реєстр або локальну заяву.
 
 Ці CI-перевірки запобігають повторному внесенню відомих машинних атрибуцій у перевірювані нові коміти. Вони **не вилучають історичні трейлери** і не переписують старі Author/Committer поля. Історична корекція залишається окремим завданням зі збереженням людського авторства, дат, дерев і батьківських зв'язків та без force-push.
+
+
+## Оновлення контролю авторства на всіх гілках · 23.12.2026
+
+Попередня таблиця описувала дев'ять workflow, які перевіряли лише основну гілку. Це обмеження усунуто: у 18 репозиторіях уніфіковано контроль для **кожного push до будь-якої гілки** та для pull request. Для першого push нової гілки діапазон визначається від спільного предка з основною гілкою; перевіряються всі нові не-merge коміти.
+
+Перевірка звіряє GitHub account login автора й комітера з `juv4uk`, вимагає налаштовану адресу власника `85576956+juv4uk@users.noreply.github.com` і відхиляє відомі машинні `Co-authored-by` trailers. Отже, цей режим призначений для власних комітів власника й не є способом переписування чи привласнення сторонньої історії. Merge commits окремо не перевіряються; їхні GitHub-generated записи залишаються недоторканими.
+
+| Репозиторій | Workflow | Коміт оновлення |
+|---|---|---|
+| [wsm-lazarus](https://github.com/juv4uk/wsm-lazarus) | `.github/workflows/human-authorship-guard.yml` | [1f9e8ab](https://github.com/juv4uk/wsm-lazarus/commit/1f9e8ab3668bb2fb39d74ee61d14bae07f8d73e2) |
+| [wsm-graalvm](https://github.com/juv4uk/wsm-graalvm) | `.github/workflows/human-authorship-guard.yml` | [364d72b](https://github.com/juv4uk/wsm-graalvm/commit/364d72b31a938ac7116825f180be9cc38f26e68d) |
+| [wsm-my-lisp](https://github.com/juv4uk/wsm-my-lisp) | `.github/workflows/human-authorship-guard.yml` | [d184f8f](https://github.com/juv4uk/wsm-my-lisp/commit/d184f8f4702ae0d17bc4984c620a81d480ab81f9) |
+| [wsm-target-contract](https://github.com/juv4uk/wsm-target-contract) | `.github/workflows/human-authorship-guard.yml` | [c9f5d44](https://github.com/juv4uk/wsm-target-contract/commit/c9f5d4476cb39dc00d62064ffc45b46010b340b5) |
+| [wsm-cuda](https://github.com/juv4uk/wsm-cuda) | `.github/workflows/human-authorship-guard.yml` | [585a253](https://github.com/juv4uk/wsm-cuda/commit/585a253cb43bd61edf53ba558921eb4ccdeb47ab) |
+| [laya-real-world-validation](https://github.com/juv4uk/laya-real-world-validation) | `.github/workflows/human-authorship-guard.yml` | [ea94603](https://github.com/juv4uk/laya-real-world-validation/commit/ea94603755e2654bb2f0a6dc70758bf871ef0506) |
+| [wsm-os](https://github.com/juv4uk/wsm-os) | `.github/workflows/authorship-integrity.yml` | [58e1dc6](https://github.com/juv4uk/wsm-os/commit/58e1dc651cf00f89e7d46373f62aef29fa423e40) |
+| [wsm-os-lisp](https://github.com/juv4uk/wsm-os-lisp) | `.github/workflows/authorship-integrity.yml` | [b45bba5](https://github.com/juv4uk/wsm-os-lisp/commit/b45bba5a67d5cbdb977e0abe66b190b9b621b38e) |
+| [ecosystem](https://github.com/juv4uk/ecosystem) | `.github/workflows/authorship-integrity.yml` | [2466b5d](https://github.com/juv4uk/ecosystem/commit/2466b5d5a983bcba4ed7ae3c2087857e8f3d3167) |
+| [sens](https://github.com/juv4uk/sens) | `.github/workflows/authorship-integrity.yml` | [ac68628](https://github.com/juv4uk/sens/commit/ac68628cdaaa29adcac59ac4bf61678bf5e0d98e) |
+| [cml](https://github.com/juv4uk/cml) | `.github/workflows/authorship-integrity.yml` | [aa6ebfe](https://github.com/juv4uk/cml/commit/aa6ebfe8442875cf931095866f88d725a178994c) |
+| [fpga-lisp](https://github.com/juv4uk/fpga-lisp) | `.github/workflows/authorship-integrity.yml` | [daf9a98](https://github.com/juv4uk/fpga-lisp/commit/daf9a9845222e813a75315042b9693d410504ace) |
+| [gp107-nvidia-re](https://github.com/juv4uk/gp107-nvidia-re) | `.github/workflows/authorship-integrity.yml` | [ff043fc](https://github.com/juv4uk/gp107-nvidia-re/commit/ff043fc67be5161eb0945a6ad10b6306ea76a939) |
+| [natural-tuner](https://github.com/juv4uk/natural-tuner) | `.github/workflows/authorship-integrity.yml` | [97b1d57](https://github.com/juv4uk/natural-tuner/commit/97b1d57cecb7deb202afd3dfb18890363110db31) |
+| [shiva-sutras](https://github.com/juv4uk/shiva-sutras) | `.github/workflows/authorship-integrity.yml` | [532e382](https://github.com/juv4uk/shiva-sutras/commit/532e382ce581e9a439617d02e19f3202afea6670) |
+| [wsm-desktop](https://github.com/juv4uk/wsm-desktop) | `.github/workflows/authorship-integrity.yml` | [3b7fe95](https://github.com/juv4uk/wsm-desktop/commit/3b7fe956be06ef638bcdad7bab2ba2629522e041) |
+| [mccarthy-eval](https://github.com/juv4uk/mccarthy-eval) | `.github/workflows/authorship-integrity.yml` | [30dc8b9](https://github.com/juv4uk/mccarthy-eval/commit/30dc8b97e6b40b7c319556c44713f7c9eb619ac7) |
+| [esp32-pendulum](https://github.com/juv4uk/esp32-pendulum) | `.github/workflows/authorship-integrity.yml` | [b98dae0](https://github.com/juv4uk/esp32-pendulum/commit/b98dae04e064dbc2cbb14eed42591041932671f2) |
+
+GitHub API-перевірка метаданих усіх 18 commit SHA підтвердила: Author і Committer — `juv4uk`, у повідомленнях цих комітів немає `Co-authored-by`. Це підтверджує правильність авторства саме нових змін. Запуски CI створені push-подіями; їхній результат має оцінюватися окремо за фактичними статусами Actions.
+
+**Межа:** ці workflow блокують відомі порушення в нових власних комітах. Вони не переписують наявну Git-історію, не видаляють старі trailers і не доводять обов'язковість статусу для злиття, оскільки доступ до branch protection/rulesets через GitHub integration відсутній.
