@@ -56,16 +56,16 @@
 
 Це службові `.invalid` адреси та назви агентів, а не GitHub-ідентичність власника. Вони не є авторським іменем AHAPXICT.
 
-## Відображення виправлених Git Author/Committer без переписування SHA
+## Локальна нормалізація Git і межі GitHub
 
-У двох репозиторіях уже є кореневий `.mailmap`, який канонізує історичні службові Author/Committer на GitHub-ідентичність власника `juv4uk`:
+У двох репозиторіях є кореневі `.mailmap`:
 
-- [cml/.mailmap](https://github.com/juv4uk/cml/blob/master/.mailmap), доданий комітом [`6a269a08`](https://github.com/juv4uk/cml/commit/6a269a08492f551c8beff043fd9f01d888c573c0), відображає `wsm agent <agents@wsm.invalid>` і `sens agent <agents@sens.invalid>` як `juv4uk <85576956+juv4uk@users.noreply.github.com>`.
-- [gp107-nvidia-re/.mailmap](https://github.com/juv4uk/gp107-nvidia-re/blob/master/.mailmap), доданий комітом [`7be2e8a5`](https://github.com/juv4uk/gp107-nvidia-re/commit/7be2e8a567d562375018b0a50830128150a9ffea), відображає `wsm-os-lisp agent <agents@wsm-os-lisp.invalid>` і `gp107-nvidia-re agent <agents@gp107-nvidia-re.invalid>` як ту саму ідентичність власника.
+- [cml/.mailmap](https://github.com/juv4uk/cml/blob/master/.mailmap) зіставляє `wsm agent <agents@wsm.invalid>` і `sens agent <agents@sens.invalid>` з локальною канонічною ідентичністю `juv4uk`.
+- [gp107-nvidia-re/.mailmap](https://github.com/juv4uk/gp107-nvidia-re/blob/master/.mailmap) зіставляє `wsm-os-lisp agent <agents@wsm-os-lisp.invalid>` і `gp107-nvidia-re agent <agents@gp107-nvidia-re.invalid>` з локальною канонічною ідентичністю `juv4uk`.
 
-Git використовує кореневий `.mailmap` для канонічного відображення імен та електронних адрес Author/Committer ([документація Git](https://git-scm.com/docs/gitmailmap)). GitHub також документує підтримку `.mailmap` у commit lists, commit detail pages, blame, file history та вкладці commits у pull requests ([GitHub Community discussion #212676](https://github.com/orgs/community/discussions/212676)). Отже, для цих полів є виправлення відображення без зміни commit SHA.
+Git застосовує `.mailmap` до локального показу Author/Committer у командах на кшталт `git log`, `git shortlog` і `git blame` ([документація Git](https://git-scm.com/docs/gitmailmap)). Але `.mailmap` **не змінює commit objects і не виправляє GitHub-відображення**: обговорення GitHub Community #212676 від 11 листопада 2026 року є запитом додати підтримку `.mailmap` до GitHub UI й прямо зазначає, що GitHub ігнорує цей файл ([обговорення](https://github.com/orgs/community/discussions/212676)). Отже, попереднє твердження, що `.mailmap` уже виправив видиме авторство на GitHub, було неправильним. Наявні файли корисні лише для локальної нормалізації Git.
 
-`.mailmap` не змінює самі Git commit objects і **не переписує текстові `Co-authored-by` trailers** у повідомленнях комітів. Ці трейлери залишаються явно задокументованими в реєстрі вище; їхнє фізичне вилучення потребувало б переписування історії.
+Жоден `.mailmap` не переписує текстові `Co-authored-by` trailers. GitHub трактує такі trailers як спосіб атрибуції кількох авторів ([GitHub Docs](https://docs.github.com/en/pull-requests/how-tos/commit-changes/creating-a-commit-with-multiple-authors)). Тому старі машинні trailers і далі залишаються у відповідних повідомленнях комітів і можуть показуватися як співавторство на GitHub.
 
 ## Справжні людські записи збережено
 
