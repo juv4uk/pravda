@@ -2,7 +2,7 @@
 ## Що означало мати «права і вольності» у різні епохи
 
 **Status:** ACTIVE — канонічний історичний синтез (Phase 4)  
-**Методологія:** `RESEARCH-METHODOLOGY.md` · `WITNESS-ACQUISITION-REGISTER.md` · `BEGRIFFSGESCHICHTE-MATRIX.md`  
+**Методологія:** `RESEARCH-METHODOLOGY.md` · `WITNESS-ACQUISITION-REGISTER.md` · `davni-rozvidky/BEGRIFFSGESCHICHTE-MATRIX.md`  
 **Правило:** історичне свідчення перше · нуль анахронічної проєкції
 
 > Це дослідницький історичний синтез.  

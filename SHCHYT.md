@@ -46,7 +46,7 @@
 - ✓ [Щит 13. Замінити чужомовні посилання українськими](https://github.com/juv4uk/pravda/issues/33)
 - ✓ [Щит 14. Урятувати посилання на Чтиво й інші згаслі сторінки](https://github.com/juv4uk/pravda/issues/34)
 - [Щит 15. Українські тексти Орлика, Гадяча, Зборова й Березневих статей](https://github.com/juv4uk/pravda/issues/35)
-- [Щит 16. Чужі правові вчення вивести з основи](https://github.com/juv4uk/pravda/issues/36)
+- ✓ [Щит 16. Чужі правові вчення вивести з основи](https://github.com/juv4uk/pravda/issues/36)
 
 ### Лад у сховищі
 

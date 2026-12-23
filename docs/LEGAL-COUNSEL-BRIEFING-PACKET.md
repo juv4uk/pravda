@@ -71,7 +71,7 @@ Counsel should advise clients and stakeholders with complete honesty:
 2. **Full Legal Text (UK):** [VOLNOST-LICENSE-1.0.uk.md](file:///home/agents/GitHub/pravda/license/VOLNOST-LICENSE-1.0.uk.md)
 3. **Legal Architecture & Analysis:** [VOLNOST-LICENSE-FRAMEWORK.md](file:///home/agents/GitHub/pravda/license/VOLNOST-LICENSE-FRAMEWORK.md)
 4. **Historical Synthesis & Axiomatic Derivation:** [HISTORICAL-SYNTHESIS.md](file:///home/agents/GitHub/pravda/HISTORICAL-SYNTHESIS.md)
-5. **Begriffsgeschichte Matrix:** [BEGRIFFSGESCHICHTE-MATRIX.md](file:///home/agents/GitHub/pravda/BEGRIFFSGESCHICHTE-MATRIX.md)
+5. **Begriffsgeschichte Matrix:** [BEGRIFFSGESCHICHTE-MATRIX.md](../davni-rozvidky/BEGRIFFSGESCHICHTE-MATRIX.md)
 6. **Machine-Readable Linter:** [volnost_lint.py](file:///home/agents/GitHub/pravda/scripts/volnost_lint.py)
 
 ---

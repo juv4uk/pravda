@@ -58,7 +58,8 @@ PACTA (етика відношення)
 | [BOUND-AUTHORITY-TEST.md](research/BOUND-AUTHORITY-TEST.md) | 5 питань, які відрізняють зв'язану владу від свавілля |
 | [VOLIA-VOLNOST-SVAVILLIA.md](research/VOLIA-VOLNOST-SVAVILLIA.md) | Каскад: ВОЛЯ → ДІЯ → ВІДНОШЕННЯ → ЗАЛЕЖНІСТЬ → ВЛАДА |
 | [HISTORICAL-CLAIMS-REGISTER.md](HISTORICAL-CLAIMS-REGISTER.md) | Атомарні історичні свідчення без анахронізмів |
-| [BEGRIFFSGESCHICHTE-MATRIX.md](BEGRIFFSGESCHICHTE-MATRIX.md) | Поняттєва історія ключових термінів |
+| [Хребет: пам'ятки українського права](PAMIATKY.md) | Дослівні уривки від Руської Правди до Конституції 1996 року |
+| [Словник пам'яток](dictionary/) | Що слова ПРАВДА, ПРАВО, ВОЛЬНІСТЬ означали у своєму часі |
 
 ---
 
@@ -66,7 +67,8 @@ PACTA (етика відношення)
 
 - `sources/` — першоджерела (Руська Правда, Статути, Зборів, Гадяч, Орлик 1710…)
 - `semantics/` і `dictionary/` — семантика *право*, *вольність*, *влада*, *ряд* тощо
-- `research/` — 17+ монографічних розвідок по епохах
+- [`research/`](research/README.md) — розвідки за добами українського права
+- [`davni-rozvidky/`](davni-rozvidky/README.md) — давніші чернетки, що спиралися на чужі вчення; це не основа
 - `RED-TEAM-AUDIT*.md` — внутрішні аудити на слабкі місця
 - `license/` — архівні чернетки (superseded). Актуальне — тільки VOLNOSTI
 
