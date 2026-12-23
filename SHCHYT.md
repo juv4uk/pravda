@@ -16,18 +16,20 @@
 
 ## Завдання
 
+✓ — зроблено.
+
 ### Спершу
 
-- [Щит 1. Обличчя сховища: перша сторінка має бути щитом](https://github.com/juv4uk/pravda/issues/21)
-- [Щит 2. Права творця: виписати чинний закон України дослівно](https://github.com/juv4uk/pravda/issues/22)
-- [Щит 7. Прибрати слова про «підтверджену» й «змішану» працю](https://github.com/juv4uk/pravda/issues/27)
+- ✓ [Щит 1. Обличчя сховища: перша сторінка має бути щитом](https://github.com/juv4uk/pravda/issues/21)
+- ✓ [Щит 2. Права творця: виписати чинний закон України дослівно](https://github.com/juv4uk/pravda/issues/22)
+- ✓ [Щит 7. Прибрати слова про «підтверджену» й «змішану» працю](https://github.com/juv4uk/pravda/issues/27)
 - [Щит 8. Словник питомих слів](https://github.com/juv4uk/pravda/issues/28)
 
 ### Захист творця
 
-- [Щит 3. Що робити, коли зазіхнули на авторство](https://github.com/juv4uk/pravda/issues/23)
-- [Щит 4. Зразки листів на захист права](https://github.com/juv4uk/pravda/issues/24)
-- [Щит 5. Докази авторства: зібрати й берегти](https://github.com/juv4uk/pravda/issues/25)
+- ✓ [Щит 3. Що робити, коли зазіхнули на авторство](https://github.com/juv4uk/pravda/issues/23)
+- ✓ [Щит 4. Зразки листів на захист права](https://github.com/juv4uk/pravda/issues/24)
+- ✓ [Щит 5. Докази авторства: зібрати й берегти](https://github.com/juv4uk/pravda/issues/25)
 - [Щит 6. Здобутки творця: показати внесок повно](https://github.com/juv4uk/pravda/issues/26)
 
 ### Мова
