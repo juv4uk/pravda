@@ -173,7 +173,12 @@ Git застосовує `.mailmap` до локального показу Autho
 - [wsm-cuda](https://github.com/juv4uk/wsm-cuda/commit/117e81edb740c831fa4173edec5dc1d4adc78004)
 - [laya-real-world-validation](https://github.com/juv4uk/laya-real-world-validation/commit/40916b7f9cd83f9d202e705191a45af1b5145304)
 
-GitHub API підтвердив, що Author і Committer усіх шести нових комітів належать акаунту `juv4uk`. Автоматичні push-перевірки для цих SHA створено; на момент перевірки вони ще мали стани `queued` або `pending`, тому результат PASS не заявляється.
+GitHub API підтвердив, що Author і Committer усіх шести нових комітів належать акаунту `juv4uk`. Push-перевірки для цих SHA: `wsm-lazarus`, `wsm-graalvm` і `wsm-my-lisp` завершилися `success`; перевірка `wsm-target-contract` і `wsm-cuda` залишалася в черзі, а `laya-real-world-validation` — у виконанні під час останнього опитування. Інші результати не домислюються.
+
+Додаткові корекції:
+- [shiva-sutras](https://github.com/juv4uk/shiva-sutras/commit/29974b9502dd63c4a3f530ea8a70cccd3fde176f) — workflow тепер також відхиляє загальні машинні позначки `agent` і `bot`.
+- [gx3201q-vyshnia](https://github.com/juv4uk/gx3201q-vyshnia/commit/cf305ebcf09837f94ee6339be065193402a0221a) — розширено чинний workflow, щоб він відхиляв OpenCode, Sourcegraph Cody, JetBrains AI, Continue, SWE-agent та загальні позначки `agent` і `bot`.
+- Перевірки цих двох комітів були `queued` під час останнього опитування.
 
 ## Статус корекції історії
 
