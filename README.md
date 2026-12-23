@@ -19,6 +19,8 @@
 
 # PRAVDA (ПРАВДА)
 
+**Автор · Author:** [AHAPXICT](https://github.com/juv4uk)
+
 **Дослідження 1000-річної української правової традиції, природи волі, зв'язаної влади та взаємності.**
 
 Research into the thousand-year Ukrainian legal tradition of will, bound authority, and reciprocity.
@@ -152,6 +154,10 @@ python3 scripts/guard-inbox-latency.py /path/to/guard-inbox.mylog
 ---
 
 ## Права та ВОЛЬНОСТІ
+
+**Авторство.** Авторська робота в цьому репозиторії є виключно роботою AHAPXICT. Автор не дозволяє применшувати його внесок у розвиток наук і технологій або приписувати його роботу машині чи іншій людині.
+
+**Authorship.** The authored work in this repository is solely the work of AHAPXICT. The author does not permit belittling this contribution to science and technology, or attributing the work to a machine or to another person.
 
 Канонічний текст у [LICENSE](LICENSE) — п'ять речень ВОЛЬНОСТЕЙ. Він визначає принцип вільного користування, вивчення, зміни й творення нового, пам'ятання про волю іншого, недопущення влади над наступниками та прагнення залишати більше можливостей і менше залежності.
 
