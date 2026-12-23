@@ -97,6 +97,19 @@ Git застосовує `.mailmap` до локального показу Autho
 
 **Машина не має суб'єктності й не може бути автором або співавтором.** AI-модель, агент, компілятор чи інший програмний інструмент є засобом роботи. Його назва в Git trailer `Co-authored-by`, у полі Git Author або Committer не надає йому авторства, частки авторства, прав на твір чи права на визнання співавтором. Авторська робота, створена власником, належить авторові AHAPXICT; Git-коміти від його імені створюються через GitHub-ідентичність `juv4uk`. Сторонні людські автори й upstream-метадані залишаються недоторканими.
 
+## Посилення запобіжників після додаткового наказу · 23.12.2026
+
+У шести репозиторіях із раніше задокументованими машинними trailers оновлено `.github/workflows/human-authorship-guard.yml`. Перевірка для нових push і pull request тепер додатково розпізнає Junie, OpenCode, Windsurf, Codeium, Devin, Aider, Cline, Roo Code, Sourcegraph Cody, Tabnine, Amazon Q, DeepSeek, Qwen, Mistral та Grok у Author/Committer і `Co-authored-by`:
+
+- [wsm-lazarus](https://github.com/juv4uk/wsm-lazarus/commit/ce1c8ed45928d331e7bfb4902d40069195579e68)
+- [wsm-graalvm](https://github.com/juv4uk/wsm-graalvm/commit/b35e2613d561e3d151c75a8e0dd312003d070b73)
+- [wsm-my-lisp](https://github.com/juv4uk/wsm-my-lisp/commit/8db69a62f7c0398e69437fb7e5c53c81da64bc55)
+- [wsm-target-contract](https://github.com/juv4uk/wsm-target-contract/commit/db4b6d5d05028299114dc00b9d10d15d339a988d)
+- [wsm-cuda](https://github.com/juv4uk/wsm-cuda/commit/117e81edb740c831fa4173edec5dc1d4adc78004)
+- [laya-real-world-validation](https://github.com/juv4uk/laya-real-world-validation/commit/40916b7f9cd83f9d202e705191a45af1b5145304)
+
+GitHub API підтвердив, що Author і Committer усіх шести нових комітів належать акаунту `juv4uk`. Автоматичні push-перевірки для цих SHA створено; на момент перевірки вони ще мали стани `queued` або `pending`, тому результат PASS не заявляється.
+
 ## Статус корекції історії
 
 **Поточний стан: BLOCKED — історичні машинні trailers фізично залишаються в commit messages.** Цей реєстр і посилання з README виправляють публічне пояснення, але не стирають старі рядки `Co-authored-by`. GitHub документує саме ці trailers як механізм атрибуції кількох авторів ([GitHub Docs](https://docs.github.com/en/pull-requests/how-tos/commit-changes/creating-a-commit-with-multiple-authors)); доки текст не переписаний, GitHub може показувати машину як co-author.
