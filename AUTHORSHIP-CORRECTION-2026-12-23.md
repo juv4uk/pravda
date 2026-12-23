@@ -300,10 +300,21 @@
 
 - `wsm-desktop/.mailmap` містить явне правило, що інструмент не є автором, і вже відображає `agent <agent@localhost>` на `juv4uk`. У перевіреному зрізі це 1 коміт.
 - `wsm-target-contract/.mailmap` так само відображає `wsm-target-contract agent <agents@wsm-target-contract.invalid>` на `juv4uk`. У перевіреному зрізі це 9 комітів.
-- У гілці `fix/owner-git-attribution-automation-20261223` підготовлено зміни для `sens`: автоматичні mint/contest-коміти будуть створюватися з Git Author/Committer `juv4uk`, а новий `.mailmap` нормалізує старі `sens-mint-bot`, `sens-contest-bot` і `github-actions[bot]` записи.
-- У такій самій окремій гілці `chess-tauri-zero` release workflow перестає записувати `github-actions[bot]` як автора; `.mailmap` нормалізує наявні bot-коміти до власника.
+- `juv4uk/sens`: PR [#6813](https://github.com/juv4uk/sens/pull/6813) злито в `main` (merge commit `ef0d8d878edcfb3180035eae1ecdcc227af93091`). Два активні workflow — `lisp-to-sens-on-push.yml` і `contest-promote.yml` — тепер створюють коміти від імені власника; `.mailmap` нормалізує `sens-mint-bot`, `sens-contest-bot` і `github-actions[bot]`. Це **не** усуває інші SENS-автоматизації: додаткові workflow, що все ще створюють bot-authored commits, передані єдиному інтегратору в [SENS #5041](https://github.com/juv4uk/sens/issues/5041#issuecomment-7985872750).
+- `juv4uk/chess-tauri-zero`: PR [#7](https://github.com/juv4uk/chess-tauri-zero/pull/7) злито (merge commit `05c0031ae1fe61f119c3beb22508dc50085cca8c)); release workflow використовує власника, а `.mailmap` нормалізує старі bot-записи.
+- `juv4uk/pravda`, `juv4uk/ecosystem` і `juv4uk/wsm-desktop`: commit-message cleaners змінено так, щоб видаляти відомі машинні `Co-authored-by` trailers, але **зберігати справжні людські** підписи. Регресійні тести оновлено прикладами з людиною `Ada Example`. У WSM Desktop додатково узгоджено повідомлення pre-push hook і його тестове очікування. Пов'язані GitHub Actions на момент останньої перевірки були `queued`; локально чи дистанційно зелені результати не підтверджено.
 
-### Розширений пошук commit index — уточнення 23.12.2026
+### Невиправлені активні SENS-автоматизації
+
+За чинним `AGENTS.md` SENS має єдиного writer для `main`; наведені нижче точки не змінювалися самостійно. Точні докази вже додані в наявне завдання [#5041](https://github.com/juv4uk/sens/issues/5041#issuecomment-7985872750).
+
+- `.github/workflows/compiler-nucleus-t5-triplet.yml`: комітить у `main` із `github-actions[bot]`.
+- `.github/workflows/remint-drifted-pairs.yml`: використовує `sens-remint-bot` і пушить у target branch.
+- `.github/workflows/sync-language-contract.yml`: reusable workflow створює bot-authored commit у default branch репозиторію-викликачa.
+- `.github/workflows/canon-map-d1-gh-probe.yml` та `.github/workflows/tmp-4242-native-first-generator.yml`: створюють bot-authored commits у старих окремих гілках; слід встановити, чи workflow ще потрібні, та привести до чинної main-only директиви.
+- `.github/workflows/audit-t5-program-syntax.yml` задає технічну Git-ідентичність лише в тимчасовому worktree без push; це не запис у постійній історії.
+
+### ### Розширений пошук commit index — уточнення 23.12.2026
 
 Пошук перевіряє саме рядок підпису в повідомленні коміту, а не просту згадку назви інструмента в тексті. Запит: `"Co-authored-by" Claude`; збіги відфільтровано за рядком `Co-authored-by: Claude ... <...@anthropic.com>`.
 
