@@ -235,7 +235,7 @@ README у CML, FPGA-Lisp, GP107, McCarthy Eval та ESP32 Pendulum уточне�
 | [laya-real-world-validation](https://github.com/juv4uk/laya-real-world-validation) | `.github/workflows/human-authorship-guard.yml` | [ea94603](https://github.com/juv4uk/laya-real-world-validation/commit/ea94603755e2654bb2f0a6dc70758bf871ef0506) |
 | [wsm-os](https://github.com/juv4uk/wsm-os) | `.github/workflows/authorship-integrity.yml` | [58e1dc6](https://github.com/juv4uk/wsm-os/commit/58e1dc651cf00f89e7d46373f62aef29fa423e40) |
 | [wsm-os-lisp](https://github.com/juv4uk/wsm-os-lisp) | `.github/workflows/authorship-integrity.yml` | [b45bba5](https://github.com/juv4uk/wsm-os-lisp/commit/b45bba5a67d5cbdb977e0abe66b190b9b621b38e) |
-| [ecosystem](https://github.com/juv4uk/ecosystem) | `.github/workflows/authorship-integrity.yml` | [2466b5d](https://github.com/juv4uk/ecosystem/commit/2466b5d5a983bcba4ed7ae3c2087857e8f3d3167) |
+| [ecosystem](https://github.com/juv4uk/ecosystem) | `.github/workflows/authorship-integrity.yml` | [e7d86ea](https://github.com/juv4uk/ecosystem/commit/e7d86ea80741a395072599844e6151157b05df5a) |
 | [sens](https://github.com/juv4uk/sens) | `.github/workflows/authorship-integrity.yml` | [ac68628](https://github.com/juv4uk/sens/commit/ac68628cdaaa29adcac59ac4bf61678bf5e0d98e) |
 | [cml](https://github.com/juv4uk/cml) | `.github/workflows/authorship-integrity.yml` | [aa6ebfe](https://github.com/juv4uk/cml/commit/aa6ebfe8442875cf931095866f88d725a178994c) |
 | [fpga-lisp](https://github.com/juv4uk/fpga-lisp) | `.github/workflows/authorship-integrity.yml` | [daf9a98](https://github.com/juv4uk/fpga-lisp/commit/daf9a9845222e813a75315042b9693d410504ace) |
@@ -319,7 +319,7 @@ GitHub API-перевірка метаданих усіх 18 commit SHA підт
 | [laya-real-world-validation](https://github.com/juv4uk/laya-real-world-validation/commit/4f44099db6b1b1050d40ac317d88654ac645c463) | `4f44099` |
 | [wsm-os](https://github.com/juv4uk/wsm-os/commit/eb9efabe1c0f60f68ecdb3ec9135fcca8e7b6899) | `eb9efab` |
 | [wsm-os-lisp](https://github.com/juv4uk/wsm-os-lisp/commit/fb06ee61e2e17a134d048df4a43efc06634d594e) | `fb06ee6` |
-| [ecosystem](https://github.com/juv4uk/ecosystem/commit/89ae8da6d5746f7e44c66f478e9e501545a96247) | `89ae8da` |
+| [ecosystem](https://github.com/juv4uk/ecosystem/commit/1b48b9c95cbf6106505c07ca6a32bb74c30da8fb) | `1b48b9c` |
 | [sens](https://github.com/juv4uk/sens/commit/13837ace42fb9481114c99b847ea6ccb0fb2b81d) | `13837ac` |
 | [cml](https://github.com/juv4uk/cml/commit/5dd3c1744f99a6fb42c7c706b96ab3c967b0de5c) | `5dd3c17` |
 | [fpga-lisp](https://github.com/juv4uk/fpga-lisp/commit/8fbd24d8975900203c9447ca1774da277789a729) | `8fbd24d` |
@@ -401,7 +401,7 @@ GitHub metadata was checked for all 24 latest workflow commit SHAs and all 6 loc
 
 | Репозиторій | Приклад машинного трейлера |
 |---|---|
-| [ecosystem](https://github.com/juv4uk/ecosystem) | [02499858](https://github.com/juv4uk/ecosystem/commit/02499858325bd7557fede9f0db5b2b522f7bc68e) |
+| [ecosystem](https://github.com/juv4uk/ecosystem) | [97cf68e4](https://github.com/juv4uk/ecosystem/commit/97cf68e44f93172d09f05bd9a0a9cbcc7f8cd618) |
 | [spanda](https://github.com/juv4uk/spanda) | [e470c6d1](https://github.com/juv4uk/spanda/commit/e470c6d13cc63e1b1f4844c11cdf4c25c4138c74) |
 | [wsm-os](https://github.com/juv4uk/wsm-os) | [30bf2f6d](https://github.com/juv4uk/wsm-os/commit/30bf2f6d7c89bdbafbd8d83345ba7b6483213bba) |
 | [chess-tauri-zero](https://github.com/juv4uk/chess-tauri-zero) | [f8640807](https://github.com/juv4uk/chess-tauri-zero/commit/f86408073c495ea7200d6d1df8ca4eec46104dcd) |
@@ -444,7 +444,7 @@ GitHub metadata was checked for all 24 latest workflow commit SHAs and all 6 loc
 | [swift-learning](https://github.com/juv4uk/swift-learning) | [ad357b9d](https://github.com/juv4uk/swift-learning/commit/ad357b9d21f7ca1c07d6392549c0a22aa7824d6b) |
 | [wsm](https://github.com/juv4uk/wsm) | [cee63121](https://github.com/juv4uk/wsm/commit/cee6312134c8b6d3a316833608ef3ae2137872a1) |
 
-Також оновлено перевірки для [ecosystem](https://github.com/juv4uk/ecosystem/commit/961a015227fb28646a609e02995047f24063a7c3), [spanda](https://github.com/juv4uk/spanda/commit/5b8f5c008520185e60dab4ea4d89df91a1272750), [chess-tauri-zero](https://github.com/juv4uk/chess-tauri-zero/commit/81fbb75de2e1ac5f0e3e2aa5bdfdf21447151f40), [my-lisp-cyberpunk](https://github.com/juv4uk/my-lisp-cyberpunk/commit/61a1d8407d3783e4e3e72de7defe727516bed2ae) і [my-lisp-panini](https://github.com/juv4uk/my-lisp-panini/commit/396e87591dc48eee23a48a7a02cff340eb66edac). Усі ці профілактичні зміни не редагують старі commit objects.
+Також оновлено перевірки для [ecosystem](https://github.com/juv4uk/ecosystem/commit/cfc43eaa8d4a03ad00037f5621d6e9db3b5a6eeb), [spanda](https://github.com/juv4uk/spanda/commit/5b8f5c008520185e60dab4ea4d89df91a1272750), [chess-tauri-zero](https://github.com/juv4uk/chess-tauri-zero/commit/81fbb75de2e1ac5f0e3e2aa5bdfdf21447151f40), [my-lisp-cyberpunk](https://github.com/juv4uk/my-lisp-cyberpunk/commit/61a1d8407d3783e4e3e72de7defe727516bed2ae) і [my-lisp-panini](https://github.com/juv4uk/my-lisp-panini/commit/396e87591dc48eee23a48a7a02cff340eb66edac). Усі ці профілактичні зміни не редагують старі commit objects.
 
 README у виявлених репозиторіях доповнені посиланням на цей реєстр там, де кореневий README існує. Це публічно фіксує відкликання машинної атрибуції, але не замінює фізичного видалення старих trailers.
 
@@ -476,3 +476,9 @@ GitHub API підтвердив для цих уточнених workflow-ком
 - [chebupelka](https://github.com/juv4uk/chebupelka) — upstream-форк. Його workflow переведено з вимоги "лише owner login" на перевірку саме машинних ідентичностей, щоб не відхиляти справжніх авторів оригінального проєкту; README уточнено без зміни upstream-авторства, ліцензій чи NOTICE.
 
 Ці зміни не переписують старі SHA. Історичні машинні трейлери й Author/Committer поля досі залишаються в старих commit objects; їхнє фізичне очищення окремо заблоковане вимогою зберегти всі людські метадані та чинною забороною force-push.
+
+## Очищено історію `ecosystem`
+
+23.12.2026, за словом власника, з головної гілки `ecosystem` прибрано підписи машини: 171 рядок співавтора та 123 рядки сесій. Змінилися лише повідомлення комітів; файли, автори й дати ті самі, це звірено двома різними обчисленнями.
+
+Номери комітів `ecosystem` у цьому документі оновлено. Для його головної гілки сказане вище про «старі підписи ще лишаються» більше не чинне. Бічні гілки ще не очищено.
