@@ -23,7 +23,7 @@
 - ✓ [Щит 1. Обличчя сховища: перша сторінка має бути щитом](https://github.com/juv4uk/pravda/issues/21)
 - ✓ [Щит 2. Права творця: виписати чинний закон України дослівно](https://github.com/juv4uk/pravda/issues/22)
 - ✓ [Щит 7. Прибрати слова про «підтверджену» й «змішану» працю](https://github.com/juv4uk/pravda/issues/27)
-- [Щит 8. Словник питомих слів](https://github.com/juv4uk/pravda/issues/28)
+- ✓ [Щит 8. Словник питомих слів](https://github.com/juv4uk/pravda/issues/28)
 
 ### Захист творця
 
