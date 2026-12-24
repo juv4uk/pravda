@@ -37,7 +37,7 @@
 - ✓ [Щит 9. Переписати головні сторінки питомою мовою](https://github.com/juv4uk/pravda/issues/29)
 - [Щит 10. Українські назви для карток, сторінок і заголовків](https://github.com/juv4uk/pravda/issues/30)
 - ✓ [Щит 19. Сторож мови й посилань](https://github.com/juv4uk/pravda/issues/39)
-- [Щит 20. Опис сховища на GitHub](https://github.com/juv4uk/pravda/issues/40)
+- ✓ [Щит 20. Опис сховища на GitHub](https://github.com/juv4uk/pravda/issues/40)
 
 ### Українське право й посилання
 
@@ -45,7 +45,7 @@
 - ✓ [Щит 12. Новітні пам'ятки: Універсали, УНР, 1990, 1991](https://github.com/juv4uk/pravda/issues/32)
 - ✓ [Щит 13. Замінити чужомовні посилання українськими](https://github.com/juv4uk/pravda/issues/33)
 - ✓ [Щит 14. Урятувати посилання на Чтиво й інші згаслі сторінки](https://github.com/juv4uk/pravda/issues/34)
-- [Щит 15. Українські тексти Орлика, Гадяча, Зборова й Березневих статей](https://github.com/juv4uk/pravda/issues/35)
+- ✓ [Щит 15. Українські тексти Орлика, Гадяча, Зборова й Березневих статей](https://github.com/juv4uk/pravda/issues/35)
 - ✓ [Щит 16. Чужі правові вчення вивести з основи](https://github.com/juv4uk/pravda/issues/36)
 - [Щит 21. Звірити дослівні уривки в research/01–13](https://github.com/juv4uk/pravda/issues/51)
 

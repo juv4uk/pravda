@@ -13,8 +13,8 @@
 | Литовські статути | [Енциклопедія історії України](http://resource.history.org.ua/cgi-bin/eiu/history.exe?I21DBN=EIU&P21DBN=EIU&S21STN=1&S21REF=10&S21FMT=eiu_all&C21COM=S&S21CNR=20&S21P01=0&S21P02=0&S21P03=TRN%3D&S21COLORTERMS=0&S21STR=Statuty_V) |
 | Статут 1566 року | [Повний текст на «Ізборнику»](http://litopys.org.ua/statut2/st1566.htm) |
 | Статут 1588 року | Вікіджерела: [розділ 1](https://uk.wikisource.org/wiki/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%82_%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BA%D0%BD%D1%8F%D0%B7%D1%96%D0%B2%D1%81%D1%82%D0%B2%D0%B0_%D0%9B%D0%B8%D1%82%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_1588_%D1%80%D0%BE%D0%BA%D1%83/%D0%A0%D0%BE%D0%B7%D0%B4%D1%96%D0%BB_1), [розділ 2](https://uk.wikisource.org/wiki/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%82_%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BA%D0%BD%D1%8F%D0%B7%D1%96%D0%B2%D1%81%D1%82%D0%B2%D0%B0_%D0%9B%D0%B8%D1%82%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_1588_%D1%80%D0%BE%D0%BA%D1%83/%D0%A0%D0%BE%D0%B7%D0%B4%D1%96%D0%BB_2) |
-| Зборівський договір, 1649 | [«Ізборник»](http://litopys.org.ua/suspil/sus79.htm) |
-| Березневі статті, 1654 | [«Ізборник»](http://litopys.org.ua/suspil/sus88.htm) |
+| Зборівський договір, 1649 | [«Ізборник», переклав Валерій Шевчук](http://litopys.org.ua/suspil/sus79.htm) |
+| Березневі статті, 1654 | [«Ізборник», переклав Валерій Шевчук](http://litopys.org.ua/suspil/sus88.htm) |
 | Гадяцька угода, 1658 | [«Ізборник», переклав Валерій Шевчук](http://litopys.org.ua/suspil/sus100.htm) |
 | Договори й постанови Пилипа Орлика, 1710 | [Переклав Дмитро Гордієнко, Київ, 2022](https://gora-rada.gov.ua/wp-content/uploads/2023/06/orlyk-s-constitution.pdf) |
 
