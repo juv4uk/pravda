@@ -42,7 +42,7 @@ A real, already-existing tool (`my-lisp/scripts/compare-oracle-time.py`,
 reachable via `my-lisp --oracle-help oracle-time-compare` from the
 my-lisp repo root) that does an NTP-style round-trip-corrected
 clock-offset measurement between two live Oracle TCP services. Run live
-2026-09-04 against `127.0.0.1:9999` vs the droplet's `100.113.68.50:9999`:
+2026-09-04 against `127.0.0.1:9999` vs the droplet's `SENS_REMOTE_HOST:9999`:
 real output, `baseline-offset-ns≈699290706` (~699ms) with a ~12ms sample
 spread across 3 samples, explicitly labeled
 `meaning=clock-offset-not-physical-distance`. **Use it for:** a real,
