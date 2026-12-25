@@ -225,7 +225,7 @@ claims_content = """# HISTORICAL CLAIMS REGISTER / РЕЄСТР АТОМІЧНИ
 
 ```mermaid
 graph TD
-  subgraph Rus_Truth ["Давньоруська епоха (XI-XIV ст.)"]
+  subgraph Rus_Truth ["Руська епоха (XI-XIV ст.)"]
     HC_RP_S1["HC-RP-SHORT-001<br/>(Особиста свобода мужа vs холоп)"]
     HC_RP_E1["HC-RP-EXP-001<br/>(Закуп: межа кабали та судовий позов)"]
   end
