@@ -30,6 +30,21 @@ $s --uves "$t/dobre.md" | grep -q 'усе гаразд' || bida "зайве по
 $s --uves "$t/zle.md" >/dev/null || bida "без --suvoro сторож не має спиняти"
 if $s --suvoro --uves "$t/zle.md" >/dev/null; then bida "--suvoro мав спинити"; fi
 
+# Викрита мережа брехні: спиняє завжди, навіть в уривку й під виглядом української адреси
+for x in 'https://ukraine.news-pravda.com/a/1' 'http://TOPNEWS.odessa.ua' 'https://www.rrn.media:443/x'; do
+  echo "> [тут]($x)" > "$t/otruta.md"
+  if v=$($s --uves "$t/otruta.md"); then bida "пропущено погану адресу $x"; fi
+  echo "$v" | grep -q 'СТІЙ' || bida "не названо причину: $v"
+done
+for x in 'https://www.pravda.com.ua/news/' 'https://suspilne.media/1' 'https://zaxid.net/a'; do
+  echo "Дивись [тут]($x)." > "$t/chyste.md"
+  $s --uves "$t/chyste.md" >/dev/null || bida "спинено чисту адресу $x"
+done
+echo 'Кажуть, що це братні народи й українська криза.' > "$t/oblud.md"
+$s --uves "$t/oblud.md" | grep -q 'знахідок 2' || bida "не впізнано зворотів пропаганди"
+echo 'Радянський міф про «братні народи» відкинуто.' > "$t/svid.md"
+$s --uves "$t/svid.md" | grep -q 'усе гаразд' || bida "чіпляється до уривка"
+
 # Старе в сторінці не чіпає, лише нові рядки
 mkdir "$t/g"; cp SLOVNYK.md "$t/g/"; storozh=$(pwd)/scripts/storozh-movy.pl
 cd "$t/g"; git init -q .; git config core.hooksPath /dev/null; git config user.name proba; git config user.email proba@example.invalid
