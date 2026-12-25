@@ -119,7 +119,7 @@
 - [Чорнобильська станція](https://espreso.tv/na-chaes-vdalosya-provesti-chastkovu-rotatsiyu-personalu-ta-evakuatsiyu-lyudey-yaki-buli-na-teritorii-stantsii), «Еспресо» за «Енергоатомом», 20 березня 2022 року;
 - [Нобелівський комітет](https://www.nobelprize.org/uploads/2022/10/press-peaceprize2022-ukrainian.pdf), 2022 рік;
 - Туреччина: [слова очільника служби](https://www.kmu.gov.ua/news/my-odna-iz-krain-iaka-u-turechchyni-vriatuvala-zhinku-pislia-bahatokh-dib-perebuvannia-pid-zavalamy-holova-dsns-ukrainy-serhii-kruk) і [порятунок жінки](https://life.pravda.com.ua/society/2023/02/15/252861/), 2023 рік;
-- [полонені з обох боків](https://pow-hrmmu.pages.dev/uk), сторінка Моніторингової місії Об'єднаних Націй з прав людини в Україні, і [її звіт](https://ukraine.ohchr.org/sites/default/files/2026-08/2026-06-29%20PR44_ukr.pdf) від 29 червня 2026 року, пункти 90–96;
+- [висновки про полонених](https://pow-hrmmu.pages.dev/uk), сторінка Моніторингової місії Об'єднаних Націй з прав людини в Україні, і [її звіт](https://ukraine.ohchr.org/sites/default/files/2026-08/2026-06-29%20PR44_ukr.pdf) від 29 червня 2026 року, пункти 90–96;
 - [Настанова Збройним Силам України](https://zakon.rada.gov.ua/laws/show/z0704-17), наказ № 164 від 23 березня 2017 року;
 - [Женевська конвенція про військовополонених](https://zakon.rada.gov.ua/laws/show/995_153), статті 13, 17, 42;
 - [приєднання до Гаазького суду](https://www.eurointegration.com.ua/news/2025/01/1/7201652/), «Європейська правда», 1 січня 2025 року; [застереження на сім років](https://www.hrw.org/uk/news/2024/08/30/ukraine-moves-join-icc), «Г'юман Райтс Вотч», серпень 2024 року.
