@@ -29,6 +29,11 @@ printf '%s\n' 'subject' 'Co-authored-by: Junie <junie@jetbrains.com>' 'Co-author
 sh "$hook" "$message_file"
 cmp "$expected_file" "$message_file"
 
+printf '%s\n' 'subject' 'Co-authored-by: github-actions[bot] <other@example.com>' 'Co-authored-by: Ada Example <ada@example.org>' 'body' > "$message_file"
+printf '%s\n' 'subject' 'Co-authored-by: Ada Example <ada@example.org>' 'body' > "$expected_file"
+sh "$cleaner" "$message_file"
+cmp "$expected_file" "$message_file"
+
 printf '%s\n' 'ordinary subject' '' 'ordinary body' > "$message_file"
 cp "$message_file" "$expected_file"
 sh "$cleaner" "$message_file"
