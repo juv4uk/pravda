@@ -63,8 +63,8 @@ L0  UNCOLLATED / PENDING
 | **`WIT-RP-EXP`** | Правда Русьская (Розширена) | РДБ ф. 304.I № 793 (XIV ст.) | 🟢 `VERIFIED` (АН СРСР 1984) | `SRC-RP-EXP-DIPLOMATIC.txt` | `SEMI-DIPLOMATIC` | 🟡 **L1** | 🟢 LOW | 🔴 **HIGH** |
 | **`WIT-LS-1566`** | II Литовський Статут 1566 | Рукописні списки XVI ст. | 🟢 `VERIFIED` (Мінськ 2003 / 1855) | `SRC-LS-1566-DIPLOMATIC.txt` | `PLAIN EXTRACTION` | 🟡 **L1** | 🟢 LOW | 🟡 **MEDIUM** |
 | **`WIT-LS-1588`** | III Литовський Статут 1588 | Стародрук Мамоничів 1588 | 🟢 `VERIFIED` (АН БССР 1989) | `SRC-LS-1588-DIPLOMATIC.txt` | `PLAIN EXTRACTION` | 🟡 **L1** | 🟡 MEDIUM | 🟡 **MEDIUM** |
-| **`WIT-ZBORIV-1649-DECLARATION`** | Зборів: Декларація Яна Казимира | AGAD Metryka Koronna / РДАДА | 🟢 `VERIFIED` (АЮЗР Т. III) | `SRC-ZBORIV-1649-DECLARATION.txt` | `PLAIN EXTRACTION` | 🟡 **L1** | 🟡 MEDIUM | 🔴 **HIGH** |
-| **`WIT-ZBORIV-1649-PETITION`** | Зборів: Супліка Війська Запорозького | Списки у реляціях Киселя | 🟢 `VERIFIED` (Крип'якевич 1961) | `SRC-ZBORIV-1649-PETITION.txt` | `ARCHIVAL SUMMARY` | ⚪ **L0** | 🔴 HIGH | 🟣 **VERY HIGH** |
+| **`WIT-ZBORIV-1649-DECLARATION`** | Зборів: Декларація Яна Казимира | Список Посольського приказу | 🟢 `VERIFIED` (АЮЗР Т. III, № 303) | `SRC-ZBORIV-1649-DECLARATION.txt` | `PLAIN EXTRACTION` | 🟢 **L2** | 🟡 MEDIUM | 🔴 **HIGH** |
+| **`WIT-ZBORIV-1649-PETITION`** | Зборів: Супліка Війська Запорозького | Друк 1961 року, рукопису не бачили | 🟢 `VERIFIED` (1961, № 68, с. 128–131) | `SRC-ZBORIV-1649-PETITION.txt` | `SUMMARY + EXCERPTS` | 🟡 **L1** | 🟡 MEDIUM | 🟣 **VERY HIGH** |
 | **`WIT-ZBORIV-1649-CRIMEA-TREATY`**| Зборів: Угода з ханом Іслам-Гіреєм | AGAD Dz. Turecki / шертні листи | 🟢 `VERIFIED` (Lipiński / Wójcik) | `SRC-ZBORIV-1649-CRIMEA-TREATY.txt` | `ARCHIVAL SUMMARY` | ⚪ **L0** | 🔴 HIGH | 🟣 **VERY HIGH** |
 | **`WIT-ZBORIV-1649-REGISTER`** | Зборів: Реєстр 1649 р. (Компут) | РДАДА ф. 229, оп. 2, спр. 1 | 🟢 `VERIFIED` (Наукова думка 1995)| `SRC-ZBORIV-1649-REGISTER-SUMMARY.txt`| `DIPLOMATIC PASSPORT` | 🟡 **L1** | 🟢 LOW | 🟡 **MEDIUM** |
 | **`WIT-MARCH-1654`** | Березневі статті (11 статей) | РДАДА ф. 229, спр. 9 (список XVII) | 🟢 `VERIFIED` (АН СССР 1953) | `SRC-MARCH-1654-DIPLOMATIC.txt` | `PLAIN EXTRACTION` | 🟡 **L1** | 🟢 LOW | 🟣 **VERY HIGH** |
@@ -101,17 +101,17 @@ L0  UNCOLLATED / PENDING
 
 #### А. `WIT-ZBORIV-1649-DECLARATION`: КОРОЛІВСЬКА ДЕКЛАРАЦІЯ ЛАСКИ
 - **DOCUMENT-FORM**: Жалувана грамота (declaratio clementiae) польського короля Яна II Казимира.
-- **LOCAL-FILE**: `SRC-ZBORIV-1649-DECLARATION.txt` (12 статей).
-- **FIDELITY-LEVEL**: 🟡 **L1** (`VERIFIED-AGAINST-DIGITAL-DERIVATIVE`).
+- **LOCAL-FILE**: `SRC-ZBORIV-1649-DECLARATION.txt` (11 пунктів і прикінцеве речення).
+- **FIDELITY-LEVEL**: 🟢 **L2** (переписано зі знімків видання 1861 року 25.12.2026; досі пункти 3–12 були складені).
 - **SOURCE-INTERPRETATION-RISK**: 🔴 **HIGH**
 - **WHY-SOURCE-RISK**: Королівський двір формулював акт як монаршу протекцію та помилування збунтованих підданих за умови повернення нереєстрових селян до панщини (ст. 2); козацька сторона трактувала декларацію як правове визнання фактичної незалежності військової території у межах 3 воєводств.
 
 #### Б. `WIT-ZBORIV-1649-PETITION`: СУПЛІКА ВІЙСЬКА ЗАПОРОЗЬКОГО
 - **DOCUMENT-FORM**: Чолобитна козацької старшини з первинними переговорними вимогами.
 - **LOCAL-FILE**: `SRC-ZBORIV-1649-PETITION.txt`.
-- **FIDELITY-LEVEL**: ⚪ **L0** (`UNCOLLATED / SUMMARY RECORD`).
+- **FIDELITY-LEVEL**: 🟡 **L1** (виклад 18 пунктів і дослівні уривки за виданням 1961 року, звірено 25.12.2026).
 - **SOURCE-INTERPRETATION-RISK**: 🟣 **VERY HIGH**
-- **WHY-SOURCE-RISK**: Первинний автограф втрачено; документ реконструюється за різночитаннями в дипломатичних донесеннях. Максималістські пункти супліки (повне знищення унії в Польщі, виселення шляхти) були частково дезавуйовані або відкинуті королівськими комісарами, тому ототожнення супліки з текстом угоди є фатальною історичною помилкою.
+- **WHY-SOURCE-RISK**: Польський текст надруковано в 1961 році, № 68, с. 128–131. Рукопису ми не бачили. Король прийняв не всі пункти, тому ототожнення супліки з текстом угоди є фатальною історичною помилкою.
 
 #### В. `WIT-ZBORIV-1649-CRIMEA-TREATY`: ДОГОВІР З КРИМСЬКИМ ХАНАТОМ
 - **DOCUMENT-FORM**: Сепаратна мирна конвенція короля Яна Казимира та хана Іслам-Гірея III.

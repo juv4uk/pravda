@@ -1,3 +1,8 @@
+# НЕ ЗАПУСКАТИ. Звірено 25.12.2026: пункти 3-12 декларації та вимоги Війська нижче
+# були складені, а не взяті з пам'ятки. Справжній текст лежить у
+# sources/primary/transcriptions/SRC-ZBORIV-1649-*.txt. Запуск затер би його вигадкою.
+raise SystemExit("Зупинено: цей скрипт записав би вигаданий текст Зборівської угоди.")
+
 import os
 
 # Create 4 documentary units for Zboriv 1649 in sources/primary/transcriptions/
