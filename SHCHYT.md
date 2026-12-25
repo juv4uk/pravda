@@ -65,9 +65,9 @@
 
 ### Досліди: брехня для машин
 
-- [Дослід 7. Як отруюють машину: шлях брехні від підробленої сторінки до відповіді](https://github.com/juv4uk/pravda/issues/52)
+- ✓ [Дослід 7. Як отруюють машину: шлях брехні від підробленої сторінки до відповіді](https://github.com/juv4uk/pravda/issues/52)
 - [Дослід 8. Перевірити машини самим: чи повторюють вони російські вигадки](https://github.com/juv4uk/pravda/issues/53)
 - ✓ [Дослід 9. Чи не пробралася отрута до наших сховищ](https://github.com/juv4uk/pravda/issues/54)
-- [Дослід 10. Підроблені голоси й обличчя](https://github.com/juv4uk/pravda/issues/55)
-- [Дослід 11. Люди, яких немає: підроблені дописувачі](https://github.com/juv4uk/pravda/issues/56)
+- ✓ [Дослід 10. Підроблені голоси й обличчя](https://github.com/juv4uk/pravda/issues/55)
+- ✓ [Дослід 11. Люди, яких немає: підроблені дописувачі](https://github.com/juv4uk/pravda/issues/56)
 - [Дослід 12. Протиотрута: як дати машинам правду](https://github.com/juv4uk/pravda/issues/57)
