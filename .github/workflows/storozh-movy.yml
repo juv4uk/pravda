@@ -21,6 +21,8 @@ jobs:
           persist-credentials: false
       - name: Проби сторожа
         run: sh scripts/test-storozh-movy.sh
+      - name: Проба чищення повідомлення коміта
+        run: sh scripts/test-clean-commit-message.sh
       - name: Нові рядки (лише попереджає)
         env:
           VID: ${{ github.event.pull_request.base.sha || github.event.before }}
